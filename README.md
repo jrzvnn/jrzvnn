@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Best Hatch Black Friday Deals &lpar;2026&rpar;](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/)
- - [Trump-backed World Liberty&#39;s WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it &lpar;Robin Respaut/Reuters&rpar;](https://www.techmeme.com/261128/p8#a261128p8)
- - [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale)
  - [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/)
- - [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday)<!-- TECH:END -->
+ - [The 30 Very Best Amazon Black Friday Deals &lpar;2026&rpar;: Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
+ - [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/)
+ - [Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program &lpar;Washington Post&rpar;](https://www.techmeme.com/261128/p10#a261128p10)
+ - [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

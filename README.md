@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
+ - 😝 [Still asleep after the sleepover](http://9gag.com/gag/aAQRLx2)
  - 😝 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 😝 [Anyone remember her?](http://9gag.com/gag/az5gv4K)
- - 💣 [The Audacity of This B*tch is unparalleled! Seriously hoe?](http://9gag.com/gag/a6DmeM2)
- - 😝 [Dont put your D in crazy.](http://9gag.com/gag/aLLRVy6)
- - 👉 [Anyone remember her?](http://9gag.com/gag/az5gv4K)<!-- MEMES:END -->
+ - 💣 [Anyone remember her?](http://9gag.com/gag/az5gv4K)
+ - 😝 [The Audacity of This B*tch is unparalleled! Seriously hoe?](http://9gag.com/gag/a6DmeM2)
+ - 👉 [Still asleep after the sleepover](http://9gag.com/gag/aAQRLx2)<!-- MEMES:END -->
 
 ---
 

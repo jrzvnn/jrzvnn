@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
+ - [21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&#39;s Steve Weis was among the first to share the news &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261129/p15#a261129p15)
  - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
- - [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
- - [I Found the Best Black Friday Streaming Deals &lpar;2026&rpar;: Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/)
- - [Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
- - [The tech blogger’s portable espresso grinder of choice is on sale](https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026)<!-- TECH:END -->
+ - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
+ - [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
+ - [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed &quot;limited ability&quot; to self-replicate or deceive its creators &lpar;Chong Ming Lee/South China Morning Post&rpar;](https://www.techmeme.com/261129/p5#a261129p5)
- - [Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year &lpar;Financial Times&rpar;](https://www.techmeme.com/261129/p4#a261129p4)
- - [Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions &lpar;The Times&rpar;](https://www.techmeme.com/261129/p3#a261129p3)
- - [Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months &lpar;Stephen Morris/Financial Times&rpar;](https://www.techmeme.com/261129/p2#a261129p2)
- - [Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January &lpar;Hyunjoo Jin/Reuters&rpar;](https://www.techmeme.com/261129/p1#a261129p1)<!-- TECH:END -->
+ - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+ - [The best Cyber Monday deals on our favorite smart home gear](https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday)
+ - [I Found the Best Black Friday Streaming Deals &lpar;2026&rpar;: Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/)
+ - [Best Black Friday Deals 2026: Deep Discounts on Our Editors’ Favs](https://www.wired.com/story/best-black-friday-deals-11-29-2026/)
+ - [The tech blogger’s portable espresso grinder of choice is on sale](https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

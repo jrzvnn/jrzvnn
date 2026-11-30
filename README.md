@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261129/p19#a261129p19)
- - [Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO &lpar;Kelcee Griffis/Bloomberg&rpar;](https://www.techmeme.com/261129/p18#a261129p18)
- - [AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote &lpar;Financial Times&rpar;](https://www.techmeme.com/261129/p17#a261129p17)
- - [Get a $15 Amazon gift card with $100+ in Apple gift cards](https://appleinsider.com/articles/26/11/30/get-a-15-amazon-gift-card-with-100-in-apple-gift-cards?utm_source=rss)
- - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/)<!-- TECH:END -->
+ - [Apple Watch Ultra 4 hits record-low $649 with Cyber Monday deal](https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal?utm_source=rss)
+ - [UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was &quot;AI-enabled&quot; and he is &quot;drawing a line in the sand&quot; on AI control &lpar;Financial Times&rpar;](https://www.techmeme.com/261130/p27#a261130p27)
+ - [UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months &lpar;Reuters&rpar;](https://www.techmeme.com/261130/p26#a261130p26)
+ - [The Best Cyber Monday Gaming Deals I’ve Found &lpar;2026&rpar;](https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/)
+ - [A look at Substack, as staff worry about its strategic vision and a stagnant tech product and some writers say their subscriptions flatlined in the past year &lpar;Charlotte Klein/New York Magazine&rpar;](https://www.techmeme.com/261130/p25#a261130p25)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

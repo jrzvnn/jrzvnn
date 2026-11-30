@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&#39;s Steve Weis was among the first to share the news &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261129/p15#a261129p15)
- - [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
- - [Last Call for Black Friday iPad Deals &lpar;2026&rpar;: Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/)
- - [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week)
- - [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review)<!-- TECH:END -->
+ - [Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 &lpar;Juro Osawa/The Information&rpar;](https://www.techmeme.com/261129/p19#a261129p19)
+ - [Arizona-based chipmaker Microchip Technology will spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO &lpar;Kelcee Griffis/Bloomberg&rpar;](https://www.techmeme.com/261129/p18#a261129p18)
+ - [AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote &lpar;Financial Times&rpar;](https://www.techmeme.com/261129/p17#a261129p17)
+ - [Get a $15 Amazon gift card with $100+ in Apple gift cards](https://appleinsider.com/articles/26/11/30/get-a-15-amazon-gift-card-with-100-in-apple-gift-cards?utm_source=rss)
+ - [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

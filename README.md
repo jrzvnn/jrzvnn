@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Actually](http://9gag.com/gag/a78Lg4L)
  - 😝 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
- - 💣 [Actually](http://9gag.com/gag/a78Lg4L)
- - 😝 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
- - 👉 [Actually](http://9gag.com/gag/a78Lg4L)<!-- MEMES:END -->
+ - 😝 [So dumb](http://9gag.com/gag/aBZR5K2)
+ - 💣 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)
+ - 😝 [So dumb](http://9gag.com/gag/aBZR5K2)
+ - 👉 [That&#39;s a good movie](http://9gag.com/gag/a8ALNDe)<!-- MEMES:END -->
 
 ---
 

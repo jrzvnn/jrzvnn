@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 😝 [A grown woman](http://9gag.com/gag/a8ALNB6)
- - 💣 [So dumb](http://9gag.com/gag/aBZR5K2)
- - 😝 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 👉 [A grown woman](http://9gag.com/gag/a8ALNB6)<!-- MEMES:END -->
+ - 😝 [I&#39;m gonna say it before even seeing the results `I love democracy`](http://9gag.com/gag/aXL0OnD)
+ - 💣 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
+ - 😝 [I&#39;m gonna say it before even seeing the results `I love democracy`](http://9gag.com/gag/aXL0OnD)
+ - 👉 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
 
 ---
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple Watch Ultra 4 hits record-low $649 with Cyber Monday deal](https://appleinsider.com/articles/26/11/30/apple-watch-ultra-4-hits-record-low-649-with-cyber-monday-deal?utm_source=rss)
- - [UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was &quot;AI-enabled&quot; and he is &quot;drawing a line in the sand&quot; on AI control &lpar;Financial Times&rpar;](https://www.techmeme.com/261130/p27#a261130p27)
- - [UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months &lpar;Reuters&rpar;](https://www.techmeme.com/261130/p26#a261130p26)
- - [The Best Cyber Monday Gaming Deals I’ve Found &lpar;2026&rpar;](https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026/)
- - [A look at Substack, as staff worry about its strategic vision and a stagnant tech product and some writers say their subscriptions flatlined in the past year &lpar;Charlotte Klein/New York Magazine&rpar;](https://www.techmeme.com/261130/p25#a261130p25)<!-- TECH:END -->
+ - [South Korea&#39;s November exports doubled YoY to $121.6B on AI-driven chip demand, with chips making up 51.8%; exports hit $1.05T YTD with $1.17T forecast for 2026 &lpar;Daniel Tudor/Financial Times&rpar;](https://www.techmeme.com/261201/p3#a261201p3)
+ - [Sources: Nscale has ~$3B in compute leasing deals with Chinese customers including ByteDance and Tencent; Tencent will access 6K Nvidia GB300 chips in Indonesia &lpar;Financial Times&rpar;](https://www.techmeme.com/261201/p2#a261201p2)
+ - [Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026)
+ - [Loop Earplugs Discount Codes: 25% Off](https://www.wired.com/story/loop-earplugs-discount-code/)
+ - [Uber Eats Promo Codes: $15 Off│December 2026](https://www.wired.com/story/uber-eats-promo-code/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

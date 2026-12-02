@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
+ - 😝 [The human . In police](http://9gag.com/gag/ae4j8Ob)
+ - 😝 [Stock market earquake soon](http://9gag.com/gag/a2Mz6Lw)
+ - 💣 [In the hand](http://9gag.com/gag/aAQR9Ag)
  - 😝 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 😝 [I&#39;m gonna say it before even seeing the results `I love democracy`](http://9gag.com/gag/aXL0OnD)
- - 💣 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 😝 [I&#39;m gonna say it before even seeing the results `I love democracy`](http://9gag.com/gag/aXL0OnD)
- - 👉 [Be honest guys](http://9gag.com/gag/aZnb5RQ)<!-- MEMES:END -->
+ - 👉 [What&#39;s the consensus fellas?](http://9gag.com/gag/aEMvmNo)<!-- MEMES:END -->
 
 ---
 

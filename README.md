@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [The human . In police](http://9gag.com/gag/ae4j8Ob)
- - 😝 [Stock market earquake soon](http://9gag.com/gag/a2Mz6Lw)
- - 💣 [In the hand](http://9gag.com/gag/aAQR9Ag)
- - 😝 [Be honest guys](http://9gag.com/gag/aZnb5RQ)
- - 👉 [What&#39;s the consensus fellas?](http://9gag.com/gag/aEMvmNo)<!-- MEMES:END -->
+ - 😝 [Say nothing about Loc Ness](http://9gag.com/gag/aQgPWnz)
+ - 💣 [Congrats Spain](http://9gag.com/gag/aAQR8K2)
+ - 😝 [Who would win in a 1v1 fight?](http://9gag.com/gag/aAQR8Lo)
+ - 👉 [The human . In police](http://9gag.com/gag/ae4j8Ob)<!-- MEMES:END -->
 
 ---
 

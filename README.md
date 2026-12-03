@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to watch &#39;A Charlie Brown Christmas&#39; for free in 2026](https://appleinsider.com/articles/26/12/02/how-to-watch-a-charlie-brown-christmas-for-free-in-2026?utm_source=rss)
- - [Rep. Ro Khanna: Jensen Huang told lawmakers during his 12-hour Tuesday testimony that JD Vance called Nvidia&#39;s board to convince them to reinstate Huang &lpar;Avery Lotz/Axios&rpar;](https://www.techmeme.com/261201/p62#a261201p62)
- - [House Foreign Affairs Chairman Rep. Brian Mast accused Jensen Huang of &quot;willful blindness&quot; on US national security and Nvidia chips during his Tuesday testimony &lpar;Dan Mangan/CNBC&rpar;](https://www.techmeme.com/261201/p61#a261201p61)
- - [A White House official says Howard Lutnick will testify on Nvidia before the Senate Banking Committee after Chair Tim Scott threatened to &quot;compel&quot; him to appear &lpar;Politico&rpar;](https://www.techmeme.com/261201/p60#a261201p60)
- - [Filing: OpenAI Foundation held rights to $26.8B in for-profit OpenAI shares and $140.2B in OpenAI equity at end of 2025, making it the largest US charity &lpar;Theodore Schleifer/New York Times&rpar;](https://www.techmeme.com/261201/p59#a261201p59)<!-- TECH:END -->
+ - [How to back up your Mac after macOS 27 drops Time Capsule support](https://appleinsider.com/inside/macos-golden-gate/tips/how-to-back-up-your-mac-after-macos-27-drops-time-capsule-support?utm_source=rss)
+ - [Sources: DayOne told lenders last week it&#39;s cutting ties with Megaspeed&#39;s Malaysian unit, after Megaspeed and its subsidiaries were added to the US&#39; Entity List &lpar;Kari Soo Lindberg/Bloomberg&rpar;](https://www.techmeme.com/261202/p50#a261202p50)
+ - [Salesforce omits Agentforce annual recurring revenue in Q3, unlike previous quarters, instead reporting AI usage of 7.2B &quot;Agentic Work Units&quot;, up from 4B in Q2 &lpar;Marcus Schuler/Implicator.ai&rpar;](https://www.techmeme.com/261202/p49#a261202p49)
+ - [Rep. Brian Mast alleges Commerce&#39;s Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs &lpar;Axios&rpar;](https://www.techmeme.com/261202/p48#a261202p48)
+ - [Nvidia’s head lawyer just made Jensen Huang look even worse](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

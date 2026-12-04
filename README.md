@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation &lpar;Jennifer Hiller/Wall Street Journal&rpar;](https://www.techmeme.com/261204/p1#a261204p1)
- - [Sources: Jensen Huang held the Energy Department&#39;s Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets &lpar;CNN&rpar;](https://www.techmeme.com/261203/p72#a261203p72)
- - [How I built a UV exposure tracker with Apple Shortcuts in iPadOS 27](https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27?utm_source=rss)
- - [Memo: Coinbase CEO Brian Armstrong calls a &quot;code red&quot; to prioritize post-quantum security, saying it has been &quot;preparing for years&quot; and upgrades are &quot;underway&quot; &lpar;Lloyd Lee/Business Insider&rpar;](https://www.techmeme.com/261203/p71#a261203p71)
- - [Number of iPhone Duo optimized apps doubles again in two weeks](https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks?utm_source=rss)<!-- TECH:END -->
+ - [Sources: SK Hynix subsidiary Solidigm drops a plan to build a NAND flash memory chip factory in upstate New York; Gov. Kathy Hochul&#39;s office confirms withdrawal &lpar;Reuters&rpar;](https://www.techmeme.com/261204/p14#a261204p14)
+ - [Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses &lpar;Reuters&rpar;](https://www.techmeme.com/261204/p13#a261204p13)
+ - [A profile of Kang Wei, a financier who repeatedly tested China&#39;s securities laws; US officials say he had deeper ties to China&#39;s MSS than his wife Alice Huang &lpar;New York Times&rpar;](https://www.techmeme.com/261204/p12#a261204p12)
+ - [Leaker places iPhone 18 delay at CEO Ternus&#39; door](https://appleinsider.com/articles/26/12/04/leaker-places-iphone-18-delay-at-ceo-ternus-door?utm_source=rss)
+ - [As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang&#39;s credibility and could be impeached &lpar;Axios&rpar;](https://www.techmeme.com/261204/p11#a261204p11)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

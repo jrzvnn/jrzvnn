@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How to back up your Mac after macOS 27 drops Time Capsule support](https://appleinsider.com/inside/macos-golden-gate/tips/how-to-back-up-your-mac-after-macos-27-drops-time-capsule-support?utm_source=rss)
- - [Sources: DayOne told lenders last week it&#39;s cutting ties with Megaspeed&#39;s Malaysian unit, after Megaspeed and its subsidiaries were added to the US&#39; Entity List &lpar;Kari Soo Lindberg/Bloomberg&rpar;](https://www.techmeme.com/261202/p50#a261202p50)
- - [Salesforce omits Agentforce annual recurring revenue in Q3, unlike previous quarters, instead reporting AI usage of 7.2B &quot;Agentic Work Units&quot;, up from 4B in Q2 &lpar;Marcus Schuler/Implicator.ai&rpar;](https://www.techmeme.com/261202/p49#a261202p49)
- - [Rep. Brian Mast alleges Commerce&#39;s Jeff Kessler helped Nvidia evade export controls and says Jensen Huang has many problematic ties to Chinese research labs &lpar;Axios&rpar;](https://www.techmeme.com/261202/p48#a261202p48)
- - [Nvidia’s head lawyer just made Jensen Huang look even worse](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview)<!-- TECH:END -->
+ - [A profile of Oregon-based Panthalassa, which is building a wave-powered, floating power plant and AI data center and recently raised $250M at a $1.95B valuation &lpar;Jennifer Hiller/Wall Street Journal&rpar;](https://www.techmeme.com/261204/p1#a261204p1)
+ - [Sources: Jensen Huang held the Energy Department&#39;s Q-level security clearance from 2019 until at least March 2026, granting him access to US nuclear secrets &lpar;CNN&rpar;](https://www.techmeme.com/261203/p72#a261203p72)
+ - [How I built a UV exposure tracker with Apple Shortcuts in iPadOS 27](https://appleinsider.com/articles/26/12/04/how-i-built-a-uv-exposure-tracker-with-apple-shortcuts-in-ipados-27?utm_source=rss)
+ - [Memo: Coinbase CEO Brian Armstrong calls a &quot;code red&quot; to prioritize post-quantum security, saying it has been &quot;preparing for years&quot; and upgrades are &quot;underway&quot; &lpar;Lloyd Lee/Business Insider&rpar;](https://www.techmeme.com/261203/p71#a261203p71)
+ - [Number of iPhone Duo optimized apps doubles again in two weeks](https://appleinsider.com/articles/26/12/04/number-of-iphone-duo-optimized-apps-doubles-again-in-two-weeks?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

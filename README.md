@@ -172,9 +172,9 @@ R                        1 repo              ░░░░░░░░░░░�
 <!-- MEMES:START -->
  - 😝 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
  - 😝 [Maybe](http://9gag.com/gag/aK1wRdW)
- - 💣 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
- - 😝 [Maybe](http://9gag.com/gag/aK1wRdW)
- - 👉 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)<!-- MEMES:END -->
+ - 💣 [The finished move](http://9gag.com/gag/aNLrxK6)
+ - 😝 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
+ - 👉 [Maybe](http://9gag.com/gag/aK1wRdW)<!-- MEMES:END -->
 
 ---
 

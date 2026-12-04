@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [The human . In police](http://9gag.com/gag/ae4j8Ob)
- - 😝 [Say nothing about Loc Ness](http://9gag.com/gag/aQgPWnz)
- - 💣 [Congrats Spain](http://9gag.com/gag/aAQR8K2)
- - 😝 [Who would win in a 1v1 fight?](http://9gag.com/gag/aAQR8Lo)
- - 👉 [The human . In police](http://9gag.com/gag/ae4j8Ob)<!-- MEMES:END -->
+ - 😝 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
+ - 😝 [Maybe](http://9gag.com/gag/aK1wRdW)
+ - 💣 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)
+ - 😝 [Maybe](http://9gag.com/gag/aK1wRdW)
+ - 👉 [University of the West of England is now the first in Britain to segregate men and women in classroom. The future looks bright for England education.](http://9gag.com/gag/aj7YoOg)<!-- MEMES:END -->
 
 ---
 

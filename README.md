@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: SK Hynix subsidiary Solidigm drops a plan to build a NAND flash memory chip factory in upstate New York; Gov. Kathy Hochul&#39;s office confirms withdrawal &lpar;Reuters&rpar;](https://www.techmeme.com/261204/p14#a261204p14)
- - [Sources: new US chip export rules prompt tighter bank scrutiny of AI data center financing in Asia, as lenders worry clients may not get the required licenses &lpar;Reuters&rpar;](https://www.techmeme.com/261204/p13#a261204p13)
- - [A profile of Kang Wei, a financier who repeatedly tested China&#39;s securities laws; US officials say he had deeper ties to China&#39;s MSS than his wife Alice Huang &lpar;New York Times&rpar;](https://www.techmeme.com/261204/p12#a261204p12)
- - [Leaker places iPhone 18 delay at CEO Ternus&#39; door](https://appleinsider.com/articles/26/12/04/leaker-places-iphone-18-delay-at-ceo-ternus-door?utm_source=rss)
- - [As some Republicans turn on the president over Nvidia and China, some Trump allies fear he has tied his own fate to Huang&#39;s credibility and could be impeached &lpar;Axios&rpar;](https://www.techmeme.com/261204/p11#a261204p11)<!-- TECH:END -->
+ - [YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &quot;low-effort music&quot; that is pulling &quot;money away from human artists&quot; &lpar;Anna Nicolaou/Financial Times&rpar;](https://www.techmeme.com/261204/p35#a261204p35)
+ - [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook)
+ - [India clarifies its rules for overseas investors&#39; tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January &lpar;Jagmeet Singh/TechCrunch&rpar;](https://www.techmeme.com/261204/p34#a261204p34)
+ - [Nine Bitcoin Core developers say they are working to draft Bitcoin Improvement Proposals by the end of January to include a post-quantum signature scheme &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261204/p33#a261204p33)
+ - [TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024 &lpar;CNBC&rpar;](https://www.techmeme.com/261204/p32#a261204p32)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

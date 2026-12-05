@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [YouTube cuts off subscription royalties for AI-made music, saying it has seen a deluge of &quot;low-effort music&quot; that is pulling &quot;money away from human artists&quot; &lpar;Anna Nicolaou/Financial Times&rpar;](https://www.techmeme.com/261204/p35#a261204p35)
- - [Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook](https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook)
- - [India clarifies its rules for overseas investors&#39; tax claims, after Tiger Global lost a Supreme Court case over the sale of its $1.6B Flipkart stake in January &lpar;Jagmeet Singh/TechCrunch&rpar;](https://www.techmeme.com/261204/p34#a261204p34)
- - [Nine Bitcoin Core developers say they are working to draft Bitcoin Improvement Proposals by the end of January to include a post-quantum signature scheme &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261204/p33#a261204p33)
- - [TSMC announces another $100B investment at the groundbreaking ceremony for the fifth phase of its Phoenix campus, where it began producing chips for AI in 2024 &lpar;CNBC&rpar;](https://www.techmeme.com/261204/p32#a261204p32)<!-- TECH:END -->
+ - [Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process &lpar;Zack Whittaker/TechCrunch&rpar;](https://www.techmeme.com/261204/p49#a261204p49)
+ - [Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president &lpar;Alicia Diaz/Bloomberg&rpar;](https://www.techmeme.com/261204/p48#a261204p48)
+ - [Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 &lpar;Abner Li/9to5Google&rpar;](https://www.techmeme.com/261204/p47#a261204p47)
+ - [The House Foreign Affairs Committee says Jensen Huang &quot;claims to lack basic knowledge of Megaspeed&quot; and refuses to repeat previous denials of AI chip smuggling &lpar;Steve Kopack/NBC News&rpar;](https://www.techmeme.com/261204/p46#a261204p46)
+ - [Transcript: Jensen Huang confirmed he was aware of evidence of chip diversion to China by early 2026; Huang also said he used Messenger when he would text Trump &lpar;Bloomberg&rpar;](https://www.techmeme.com/261204/p45#a261204p45)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

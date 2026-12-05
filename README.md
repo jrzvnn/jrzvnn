@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
- - 😝 [The audacity](http://9gag.com/gag/aBZRqvx)
- - 💣 [The finished move](http://9gag.com/gag/aNLrxK6)
- - 😝 [I don&#39;t understand sign language.](http://9gag.com/gag/aVgzn22)
- - 👉 [The audacity](http://9gag.com/gag/aBZRqvx)<!-- MEMES:END -->
+ - 😝 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
+ - 😝 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
+ - 💣 [Sounds like a nice guy](http://9gag.com/gag/aAQRn3E)
+ - 😝 [The finished move](http://9gag.com/gag/aNLrxK6)
+ - 👉 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
 
 ---
 

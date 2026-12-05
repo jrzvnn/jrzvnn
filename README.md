@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Vagueposting Is Fueling AI-Related Encryption Panic](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/)
- - [Solitaire is having a moment](https://www.theverge.com/entertainment/1050453/solitaire-games-2026)
- - [A great new app for saving almost anything](https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer)
- - [&#39;Margo&#39;s Got Money Troubles&#39; leads Apple TV nominations for Critics Choice Awards](https://appleinsider.com/articles/26/12/05/margos-got-money-troubles-leads-apple-tv-nominations-for-critics-choice-awards?utm_source=rss)
- - [A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally &lpar;K. Oanh Ha/Bloomberg&rpar;](https://www.techmeme.com/261205/p8#a261205p8)<!-- TECH:END -->
+ - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
+ - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
+ - [Lawyers see Jensen Huang&#39;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p13#a261205p13)
+ - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
+ - [Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

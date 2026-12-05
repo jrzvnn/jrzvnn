@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
+ - 😝 [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
  - 😝 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
- - 💣 [Sounds like a nice guy](http://9gag.com/gag/aAQRn3E)
- - 😝 [The finished move](http://9gag.com/gag/aNLrxK6)
- - 👉 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)<!-- MEMES:END -->
+ - 💣 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
+ - 😝 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)
+ - 👉 [The finished move](http://9gag.com/gag/aNLrxK6)<!-- MEMES:END -->
 
 ---
 

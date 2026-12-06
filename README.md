@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)
- - [Fortnite launches its ‘next era’ with a new way to play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)
- - [Lawyers see Jensen Huang&#39;s testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p13#a261205p13)
- - [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)
- - [Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)<!-- TECH:END -->
+ - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
+ - [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
+ - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)
+ - [Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &lpar;The Information&rpar;](https://www.techmeme.com/261205/p14#a261205p14)
+ - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

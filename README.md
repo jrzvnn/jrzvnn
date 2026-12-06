@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [8 Best Space Heaters &lpar;2026&rpar;: Tested, Measured, and Mistreated](https://www.wired.com/gallery/the-best-space-heaters/)
- - [Akai MPC Sample Review: I Made a Beat in 5 Minutes](https://www.wired.com/review/akai-mpc-sample/)
- - [When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure &quot;policymakers are aware of them&quot; &lpar;New York Times&rpar;](https://www.techmeme.com/261206/p5#a261206p5)
- - [13 Coffee Roasters Share Tips for Better Home Brewing](https://www.cnet.com/home/kitchen-and-household/coffee-brewing-at-home-tips-from-roasters/)
- - [A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)<!-- TECH:END -->
+ - [A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech &lpar;Emily Shugerman/The San Francisco ...&rpar;](https://www.techmeme.com/261206/p11#a261206p11)
+ - [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
+ - [Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases &lpar;Jim VandeHei/Axios&rpar;](https://www.techmeme.com/261206/p10#a261206p10)
+ - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
+ - [AI labs profit from panics like the one over Anthropic&#39;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &lpar;Zeynep Tufekci/New York Times&rpar;](https://www.techmeme.com/261206/p9#a261206p9)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

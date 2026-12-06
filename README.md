@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% &lpar;Bloomberg&rpar;](https://www.techmeme.com/261205/p15#a261205p15)
- - [Brooklyn art space faces backlash after hosting Palantir holiday party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)
- - [Apple supplier Micron confirms it&#39;s not making mobile NAND storage anymore](https://appleinsider.com/articles/26/12/05/micron-confirms-its-not-making-mobile-nand-storage-anymore?utm_source=rss)
- - [Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew &lpar;The Information&rpar;](https://www.techmeme.com/261205/p14#a261205p14)
- - [Yo, one of the most pointless apps ever, is back](https://www.theverge.com/tech/1050940/yo-social-app-back)<!-- TECH:END -->
+ - [8 Best Space Heaters &lpar;2026&rpar;: Tested, Measured, and Mistreated](https://www.wired.com/gallery/the-best-space-heaters/)
+ - [Akai MPC Sample Review: I Made a Beat in 5 Minutes](https://www.wired.com/review/akai-mpc-sample/)
+ - [When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure &quot;policymakers are aware of them&quot; &lpar;New York Times&rpar;](https://www.techmeme.com/261206/p5#a261206p5)
+ - [13 Coffee Roasters Share Tips for Better Home Brewing](https://www.cnet.com/home/kitchen-and-household/coffee-brewing-at-home-tips-from-roasters/)
+ - [A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

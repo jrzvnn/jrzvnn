@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
- - 😝 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
+ - 😝 [Bold move, son.](http://9gag.com/gag/a0o8ARB)
  - 💣 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
- - 😝 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)
- - 👉 [The finished move](http://9gag.com/gag/aNLrxK6)<!-- MEMES:END -->
+ - 😝 [Not ai, but the sad state of reality](http://9gag.com/gag/a0o8AQO)
+ - 👉 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)<!-- MEMES:END -->
 
 ---
 

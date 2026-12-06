@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [First this then HIMARS on Kursk xD](http://9gag.com/gag/aXL08mV)
- - 😝 [Bold move, son.](http://9gag.com/gag/a0o8ARB)
- - 💣 [Most Accidentally embarrassing arrival](http://9gag.com/gag/a8ALPvQ)
- - 😝 [Not ai, but the sad state of reality](http://9gag.com/gag/a0o8AQO)
- - 👉 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)<!-- MEMES:END -->
+ - 😝 [Muslim protesters at the Christmas market.](http://9gag.com/gag/aNLemzK)
+ - 😝 [We are going to die in a horrible way.](http://9gag.com/gag/aj7YbMp)
+ - 💣 [You don\u2019t get it, do you?](http://9gag.com/gag/a0o8mrL)
+ - 😝 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)
+ - 👉 [Muslim protesters at the Christmas market.](http://9gag.com/gag/aNLemzK)<!-- MEMES:END -->
 
 ---
 

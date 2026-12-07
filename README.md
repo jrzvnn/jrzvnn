@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech &lpar;Emily Shugerman/The San Francisco ...&rpar;](https://www.techmeme.com/261206/p11#a261206p11)
- - [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)
- - [Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases &lpar;Jim VandeHei/Axios&rpar;](https://www.techmeme.com/261206/p10#a261206p10)
- - [The uncredited father of the CD has died](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died)
- - [AI labs profit from panics like the one over Anthropic&#39;s lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals &lpar;Zeynep Tufekci/New York Times&rpar;](https://www.techmeme.com/261206/p9#a261206p9)<!-- TECH:END -->
+ - [Micron CEO Sanjay Mehrotra says the company is &quot;pretty much out of&quot; NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs &lpar;Anton Shilov/Tom&#39;s Hardware&rpar;](https://www.techmeme.com/261206/p16#a261206p16)
+ - [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover)
+ - [Filing: China&#39;s Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on &lpar;Bloomberg&rpar;](https://www.techmeme.com/261206/p15#a261206p15)
+ - [Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent &lpar;Sarah N. Lynch/CBS News&rpar;](https://www.techmeme.com/261206/p14#a261206p14)
+ - [AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261206/p13#a261206p13)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

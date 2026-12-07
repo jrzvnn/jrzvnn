@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Micron CEO Sanjay Mehrotra says the company is &quot;pretty much out of&quot; NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs &lpar;Anton Shilov/Tom&#39;s Hardware&rpar;](https://www.techmeme.com/261206/p16#a261206p16)
- - [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover)
- - [Filing: China&#39;s Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on &lpar;Bloomberg&rpar;](https://www.techmeme.com/261206/p15#a261206p15)
- - [Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent &lpar;Sarah N. Lynch/CBS News&rpar;](https://www.techmeme.com/261206/p14#a261206p14)
- - [AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261206/p13#a261206p13)<!-- TECH:END -->
+ - [Turkish conglomerate Koc agrees to acquire a 75% stake in German data center cooling systems maker Güntner, in a deal valuing it at €1.69B, closing in H1 2027 &lpar;Bloomberg&rpar;](https://www.techmeme.com/261207/p27#a261207p27)
+ - [GTA VI&#39;s massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 &lpar;Emmett Lindner/New York Times&rpar;](https://www.techmeme.com/261207/p26#a261207p26)
+ - [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)
+ - [The Best Portable CD Players &lpar;2026&rpar;](https://www.wired.com/story/best-portable-cd-player/)
+ - [ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

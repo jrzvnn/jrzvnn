@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Couple got in a dangerous encounter](http://9gag.com/gag/a4n4prp)
+ - 😝 [Same](http://9gag.com/gag/a8AWLp3)
  - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 💣 [The Houthis struck the Faisaliah Tower in Riyadh.](http://9gag.com/gag/a0o9v3Q)
- - 😝 [I triple dog donut dare you](http://9gag.com/gag/awg0qN4)
- - 👉 [Couple got in a dangerous encounter](http://9gag.com/gag/a4n4prp)<!-- MEMES:END -->
+ - 💣 [Same](http://9gag.com/gag/a8AWLp3)
+ - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 👉 [Same](http://9gag.com/gag/a8AWLp3)<!-- MEMES:END -->
 
 ---
 

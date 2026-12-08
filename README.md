@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)
- - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
- - [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
- - [Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA &lpar;New York Times&rpar;](https://www.techmeme.com/261207/p61#a261207p61)
- - [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)<!-- TECH:END -->
+ - [Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261208/p15#a261208p15)
+ - [New York Times sues Elon Musk’s SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
+ - [Hinge’s CEO Wants You to Get Offline](https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/)
+ - [The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them](https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/)
+ - [Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings &lpar;Timmy Shen/The Block&rpar;](https://www.techmeme.com/261208/p14#a261208p14)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

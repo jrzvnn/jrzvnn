@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Mobility Global: booming AI data center demand will add an average of $300 to new car costs by 2027; sources: GM has used a $4.5B safety fund to secure chips &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261208/p15#a261208p15)
- - [New York Times sues Elon Musk’s SpaceX over Grok copyright infringement](https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright)
- - [Hinge’s CEO Wants You to Get Offline](https://www.wired.com/story/the-big-interview-podcast-jackie-jantos-hinge/)
- - [The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them](https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/)
- - [Bitcoin developers propose a new post-quantum output type utilizing a Merkle tree of Tapscript-like Scripts, as the crypto industry responds to NSA warnings &lpar;Timmy Shen/The Block&rpar;](https://www.techmeme.com/261208/p14#a261208p14)<!-- TECH:END -->
+ - [Sources: Saudi Arabia&#39;s PIF is nearing a deal to fold EA into Savvy Games, possibly in the coming weeks, with EA CEO Andrew Wilson running the combined company &lpar;Financial Times&rpar;](https://www.techmeme.com/261208/p55#a261208p55)
+ - [How Does AI Survive if You and I Aren’t Paying for It?](https://www.cnet.com/tech/services-and-software/pay-ai-models-subscriptions-tokens/)
+ - [Microsoft&#39;s December Patch Tuesday fixes 1,329 flaws, including a critical .NET Framework RCE bug that Searchlight Cyber found using OpenAI&#39;s Daybreak models &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261208/p54#a261208p54)
+ - [You Can Now Play GTA 6 on a Samsung TV Without an Xbox](https://www.cnet.com/tech/play-gta-6-on-a-samsung-tv-without-an-xbox/)
+ - [Skydance&amp;#8217;s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

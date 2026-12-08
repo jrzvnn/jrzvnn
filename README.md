@@ -170,10 +170,10 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Demented President threatens to pull his troops from Ukraine even though none are there. 25th Amendment now!](http://9gag.com/gag/aLLKK8v)
  - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 💣 [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
- - 😝 [Handle this](http://9gag.com/gag/aVgOzAO)
+ - 😝 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)
+ - 💣 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
+ - 😝 [Your child is affecting the climate](http://9gag.com/gag/aD700Zd)
  - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 ---

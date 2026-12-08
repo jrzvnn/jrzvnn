@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Turkish conglomerate Koc agrees to acquire a 75% stake in German data center cooling systems maker Güntner, in a deal valuing it at €1.69B, closing in H1 2027 &lpar;Bloomberg&rpar;](https://www.techmeme.com/261207/p27#a261207p27)
- - [GTA VI&#39;s massive launch is causing widespread PS5 and Xbox shortages in North America at major retailers; PS5 Pro secondary market prices are as high as $1,600 &lpar;Emmett Lindner/New York Times&rpar;](https://www.techmeme.com/261207/p26#a261207p26)
- - [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)
- - [The Best Portable CD Players &lpar;2026&rpar;](https://www.wired.com/story/best-portable-cd-player/)
- - [ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)<!-- TECH:END -->
+ - [Lego is beginning to ship 3D-printed parts, like this working clock gearbox](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox)
+ - [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)
+ - [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike)
+ - [Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA &lpar;New York Times&rpar;](https://www.techmeme.com/261207/p61#a261207p61)
+ - [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Same](http://9gag.com/gag/a8AWLp3)
+ - 😝 [Demented President threatens to pull his troops from Ukraine even though none are there. 25th Amendment now!](http://9gag.com/gag/aLLKK8v)
  - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 💣 [Same](http://9gag.com/gag/a8AWLp3)
- - 😝 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)
- - 👉 [Same](http://9gag.com/gag/a8AWLp3)<!-- MEMES:END -->
+ - 💣 [Collectors went extinct or what?](http://9gag.com/gag/abe553X)
+ - 😝 [Handle this](http://9gag.com/gag/aVgOzAO)
+ - 👉 [I say we release tettens in the comments..](http://9gag.com/gag/aO2qoj2)<!-- MEMES:END -->
 
 ---
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Rapidus announces Rapidus Dream, an initiative backed by Nvidia to use AI and digital twins of its fabs to accelerate advanced chip development and production &lpar;Tsubasa Suruga/Nikkei Asia&rpar;](https://www.techmeme.com/261209/p11#a261209p11)
- - [Spotify says it is laying off 5% of its workforce, or around 400 employees, as part of a broader reorganization &lpar;Diya Majumdar/Reuters&rpar;](https://www.techmeme.com/261209/p10#a261209p10)
- - [Closed-weight models accounted for ~70% of spend on OpenRouter as of November, down from ~90% a year ago; open-weight models accounted for ~78% of token usage &lpar;Christopher Mims/Wall Street Journal&rpar;](https://www.techmeme.com/261209/p9#a261209p9)
- - [Analysis: contract prices for DRAM and NAND products are decelerating, leveling off or in some cases declining; NAND spot prices have been dropping for months &lpar;Bloomberg&rpar;](https://www.techmeme.com/261209/p8#a261209p8)
- - [Sources: PaleBlueDot AI&#39;s lenders urge the neocloud startup to replace key Chinese offtaker Xiaohongshu at its South Korea and Japan sites amid US export curbs &lpar;Bloomberg&rpar;](https://www.techmeme.com/261209/p7#a261209p7)<!-- TECH:END -->
+ - [Apple Maps Look Around expands to rest of UK](https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss)
+ - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
+ - [Nvidia 8-K: Jensen Huang&#39;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint &lpar;Russell Brandom/TechCrunch&rpar;](https://www.techmeme.com/261209/p49#a261209p49)
+ - [10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&#39;s affairs, and board decisions &lpar;Kif Leswing/CNBC&rpar;](https://www.techmeme.com/261209/p48#a261209p48)
+ - [Nvidia files its 10-Q before the SEC&#39;s final deadline, days after saying it would miss the initial one and citing &quot;material weaknesses&quot; in reporting safeguards &lpar;Bloomberg&rpar;](https://www.techmeme.com/261209/p47#a261209p47)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

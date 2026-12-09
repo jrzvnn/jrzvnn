@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [\ud83d\udda4Ana de Armas ni her 20\u2019s in her 40\u2019s\ud83d\udda4](http://9gag.com/gag/aAQYrRg)
- - 💣 [We live in a society](http://9gag.com/gag/aLLKQE5)
- - 😝 [1 year old kid ran into his swinging hand](http://9gag.com/gag/a3GYdmQ)
- - 👉 [Where are you guys from?](http://9gag.com/gag/amWXL5V)<!-- MEMES:END -->
+ - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
+ - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
+ - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
+ - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
 
 ---
 

@@ -171,9 +171,9 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
+ - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
  - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [He did ask her several times](http://9gag.com/gag/aK1zgeb)
+ - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
  - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
 
 ---

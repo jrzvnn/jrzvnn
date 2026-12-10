@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple Maps Look Around expands to rest of UK](https://appleinsider.com/articles/26/12/09/apple-maps-look-around-expands-to-rest-of-uk?utm_source=rss)
- - [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/)
- - [Nvidia 8-K: Jensen Huang&#39;s salary is cut to $1 through FY 2028 and four execs get $15M each in stock; Colette Kress gets $20M more for her interim CEO stint &lpar;Russell Brandom/TechCrunch&rpar;](https://www.techmeme.com/261209/p49#a261209p49)
- - [10-Q: Nvidia discloses SEC, DOJ, Commerce, and multiple state probes into matters including Megaspeed, export controls, Huang&#39;s affairs, and board decisions &lpar;Kif Leswing/CNBC&rpar;](https://www.techmeme.com/261209/p48#a261209p48)
- - [Nvidia files its 10-Q before the SEC&#39;s final deadline, days after saying it would miss the initial one and citing &quot;material weaknesses&quot; in reporting safeguards &lpar;Bloomberg&rpar;](https://www.techmeme.com/261209/p47#a261209p47)<!-- TECH:END -->
+ - [Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks &lpar;David McCabe/New York Times&rpar;](https://www.techmeme.com/261210/p14#a261210p14)
+ - [Cloudflare CEO Matthew Prince sparks crypto industry backlash over his &quot;vagueposting&quot; about Bitcoin cryptography; some post vague claims about Cloudflare flaws &lpar;Terrence O&#39;Brien/The Verge&rpar;](https://www.techmeme.com/261210/p13#a261210p13)
+ - [Claude Code creator Boris Cherny reflects on AI coding&#39;s rise, how AI is similar to Gutenberg&#39;s printing press, and the coming era of &quot;abundant intelligence&quot; &lpar;Boris Cherny/New York Times&rpar;](https://www.techmeme.com/261210/p12#a261210p12)
+ - [SpaceX&#39;s $50B, 6GW Colossus 3 data center in Arizona&#39;s Cochise County clears a key hurdle to use the land at a contentious public hearing that lasted ~10 hours &lpar;Bloomberg&rpar;](https://www.techmeme.com/261210/p11#a261210p11)
+ - [T-Mobile Brings Back Device Upgrades for T-Mix Plans, for a Price](https://www.cnet.com/tech/mobile/t-mobile-early-upgrade-t-mix-options/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

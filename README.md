@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Jensen Huang is set to appear before the House Permanent Select Committee on Intelligence for a closed-door hearing on Thursday, his third hearing in two weeks &lpar;David McCabe/New York Times&rpar;](https://www.techmeme.com/261210/p14#a261210p14)
- - [Cloudflare CEO Matthew Prince sparks crypto industry backlash over his &quot;vagueposting&quot; about Bitcoin cryptography; some post vague claims about Cloudflare flaws &lpar;Terrence O&#39;Brien/The Verge&rpar;](https://www.techmeme.com/261210/p13#a261210p13)
- - [Claude Code creator Boris Cherny reflects on AI coding&#39;s rise, how AI is similar to Gutenberg&#39;s printing press, and the coming era of &quot;abundant intelligence&quot; &lpar;Boris Cherny/New York Times&rpar;](https://www.techmeme.com/261210/p12#a261210p12)
- - [SpaceX&#39;s $50B, 6GW Colossus 3 data center in Arizona&#39;s Cochise County clears a key hurdle to use the land at a contentious public hearing that lasted ~10 hours &lpar;Bloomberg&rpar;](https://www.techmeme.com/261210/p11#a261210p11)
- - [T-Mobile Brings Back Device Upgrades for T-Mix Plans, for a Price](https://www.cnet.com/tech/mobile/t-mobile-early-upgrade-t-mix-options/)<!-- TECH:END -->
+ - [Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards &lpar;Reuters&rpar;](https://www.techmeme.com/261210/p56#a261210p56)
+ - [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
+ - [Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261210/p55#a261210p55)
+ - [Lady Gaga Joins Witcher 4, Shocks The Game Awards Audience](https://www.cnet.com/tech/witcher-4-2028-lady-gaga/)
+ - [Fallout season 3 streams in the summer](https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

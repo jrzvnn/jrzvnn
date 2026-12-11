@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 💣 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 😝 [That was not a microdose](http://9gag.com/gag/anOYXMz)
- - 👉 [That was not a microdose](http://9gag.com/gag/anOYXMz)<!-- MEMES:END -->
+ - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
+ - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
+ - 💣 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
+ - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
+ - 👉 [Diabolical!](http://9gag.com/gag/a2MNq9Y)<!-- MEMES:END -->
 
 ---
 

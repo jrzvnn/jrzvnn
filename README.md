@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them to roll out automatic account linking to SIM cards &lpar;Reuters&rpar;](https://www.techmeme.com/261210/p56#a261210p56)
- - [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards)
- - [Rowan says it is pausing work on its Texas data center, part of a $4.2B buildout leased to a major US tech firm, while a state-ordered audit delays grid hookup &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261210/p55#a261210p55)
- - [Lady Gaga Joins Witcher 4, Shocks The Game Awards Audience](https://www.cnet.com/tech/witcher-4-2028-lady-gaga/)
- - [Fallout season 3 streams in the summer](https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video)<!-- TECH:END -->
+ - [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
+ - [A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy &lpar;Reuters&rpar;](https://www.techmeme.com/261211/p31#a261211p31)
+ - [Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E](https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/)
+ - [The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems &lpar;Maggie Eastland/Bloomberg&rpar;](https://www.techmeme.com/261211/p30#a261211p30)
+ - [OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement &lpar;OpenAI&rpar;](https://www.techmeme.com/261211/p29#a261211p29)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

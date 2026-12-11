@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
- - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
- - 💣 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
- - 😝 [Diabolical!](http://9gag.com/gag/a2MNq9Y)
- - 👉 [Diabolical!](http://9gag.com/gag/a2MNq9Y)<!-- MEMES:END -->
+ - 😝 [Age is just..](http://9gag.com/gag/arWpKA7)
+ - 😝 [When preparation meets opportunity.](http://9gag.com/gag/a9zdYNj)
+ - 💣 [Shrek?](http://9gag.com/gag/a9zdPxW)
+ - 😝 [Dirty old trick](http://9gag.com/gag/aXLbwKD)
+ - 👉 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
 
 ---
 

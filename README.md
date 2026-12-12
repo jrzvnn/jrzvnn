@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Age is just..](http://9gag.com/gag/arWpKA7)
- - 😝 [When preparation meets opportunity.](http://9gag.com/gag/a9zdYNj)
- - 💣 [Shrek?](http://9gag.com/gag/a9zdPxW)
- - 😝 [Dirty old trick](http://9gag.com/gag/aXLbwKD)
- - 👉 [Age is just..](http://9gag.com/gag/arWpKA7)<!-- MEMES:END -->
+ - 😝 [Don&#39;t drink the tap water dumbass...](http://9gag.com/gag/anOYyYn)
+ - 😝 [Better world building?](http://9gag.com/gag/a3GY77m)
+ - 💣 [Customer states rattling noise in exhaust...](http://9gag.com/gag/avW0n3n)
+ - 😝 [Don&#39;t drink the tap water dumbass...](http://9gag.com/gag/anOYyYn)
+ - 👉 [Better world building?](http://9gag.com/gag/a3GY77m)<!-- MEMES:END -->
 
 ---
 

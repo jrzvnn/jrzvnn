@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy)
- - [A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy &lpar;Reuters&rpar;](https://www.techmeme.com/261211/p31#a261211p31)
- - [Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E](https://www.cnet.com/tech/computing/matic-teases-humanoid-robot-helper-droid/)
- - [The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems &lpar;Maggie Eastland/Bloomberg&rpar;](https://www.techmeme.com/261211/p30#a261211p30)
- - [OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement &lpar;OpenAI&rpar;](https://www.techmeme.com/261211/p29#a261211p29)<!-- TECH:END -->
+ - [The Arctic Gets a Failing Report Card for 2026](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/)
+ - [The Best Gifts for Book Lovers &lpar;2026&rpar;: E-Readers, Handy Accessories, Book Sets](https://www.wired.com/story/gifts-for-book-lovers/)
+ - [Cozy Earth Cuddle Blanket Sale: Save 25 Percent](https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/)
+ - [WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
+ - [Texas&#39; grid operator: 286 of 429 data center projects seeking grid connections don&#39;t yet have a customer; it is delaying 18 projects totaling 11GW of demand &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261212/p10#a261212p10)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

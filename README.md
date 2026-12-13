@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Arctic Gets a Failing Report Card for 2026](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/)
- - [The Best Gifts for Book Lovers &lpar;2026&rpar;: E-Readers, Handy Accessories, Book Sets](https://www.wired.com/story/gifts-for-book-lovers/)
- - [Cozy Earth Cuddle Blanket Sale: Save 25 Percent](https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/)
- - [WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/)
- - [Texas&#39; grid operator: 286 of 429 data center projects seeking grid connections don&#39;t yet have a customer; it is delaying 18 projects totaling 11GW of demand &lpar;Naureen S Malik/Bloomberg&rpar;](https://www.techmeme.com/261212/p10#a261212p10)<!-- TECH:END -->
+ - [Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access &lpar;Anthropic&rpar;](https://www.techmeme.com/261212/p21#a261212p21)
+ - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
+ - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811](https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/)
+ - [A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&#39;s Lovot, Sharp&#39;s Poketomo, and more &lpar;Bloomberg&rpar;](https://www.techmeme.com/261212/p18#a261212p18)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

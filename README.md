@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic asked 490K people what they wanted from AI: globally, the top desire was for safer AI, but in lower-income countries it was better access &lpar;Anthropic&rpar;](https://www.techmeme.com/261212/p21#a261212p21)
- - [Survey: time spent on Instagram, TikTok, Facebook, gambling is most regretted; 36% of 18-29 year-olds wish they&#39;d spent a lot or all their free time differently &lpar;Derek Thompson&rpar;](https://www.techmeme.com/261212/p20#a261212p20)
- - [Deep dive on the online gambling boom&#39;s effects on New Jersey, a state that pushed hard for legalization; in Oct. NJ&#39;s AG unveiled rules to flag at-risk bettors &lpar;NBC News&rpar;](https://www.techmeme.com/261212/p19#a261212p19)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 13, #811](https://www.cnet.com/tech/gaming/todays-nyt-connections-sports-edition-hints-and-answers-for-sunday-dec-13-811/)
- - [A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X&#39;s Lovot, Sharp&#39;s Poketomo, and more &lpar;Bloomberg&rpar;](https://www.techmeme.com/261212/p18#a261212p18)<!-- TECH:END -->
+ - [Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#39;s exports to local government-backed data centers sitting idle &lpar;Bloomberg&rpar;](https://www.techmeme.com/261213/p17#a261213p17)
+ - [Apple&#39;s M4 iPad Air dips to $599, save $150 with delivery by Christmas](https://appleinsider.com/articles/26/12/13/apples-m4-ipad-air-dips-to-599-save-150-with-delivery-by-christmas?utm_source=rss)
+ - [Apple&#39;s early 2027 launches will include iPhones, MacBook Neo](https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo?utm_source=rss)
+ - [This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look](https://www.cnet.com/tech/dji-china-headquarters-sky-city/)
+ - [Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules &lpar;Financial Times&rpar;](https://www.techmeme.com/261213/p16#a261213p16)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

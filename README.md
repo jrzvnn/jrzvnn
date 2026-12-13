@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Don&#39;t drink the tap water dumbass...](http://9gag.com/gag/anOYyYn)
+ - 😝 [Honesty is the best policy](http://9gag.com/gag/axWNDXn)
+ - 😝 [Gotye Sues Doechii For $10 Million Over &#39;Somebody I Used To Know&#39; Sample In Her Biggest Hit](http://9gag.com/gag/aAQYw5o)
+ - 💣 [Can you see the spinning flying bird? Whenever you pause the video, it will disappear.](http://9gag.com/gag/awgr5A8)
  - 😝 [Better world building?](http://9gag.com/gag/a3GY77m)
- - 💣 [Customer states rattling noise in exhaust...](http://9gag.com/gag/avW0n3n)
- - 😝 [Don&#39;t drink the tap water dumbass...](http://9gag.com/gag/anOYyYn)
- - 👉 [Better world building?](http://9gag.com/gag/a3GY77m)<!-- MEMES:END -->
+ - 👉 [Customer states rattling noise in exhaust...](http://9gag.com/gag/avW0n3n)<!-- MEMES:END -->
 
 ---
 

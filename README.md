@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China&#39;s exports to local government-backed data centers sitting idle &lpar;Bloomberg&rpar;](https://www.techmeme.com/261213/p17#a261213p17)
- - [Apple&#39;s M4 iPad Air dips to $599, save $150 with delivery by Christmas](https://appleinsider.com/articles/26/12/13/apples-m4-ipad-air-dips-to-599-save-150-with-delivery-by-christmas?utm_source=rss)
- - [Apple&#39;s early 2027 launches will include iPhones, MacBook Neo](https://appleinsider.com/articles/26/12/13/apples-early-2027-launches-will-include-iphones-macbook-neo?utm_source=rss)
- - [This Tech HQ Looks Like an Unfinished Tetris Game. I Got an Inside Look](https://www.cnet.com/tech/dji-china-headquarters-sky-city/)
- - [Sources: US-China AI talks planned for the G20 in Miami stall, as Beijing questions their value after the US gave it no notice of new remote chip access rules &lpar;Financial Times&rpar;](https://www.techmeme.com/261213/p16#a261213p16)<!-- TECH:END -->
+ - [SMIC co-founder Xie Zhifeng says China&#39;s chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions &lpar;Shane Downing/Tom&#39;s Hardware&rpar;](https://www.techmeme.com/261214/p8#a261214p8)
+ - [China&#39;s rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom &lpar;Keith Bradsher/New York Times&rpar;](https://www.techmeme.com/261214/p7#a261214p7)
+ - [India&#39;s Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract &lpar;Sanjai P R/Bloomberg&rpar;](https://www.techmeme.com/261214/p6#a261214p6)
+ - [China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China&#39;s export control list in July restricted its access to rare earths &lpar;Bloomberg&rpar;](https://www.techmeme.com/261214/p5#a261214p5)
+ - [Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261214/p4#a261214p4)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [SMIC co-founder Xie Zhifeng says China&#39;s chipmakers, once a year behind TSMC, are now five or six years behind, and the gap is widening amid US restrictions &lpar;Shane Downing/Tom&#39;s Hardware&rpar;](https://www.techmeme.com/261214/p8#a261214p8)
- - [China&#39;s rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom &lpar;Keith Bradsher/New York Times&rpar;](https://www.techmeme.com/261214/p7#a261214p7)
- - [India&#39;s Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract &lpar;Sanjai P R/Bloomberg&rpar;](https://www.techmeme.com/261214/p6#a261214p6)
- - [China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China&#39;s export control list in July restricted its access to rare earths &lpar;Bloomberg&rpar;](https://www.techmeme.com/261214/p5#a261214p5)
- - [Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261214/p4#a261214p4)<!-- TECH:END -->
+ - [Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules &lpar;Reuters&rpar;](https://www.techmeme.com/261215/p5#a261215p5)
+ - [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft&#39;s rate &lpar;Julie Bort/TechCrunch&rpar;](https://www.techmeme.com/261215/p4#a261215p4)
+ - [Columbia Promo Codes: 15% Off | December 2026](https://www.wired.com/story/columbia-promo-code/)
+ - [Google Workspace Promo Codes: 14% Off for December 2026](https://www.wired.com/story/google-workspace-promo-code/)
+ - [TurboTax Full Service Coupons This December 2026](https://www.wired.com/story/turbotax-coupon/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

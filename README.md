@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, four chips compliant with US export rules &lpar;Reuters&rpar;](https://www.techmeme.com/261215/p5#a261215p5)
- - [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU cluster to a customer within hours at a 12% premium to Microsoft&#39;s rate &lpar;Julie Bort/TechCrunch&rpar;](https://www.techmeme.com/261215/p4#a261215p4)
- - [Columbia Promo Codes: 15% Off | December 2026](https://www.wired.com/story/columbia-promo-code/)
- - [Google Workspace Promo Codes: 14% Off for December 2026](https://www.wired.com/story/google-workspace-promo-code/)
- - [TurboTax Full Service Coupons This December 2026](https://www.wired.com/story/turbotax-coupon/)<!-- TECH:END -->
+ - [An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261215/p53#a261215p53)
+ - [Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay &lpar;Anthropic&rpar;](https://www.techmeme.com/261215/p52#a261215p52)
+ - [Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup &lpar;Forbes&rpar;](https://www.techmeme.com/261215/p51#a261215p51)
+ - [LG Adds Cyan to High-End RGB TV for CES 2027](https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/)
+ - [Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M &lpar;Debby Wu/Bloomberg&rpar;](https://www.techmeme.com/261215/p50#a261215p50)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

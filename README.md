@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [An interview with new Boston Dynamics CEO Rohit Prasad, as the company faces US and Chinese competition and seeks to commercialize its Atlas humanoid robot &lpar;Samantha Kelly/Bloomberg&rpar;](https://www.techmeme.com/261215/p53#a261215p53)
- - [Study: AI has added an estimated 0.3-1 percentage points to annual US labor productivity growth since 2025 but has not visibly affected unemployment or pay &lpar;Anthropic&rpar;](https://www.techmeme.com/261215/p52#a261215p52)
- - [Sources: Mercor was hit by a major cyberattack late last month, causing Google to suspend its work with the startup &lpar;Forbes&rpar;](https://www.techmeme.com/261215/p51#a261215p51)
- - [LG Adds Cyan to High-End RGB TV for CES 2027](https://www.cnet.com/tech/lg-adds-cyan-high-end-rgb-tv-ces-2027/)
- - [Texas Gov. Greg Abbott says TSMC has picked Brazos County for a $22.6B semiconductor manufacturing campus; the state will provide grants of more than $260M &lpar;Debby Wu/Bloomberg&rpar;](https://www.techmeme.com/261215/p50#a261215p50)<!-- TECH:END -->
+ - [Apple already wants to expand its Iowa data center](https://appleinsider.com/articles/26/12/16/apple-already-wants-to-expand-its-iowa-data-center?utm_source=rss)
+ - [My Favorite Little Weird Game Handheld Got a Price Drop. What’s Next for the Playdate?](https://www.cnet.com/tech/gaming/my-favorite-little-weird-game-handheld-got-a-price-drop-whats-next-for-playdate/)
+ - [Avride’s delivery robots are taking over Jersey City — your town could be next](https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion)
+ - [Playdate is getting a $30 price cut](https://www.theverge.com/games/1057147/panic-playdate-price-cut)
+ - [Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

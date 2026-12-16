@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple already wants to expand its Iowa data center](https://appleinsider.com/articles/26/12/16/apple-already-wants-to-expand-its-iowa-data-center?utm_source=rss)
- - [My Favorite Little Weird Game Handheld Got a Price Drop. What’s Next for the Playdate?](https://www.cnet.com/tech/gaming/my-favorite-little-weird-game-handheld-got-a-price-drop-whats-next-for-playdate/)
- - [Avride’s delivery robots are taking over Jersey City — your town could be next](https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion)
- - [Playdate is getting a $30 price cut](https://www.theverge.com/games/1057147/panic-playdate-price-cut)
- - [Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/)<!-- TECH:END -->
+ - [Apple&#39;s document handling in Epic vs Apple lawsuit subject of yet another Epic complaint](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss)
+ - [Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p66#a261216p66)
+ - [Meta Adds Teen Safety Protections to Facebook and Instragram](https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/)
+ - [This Tool Blocks Google AI Overviews, Gives Us the Power to Choose Online](https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/)
+ - [Pirate library Anna&#39;s Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action &lpar;Alex Lekander/CyberInsider&rpar;](https://www.techmeme.com/261216/p65#a261216p65)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

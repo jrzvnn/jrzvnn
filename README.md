@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
- - 😝 [22-Year-Old Teacher Arrested After Having S*x With 17-Year-Old Boy For 3.5 Hours While Husband Was Out Hunting](http://9gag.com/gag/avW08K5)
+ - 😝 [Something is missing..](http://9gag.com/gag/avW0ogW)
+ - 😝 [...](http://9gag.com/gag/anOY5m5)
  - 💣 [Time to go public *Repost &#39;22?](http://9gag.com/gag/aK1zjwj)
- - 😝 [We got nuke on mordor before gta6 on pc](http://9gag.com/gag/a9zdRro)
- - 👉 [22-Year-Old Teacher Arrested After Having S*x With 17-Year-Old Boy For 3.5 Hours While Husband Was Out Hunting](http://9gag.com/gag/avW08K5)<!-- MEMES:END -->
+ - 😝 [Something is missing..](http://9gag.com/gag/avW0ogW)
+ - 👉 [...](http://9gag.com/gag/anOY5m5)<!-- MEMES:END -->
 
 ---
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple&#39;s document handling in Epic vs Apple lawsuit subject of yet another Epic complaint](https://appleinsider.com/articles/26/12/16/apples-document-handling-in-epic-vs-apple-lawsuit-subject-of-yet-another-epic-complaint?utm_source=rss)
- - [Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p66#a261216p66)
- - [Meta Adds Teen Safety Protections to Facebook and Instragram](https://www.cnet.com/news/social-media/meta-rolls-out-teen-safety-protections-what-about-youtube-tiktok/)
- - [This Tool Blocks Google AI Overviews, Gives Us the Power to Choose Online](https://www.cnet.com/tech/eff-new-browser-extension-blocks-ai-overviews/)
- - [Pirate library Anna&#39;s Archive says it is ceasing operations after losing access to its servers, data, and most donations in a suspected enforcement action &lpar;Alex Lekander/CyberInsider&rpar;](https://www.techmeme.com/261216/p65#a261216p65)<!-- TECH:END -->
+ - [Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261216/p72#a261216p72)
+ - [$119 lab test for Apple Health from Quest Diagnostics Labs now available](https://appleinsider.com/articles/26/12/17/119-lab-test-for-apple-health-from-quest-diagnostics-labs-now-available?utm_source=rss)
+ - [A State Department memo in June warned of &quot;industrial-scale&quot; AI chip diversion to China worth $1.2B+; source: Commerce &quot;took no action&quot; on 12 flagged companies &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261216/p71#a261216p71)
+ - [Trump says Amazon and Microsoft will be allowed to sign the White House&#39;s voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p70#a261216p70)
+ - [Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

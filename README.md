@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: Howard Lutnick did little in response to a March warning from staff that billions of dollars of Nvidia chips were being illegally diverted to China &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261216/p72#a261216p72)
- - [$119 lab test for Apple Health from Quest Diagnostics Labs now available](https://appleinsider.com/articles/26/12/17/119-lab-test-for-apple-health-from-quest-diagnostics-labs-now-available?utm_source=rss)
- - [A State Department memo in June warned of &quot;industrial-scale&quot; AI chip diversion to China worth $1.2B+; source: Commerce &quot;took no action&quot; on 12 flagged companies &lpar;Josh Boswell/CBS News&rpar;](https://www.techmeme.com/261216/p71#a261216p71)
- - [Trump says Amazon and Microsoft will be allowed to sign the White House&#39;s voluntary AI safety accord, signed by Nvidia, OpenAI, Meta, and others in September &lpar;Reuters&rpar;](https://www.techmeme.com/261216/p70#a261216p70)
- - [Tired of Generative AI? Adobe Just Added an Off Switch to Photoshop and Lightroom](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)<!-- TECH:END -->
+ - [Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar &lpar;Randall Williams/Bloomberg&rpar;](https://www.techmeme.com/261217/p15#a261217p15)
+ - [Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#39;s Azure outage, disrupting flights, school software, and business apps &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/261217/p14#a261217p14)
+ - [A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records &lpar;Benjamin Breen/Res Obscura&rpar;](https://www.techmeme.com/261217/p13#a261217p13)
+ - [Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks &lpar;New York Times&rpar;](https://www.techmeme.com/261217/p12#a261217p12)
+ - [Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker&#39;s support for the broader industry &lpar;Financial Times&rpar;](https://www.techmeme.com/261217/p11#a261217p11)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

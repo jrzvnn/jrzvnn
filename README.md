@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Vertical, which is developing an &quot;AI teammate&quot; for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum &lpar;Ingrid Lunden/Resilience Media&rpar;](https://www.techmeme.com/261217/p39#a261217p39)
- - [The Halide camera app is now faster at capturing photos](https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora)
- - [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing)
- - [Govee&#39;s security flaw shows the risks of putting everyday appliances online](https://appleinsider.com/articles/26/12/17/govees-security-flaw-shows-the-risks-of-putting-everyday-appliances-online?utm_source=rss)
- - [Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 &lpar;Anhata Rooprai/Reuters&rpar;](https://www.techmeme.com/261217/p38#a261217p38)<!-- TECH:END -->
+ - [Google Now Shows Only 3 Search Pages Unless You Sign In](https://www.cnet.com/tech/services-and-software/google-search-restricted-login/)
+ - [AT&amp;T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach &lpar;Elias Schisgall/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p56#a261217p56)
+ - [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
+ - [LG Indoor Cam review: A sleek &amp; reliable camera for Apple Home with a polished experience](https://appleinsider.com/articles/26/12/17/lg-indoor-cam-review-a-sleek-reliable-camera-for-apple-home-with-a-polished-experience?utm_source=rss)
+ - [H&amp;#038;R Block to Pay $5M Over Steering Eligible Filers Away From Free Taxes. See if You Qualify](https://www.cnet.com/tech/services-and-software/hr-block-5-million-settlement-misleading-filers-free-taxes/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google Now Shows Only 3 Search Pages Unless You Sign In](https://www.cnet.com/tech/services-and-software/google-search-restricted-login/)
- - [AT&amp;T agrees to pay $59M to settle allegations from 43 state AGs that it failed to protect customer data in a 2019-2020 breach of 70M+ records and a 2024 breach &lpar;Elias Schisgall/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p56#a261217p56)
- - [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale)
- - [LG Indoor Cam review: A sleek &amp; reliable camera for Apple Home with a polished experience](https://appleinsider.com/articles/26/12/17/lg-indoor-cam-review-a-sleek-reliable-camera-for-apple-home-with-a-polished-experience?utm_source=rss)
- - [H&amp;#038;R Block to Pay $5M Over Steering Eligible Filers Away From Free Taxes. See if You Qualify](https://www.cnet.com/tech/services-and-software/hr-block-5-million-settlement-misleading-filers-free-taxes/)<!-- TECH:END -->
+ - [A family sues SpaceX, alleging Grok fueled a man&#39;s betting addiction and then gave him suicide instructions; it&#39;s the first known wrongful death suit over Grok &lpar;Julie Jargon/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p63#a261217p63)
+ - [Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor](https://www.cnet.com/tech/dreame-pulls-out-of-ces-2027/)
+ - [The Gear That’s Helping Me Become a Minimalist Traveler](https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/)
+ - [iPad mini 8 teardown reveals smaller battery, iPhone Duo-level repairability](https://appleinsider.com/articles/26/12/17/ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-level-repairability?utm_source=rss)
+ - [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -173,7 +173,7 @@ R                        1 repo              ░░░░░░░░░░░�
  - 😝 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
  - 😝 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
  - 💣 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
- - 😝 [There were like 3 good things on the internet. Now one of them is gone.](http://9gag.com/gag/a8AWEd1)
+ - 😝 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)
  - 👉 [HOLY F**K Someone used GPT Astra 6.3 to visualize a lip reader\u2019s interpretation of what Trump and Epstein were saying in 1992.](http://9gag.com/gag/aAQYbmo)<!-- MEMES:END -->
 
 ---

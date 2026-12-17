@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Teamworks, a sports industry operations software maker, raised $390M at a $2.1B valuation and closed its acquisition of Synergy Sports from Sportradar &lpar;Randall Williams/Bloomberg&rpar;](https://www.techmeme.com/261217/p15#a261217p15)
- - [Microsoft says an internal security scan triggered a dormant bug that caused Sunday&#39;s Azure outage, disrupting flights, school software, and business apps &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/261217/p14#a261217p14)
- - [A historian details using Claude Fable to find a previously unknown 1593 lawsuit against Shakespeare, by testing hundreds of spellings in garbled OCR records &lpar;Benjamin Breen/Res Obscura&rpar;](https://www.techmeme.com/261217/p13#a261217p13)
- - [Interviews with representatives of 21 hacking groups reveal that 14 groups used AI for hacking, as AI makes cyberattacks more efficient by automating tasks &lpar;New York Times&rpar;](https://www.techmeme.com/261217/p12#a261217p12)
- - [Neocloud and data center companies backed by Nvidia, including Nscale and Firmus, face setbacks, testing the AI chipmaker&#39;s support for the broader industry &lpar;Financial Times&rpar;](https://www.techmeme.com/261217/p11#a261217p11)<!-- TECH:END -->
+ - [Vertical, which is developing an &quot;AI teammate&quot; for engineers in aerospace, defense, energy, and robotics, raised a $15M seed led by Founders Fund and Creandum &lpar;Ingrid Lunden/Resilience Media&rpar;](https://www.techmeme.com/261217/p39#a261217p39)
+ - [The Halide camera app is now faster at capturing photos](https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora)
+ - [Spotify will let you stream your own uploaded music and podcast files anywhere](https://www.theverge.com/entertainment/1058193/spotify-local-files-streaming-sharing)
+ - [Govee&#39;s security flaw shows the risks of putting everyday appliances online](https://appleinsider.com/articles/26/12/17/govees-security-flaw-shows-the-risks-of-putting-everyday-appliances-online?utm_source=rss)
+ - [Micron plans to invest $25B to build its first US advanced packaging facility for high-bandwidth memory chips in New York, expected to begin production in 2031 &lpar;Anhata Rooprai/Reuters&rpar;](https://www.techmeme.com/261217/p38#a261217p38)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

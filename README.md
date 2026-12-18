@@ -170,9 +170,9 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Ain&#39;t no way](http://9gag.com/gag/amWXgpj)
  - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 💣 [Ain&#39;t no way](http://9gag.com/gag/amWXgpj)
+ - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
+ - 💣 [Is it A or B?](http://9gag.com/gag/amWXg3V)
  - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
  - 👉 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
 

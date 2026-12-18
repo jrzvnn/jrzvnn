@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo &lpar;Angus Whitley/Bloomberg&rpar;](https://www.techmeme.com/261217/p69#a261217p69)
- - [A look at Africa&#39;s growing &quot;gold farming&quot; industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot &lpar;BBC&rpar;](https://www.techmeme.com/261217/p68#a261217p68)
- - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
- - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
- - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
+ - [Filing: Qualcomm says it is cutting jobs globally, as soaring memory prices drive a slump in smartphone sales; it plans to cut ~5% of Alphawave employees &lpar;Reuters&rpar;](https://www.techmeme.com/261218/p9#a261218p9)
+ - [The UK ICO reports 1,371 cyber incidents affecting personal data from July to September, the highest since 2019, and says 100+ attacks hit the UK each week &lpar;Robert Booth/The Guardian&rpar;](https://www.techmeme.com/261218/p8#a261218p8)
+ - [Best Electric Bikes &lpar;2026&rpar;: Commuting, Cargo Bikes, Mountain Biking](https://www.wired.com/gallery/best-electric-bikes/)
+ - [You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say](https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/)
+ - [At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power &lpar;Theo Baker/The San Francisco Standard&rpar;](https://www.techmeme.com/261218/p7#a261218p7)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

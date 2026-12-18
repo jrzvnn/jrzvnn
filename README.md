@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more &lpar;Sabrina Ortiz/The Deep View&rpar;](https://www.techmeme.com/261218/p20#a261218p20)
- - [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p19#a261218p19)
- - [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen&#39;s top intelligence score with 40%+ fewer output tokens &lpar;MacKenzie Sigalos/CNBC&rpar;](https://www.techmeme.com/261218/p18#a261218p18)
- - [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/)
- - [A US judge approves Disney&#39;s $20M deal to license Character.AI&#39;s tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids &lpar;Steven Church/Bloomberg&rpar;](https://www.techmeme.com/261218/p17#a261218p17)<!-- TECH:END -->
+ - [Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261218/p33#a261218p33)
+ - [Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program &lpar;Annie Palmer/CNBC&rpar;](https://www.techmeme.com/261218/p32#a261218p32)
+ - [An air traffic controller turned whistleblower tells Congress that the FAA&#39;s rollout of an AI tool is confusing controllers and putting flight safety at risk &lpar;Allyson Versprille/Bloomberg&rpar;](https://www.techmeme.com/261218/p31#a261218p31)
+ - [AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks](https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/)
+ - [A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&#39;s TOT Power Control was based on &quot;speculation&quot; &lpar;Blake Brittain/Reuters&rpar;](https://www.techmeme.com/261218/p30#a261218p30)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

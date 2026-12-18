@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A family sues SpaceX, alleging Grok fueled a man&#39;s betting addiction and then gave him suicide instructions; it&#39;s the first known wrongful death suit over Grok &lpar;Julie Jargon/Wall Street Journal&rpar;](https://www.techmeme.com/261217/p63#a261217p63)
- - [Dreame Pulls Out of CES 2027, Leaving a Huge Hole on the Show Floor](https://www.cnet.com/tech/dreame-pulls-out-of-ces-2027/)
- - [The Gear That’s Helping Me Become a Minimalist Traveler](https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/)
- - [iPad mini 8 teardown reveals smaller battery, iPhone Duo-level repairability](https://appleinsider.com/articles/26/12/17/ipad-mini-8-teardown-reveals-smaller-battery-iphone-duo-level-repairability?utm_source=rss)
- - [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble)<!-- TECH:END -->
+ - [Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo &lpar;Angus Whitley/Bloomberg&rpar;](https://www.techmeme.com/261217/p69#a261217p69)
+ - [A look at Africa&#39;s growing &quot;gold farming&quot; industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot &lpar;BBC&rpar;](https://www.techmeme.com/261217/p68#a261217p68)
+ - [Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March &lpar;Kyle Baird/The Block&rpar;](https://www.techmeme.com/261217/p67#a261217p67)
+ - [The FTC and DOJ say &quot;reverse acquihire transactions&quot; are subject to mandatory antitrust review and companies must notify the federal government about them &lpar;Leah Nylen/Bloomberg&rpar;](https://www.techmeme.com/261217/p66#a261217p66)
+ - [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

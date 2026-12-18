@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Filing: Qualcomm says it is cutting jobs globally, as soaring memory prices drive a slump in smartphone sales; it plans to cut ~5% of Alphawave employees &lpar;Reuters&rpar;](https://www.techmeme.com/261218/p9#a261218p9)
- - [The UK ICO reports 1,371 cyber incidents affecting personal data from July to September, the highest since 2019, and says 100+ attacks hit the UK each week &lpar;Robert Booth/The Guardian&rpar;](https://www.techmeme.com/261218/p8#a261218p8)
- - [Best Electric Bikes &lpar;2026&rpar;: Commuting, Cargo Bikes, Mountain Biking](https://www.wired.com/gallery/best-electric-bikes/)
- - [You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say](https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/)
- - [At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power &lpar;Theo Baker/The San Francisco Standard&rpar;](https://www.techmeme.com/261218/p7#a261218p7)<!-- TECH:END -->
+ - [Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more &lpar;Sabrina Ortiz/The Deep View&rpar;](https://www.techmeme.com/261218/p20#a261218p20)
+ - [OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p19#a261218p19)
+ - [Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen&#39;s top intelligence score with 40%+ fewer output tokens &lpar;MacKenzie Sigalos/CNBC&rpar;](https://www.techmeme.com/261218/p18#a261218p18)
+ - [A Kill Switch for AI Chips Is a Security Nightmare](https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/)
+ - [A US judge approves Disney&#39;s $20M deal to license Character.AI&#39;s tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids &lpar;Steven Church/Bloomberg&rpar;](https://www.techmeme.com/261218/p17#a261218p17)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

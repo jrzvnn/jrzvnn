@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261218/p33#a261218p33)
- - [Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program &lpar;Annie Palmer/CNBC&rpar;](https://www.techmeme.com/261218/p32#a261218p32)
- - [An air traffic controller turned whistleblower tells Congress that the FAA&#39;s rollout of an AI tool is confusing controllers and putting flight safety at risk &lpar;Allyson Versprille/Bloomberg&rpar;](https://www.techmeme.com/261218/p31#a261218p31)
- - [AI-Driven Cyberattacks Hit State Unemployment Websites, Leaving Some Down for Weeks](https://www.cnet.com/tech/services-and-software/ai-driven-cybersecurity-attacks-unemployment-systems/)
- - [A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain&#39;s TOT Power Control was based on &quot;speculation&quot; &lpar;Blake Brittain/Reuters&rpar;](https://www.techmeme.com/261218/p30#a261218p30)<!-- TECH:END -->
+ - [Meta adds a feature called Interests letting Muse share users&#39; interests and shopping preferences with Facebook and Instagram; it is on by default for new users &lpar;Ina Fried/Axios&rpar;](https://www.techmeme.com/261218/p43#a261218p43)
+ - [Sources: Jensen Huang aggressively pushed back against the Biden administration&#39;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice &lpar;New York Times&rpar;](https://www.techmeme.com/261218/p42#a261218p42)
+ - [OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 &lpar;Jay Peters/The Verge&rpar;](https://www.techmeme.com/261218/p41#a261218p41)
+ - [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
+ - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
+ - 😝 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
  - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
+ - 💣 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
  - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 💣 [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
- - 👉 [Is it A or B?](http://9gag.com/gag/amWXg3V)<!-- MEMES:END -->
+ - 👉 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)<!-- MEMES:END -->
 
 ---
 

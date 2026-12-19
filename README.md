@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Meta adds a feature called Interests letting Muse share users&#39; interests and shopping preferences with Facebook and Instagram; it is on by default for new users &lpar;Ina Fried/Axios&rpar;](https://www.techmeme.com/261218/p43#a261218p43)
- - [Sources: Jensen Huang aggressively pushed back against the Biden administration&#39;s AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice &lpar;New York Times&rpar;](https://www.techmeme.com/261218/p42#a261218p42)
- - [OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 &lpar;Jay Peters/The Verge&rpar;](https://www.techmeme.com/261218/p41#a261218p41)
- - [Linux app support fixes one of the Googlebooks’ biggest problems](https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab)
- - [Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case](https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/)<!-- TECH:END -->
+ - [Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft &lpar;New York Times&rpar;](https://www.techmeme.com/261218/p48#a261218p48)
+ - [OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p47#a261218p47)
+ - [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; &lpar;Sam McCandlish/Anthropic&rpar;](https://www.techmeme.com/261218/p46#a261218p46)
+ - [A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#39;s ouster, but clears him of commodities fraud &lpar;Kate Knibbs/Wired&rpar;](https://www.techmeme.com/261218/p45#a261218p45)
+ - [OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p44#a261218p44)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

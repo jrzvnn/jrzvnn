@@ -171,9 +171,9 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 😝 [Yes, please](http://9gag.com/gag/ae4NQEb)
+ - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
  - 💣 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 😝 [Yes, please](http://9gag.com/gag/ae4NQEb)
+ - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
  - 👉 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)<!-- MEMES:END -->
 
 ---

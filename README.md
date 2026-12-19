@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Best AT&amp;T Plan &lpar;2026&rpar;: From Value to Elite](https://www.wired.com/story/best-atandt-plan/)
- - [The Best Sonos Deals &lpar;2026&rpar;: 30% Off Soundbars and Speakers](https://www.wired.com/story/best-sonos-deals-december-2026/)
- - [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
- - [A look at Micron&#39;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &lpar;CNBC&rpar;](https://www.techmeme.com/261219/p9#a261219p9)
- - [The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing](https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/)<!-- TECH:END -->
+ - [Anthropic&#39;s plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is &lpar;Nathan Lambert/Interconnects AI&rpar;](https://www.techmeme.com/261219/p12#a261219p12)
+ - [AirPods Max 2 return to record-low $399 during Amazon&#39;s last-minute sale](https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss)
+ - [Q&amp;A with Axa CEO Thomas Buberl on AI&#39;s impact on his insurance company and the insurance industry, why using Chinese models may become &quot;unavoidable&quot;, and more &lpar;Lee Harris/Financial Times&rpar;](https://www.techmeme.com/261219/p11#a261219p11)
+ - [The Verge’s 2026 holiday gift guide for kids](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026)
+ - [The year AI got better, and the backlash got worse](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

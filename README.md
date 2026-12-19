@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Sources: FAA officials push for AI to take over some air traffic duties; an official said at a Nov. meeting FAA plans to let AI direct high-altitude aircraft &lpar;New York Times&rpar;](https://www.techmeme.com/261218/p48#a261218p48)
- - [OpenAI study of its researchers: Codex-made research design decisions rose 16x from April to November; staff were unsure what their agent did 43% of the time &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p47#a261218p47)
- - [Anthropic says it will block LLM pretraining research starting with its next Opus model and expects it to be &quot;unpopular&quot; but &quot;the right thing to do for safety&quot; &lpar;Sam McCandlish/Anthropic&rpar;](https://www.techmeme.com/261218/p46#a261218p46)
- - [A US jury convicts a soldier of wire fraud for using classified info on Polymarket bets on Maduro&#39;s ouster, but clears him of commodities fraud &lpar;Kate Knibbs/Wired&rpar;](https://www.techmeme.com/261218/p45#a261218p45)
- - [OpenAI says its models can write inference software for unfamiliar chips, building a Kimi K3 kernel for Etched in 28 hours that neared its performance ceiling &lpar;OpenAI&rpar;](https://www.techmeme.com/261218/p44#a261218p44)<!-- TECH:END -->
+ - [Best AT&amp;T Plan &lpar;2026&rpar;: From Value to Elite](https://www.wired.com/story/best-atandt-plan/)
+ - [The Best Sonos Deals &lpar;2026&rpar;: 30% Off Soundbars and Speakers](https://www.wired.com/story/best-sonos-deals-december-2026/)
+ - [The ‘Dune’ Universe Hates AI Weapons. We All Should](https://www.wired.com/story/dune-ai-weapons-warfare/)
+ - [A look at Micron&#39;s planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment &lpar;CNBC&rpar;](https://www.techmeme.com/261219/p9#a261219p9)
+ - [The Biggest Finding of a 20-Year Cosmological Survey Is That Something Is Missing](https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

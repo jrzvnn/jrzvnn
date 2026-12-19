@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 💣 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 😝 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)
- - 👉 [Actually, she has a very honest face.](http://9gag.com/gag/agQygGv)<!-- MEMES:END -->
+ - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
+ - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
+ - 💣 [Draft time](http://9gag.com/gag/a6Dwq4q)
+ - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
+ - 👉 [Draft time](http://9gag.com/gag/a6Dwq4q)<!-- MEMES:END -->
 
 ---
 

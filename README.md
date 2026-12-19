@@ -171,9 +171,9 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
- - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
+ - 😝 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
  - 💣 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
- - 😝 [Is it A or B?](http://9gag.com/gag/amWXg3V)
+ - 😝 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)
  - 👉 [Luigi Mangione got 35 years](http://9gag.com/gag/aMd1Evx)<!-- MEMES:END -->
 
 ---

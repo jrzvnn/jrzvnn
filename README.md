@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Crimea tonight\u2026.](http://9gag.com/gag/aQgqgV8)
+ - 😝 [When you only have One Fan](http://9gag.com/gag/ap1q94B)
  - 😝 [Dew it](http://9gag.com/gag/aEMw0Ax)
- - 💣 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
- - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
- - 👉 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
+ - 💣 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)
+ - 😝 [When you only have One Fan](http://9gag.com/gag/ap1q94B)
+ - 👉 [Dew it](http://9gag.com/gag/aEMw0Ax)<!-- MEMES:END -->
 
 ---
 

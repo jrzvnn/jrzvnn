@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
- - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
+ - 😝 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
+ - 😝 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)
  - 💣 [Draft time](http://9gag.com/gag/a6Dwq4q)
- - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
- - 👉 [Draft time](http://9gag.com/gag/a6Dwq4q)<!-- MEMES:END -->
+ - 😝 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
+ - 👉 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
 
 ---
 

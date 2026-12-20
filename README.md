@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [S&amp;P Global: 60% to 80% of data centers in India, Asia&#39;s second-largest data center market, could face high water stress this decade, as public backlash grows &lpar;Financial Times&rpar;](https://www.techmeme.com/261220/p9#a261220p9)
- - [Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia &lpar;Michael Gibney/Fierce Biotech&rpar;](https://www.techmeme.com/261220/p8#a261220p8)
- - [Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades &lpar;Charles Gorrivan/Bloomberg&rpar;](https://www.techmeme.com/261220/p7#a261220p7)
- - [Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 &lpar;Nikkei Asia&rpar;](https://www.techmeme.com/261220/p6#a261220p6)
- - [Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit &lpar;Natalie Breymeyer/Axios&rpar;](https://www.techmeme.com/261220/p5#a261220p5)<!-- TECH:END -->
+ - [Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated &lpar;Financial Times&rpar;](https://www.techmeme.com/261220/p11#a261220p11)
+ - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
+ - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
+ - [The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models](https://www.wired.com/story/best-atandt-iphone-deal/)
+ - [This Screen-Free Digital Camera Makes It Painless to Print Photos](https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -170,10 +170,10 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
- - 😝 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)
- - 💣 [Draft time](http://9gag.com/gag/a6Dwq4q)
- - 😝 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
+ - 😝 [Crimea tonight\u2026.](http://9gag.com/gag/aQgqgV8)
+ - 😝 [Dew it](http://9gag.com/gag/aEMw0Ax)
+ - 💣 [Every boy pays for kisses.](http://9gag.com/gag/aVgOgj2)
+ - 😝 [Draft time](http://9gag.com/gag/a6Dwq4q)
  - 👉 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)<!-- MEMES:END -->
 
 ---

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &lpar;Ionut Arghire/SecurityWeek&rpar;](https://www.techmeme.com/261219/p16#a261219p16)
- - [A look at Shenzhen&#39;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &lpar;Gill Plimmer/Financial Times&rpar;](https://www.techmeme.com/261219/p15#a261219p15)
- - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/)
- - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/)<!-- TECH:END -->
+ - [S&amp;P Global: 60% to 80% of data centers in India, Asia&#39;s second-largest data center market, could face high water stress this decade, as public backlash grows &lpar;Financial Times&rpar;](https://www.techmeme.com/261220/p9#a261220p9)
+ - [Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia &lpar;Michael Gibney/Fierce Biotech&rpar;](https://www.techmeme.com/261220/p8#a261220p8)
+ - [Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades &lpar;Charles Gorrivan/Bloomberg&rpar;](https://www.techmeme.com/261220/p7#a261220p7)
+ - [Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 &lpar;Nikkei Asia&rpar;](https://www.techmeme.com/261220/p6#a261220p6)
+ - [Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit &lpar;Natalie Breymeyer/Axios&rpar;](https://www.techmeme.com/261220/p5#a261220p5)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

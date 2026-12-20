@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)
- - [Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats?utm_source=rss)
- - [Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#39;s memory and CPU use by 40% each &lpar;Paul Sawers/The New Stack&rpar;](https://www.techmeme.com/261220/p16#a261220p16)
- - [Jellyfish: Grok&#39;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude &lpar;Aaron Tilley/The Information&rpar;](https://www.techmeme.com/261220/p15#a261220p15)
- - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)<!-- TECH:END -->
+ - [AI&#39;s &quot;new physics of cyber&quot; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261220/p19#a261220p19)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 21, #1023](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-21-puzzle-1023/)
+ - [Today’s NYT Connections Hints and Answers for Monday, Dec. 21, #1289](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-21-puzzle-1289/)
+ - [Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 21, #2011](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-21-puzzle-2011/)
+ - [Japan FTC confirms third-party support for iOS features in 2027](https://appleinsider.com/articles/26/12/20/japan-ftc-confirms-third-party-support-for-ios-features-in-2027?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated &lpar;Financial Times&rpar;](https://www.techmeme.com/261220/p11#a261220p11)
- - [Sonos’ original Ace headphones are a great buy at $120 off](https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale)
- - [The US is supercharging car dependency](https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit)
- - [The Best AT&amp;T iPhone Deals: Trade-Ins, Plans, and iPhone Models](https://www.wired.com/story/best-atandt-iphone-deal/)
- - [This Screen-Free Digital Camera Makes It Painless to Print Photos](https://www.wired.com/story/await-rolling-square-screen-free-digital-camera-makes-getting-real-prints-painless/)<!-- TECH:END -->
+ - [Apple TV&#39;s &#39;Silo&#39; spinoff could be called &#39;Evergreen&#39;](https://appleinsider.com/articles/26/12/20/apple-tvs-silo-spinoff-could-be-called-evergreen?utm_source=rss)
+ - [Grok Build uses AI to compile iOS apps in a cloud virtual Mac, with caveats](https://appleinsider.com/articles/26/12/20/grok-builds-uses-ai-to-compile-ios-apps-in-a-cloud-virtual-mac-with-caveats?utm_source=rss)
+ - [Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code&#39;s memory and CPU use by 40% each &lpar;Paul Sawers/The New Stack&rpar;](https://www.techmeme.com/261220/p16#a261220p16)
+ - [Jellyfish: Grok&#39;s usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude &lpar;Aaron Tilley/The Information&rpar;](https://www.techmeme.com/261220/p15#a261220p15)
+ - [The Verge’s 2026 holiday gift guide](https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

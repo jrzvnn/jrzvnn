@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [When you only have One Fan](http://9gag.com/gag/ap1q94B)
  - 😝 [Dew it](http://9gag.com/gag/aEMw0Ax)
+ - 😝 [Before and after opening](http://9gag.com/gag/a8AW6m3)
  - 💣 [Ruh roh - that&#39;s not good](http://9gag.com/gag/ayq5NKp)
- - 😝 [When you only have One Fan](http://9gag.com/gag/ap1q94B)
- - 👉 [Dew it](http://9gag.com/gag/aEMw0Ax)<!-- MEMES:END -->
+ - 😝 [Dew it](http://9gag.com/gag/aEMw0Ax)
+ - 👉 [Before and after opening](http://9gag.com/gag/a8AW6m3)<!-- MEMES:END -->
 
 ---
 

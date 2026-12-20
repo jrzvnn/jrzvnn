@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
+ - [A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe &lpar;Ionut Arghire/SecurityWeek&rpar;](https://www.techmeme.com/261219/p16#a261219p16)
+ - [A look at Shenzhen&#39;s AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China &lpar;Gill Plimmer/Financial Times&rpar;](https://www.techmeme.com/261219/p15#a261219p15)
  - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 20, #2010](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-20-puzzle-2010/)
  - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 20, #1022](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-20-puzzle-1022/)
- - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/)
- - [Amazon&#39;s AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 &lpar;Esther Fung/Wall Street Journal&rpar;](https://www.techmeme.com/261219/p14#a261219p14)
- - [These are our favorite on-sale gifts you can still grab ahead of Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)<!-- TECH:END -->
+ - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 20, #1288](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-20-puzzle-1288/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

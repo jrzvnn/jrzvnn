@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [SchoolDash: just 32% of 6,439 secondary schools and colleges in England made &quot;substantive&quot; AI policy references on their websites; &lt;1% said they had banned AI &lpar;Andrew Jack/Financial Times&rpar;](https://www.techmeme.com/261220/p23#a261220p23)
- - [OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact &lpar;OpenAI&rpar;](https://www.techmeme.com/261220/p22#a261220p22)
- - [Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom&#39;s sustainability &lpar;Bloomberg&rpar;](https://www.techmeme.com/261220/p21#a261220p21)
- - [How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers&#39; favorite AI tool before he could take it down &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261220/p20#a261220p20)
- - [AI&#39;s &quot;new physics of cyber&quot; favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access &lpar;Satya Nadella/sn scratchpad&rpar;](https://www.techmeme.com/261220/p19#a261220p19)<!-- TECH:END -->
+ - [Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse &lpar;Thomas Wasson/FreightWaves&rpar;](https://www.techmeme.com/261221/p9#a261221p9)
+ - [AirPods Max 2 return to record-low $399 during Amazon&#39;s last-minute sale](https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss)
+ - [Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander &lpar;Tamara Djurickovic/Tech.eu&rpar;](https://www.techmeme.com/261221/p8#a261221p8)
+ - [A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261221/p7#a261221p7)
+ - [Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261221/p6#a261221p6)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

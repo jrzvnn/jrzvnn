@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse &lpar;Thomas Wasson/FreightWaves&rpar;](https://www.techmeme.com/261221/p9#a261221p9)
- - [AirPods Max 2 return to record-low $399 during Amazon&#39;s last-minute sale](https://appleinsider.com/articles/26/12/19/airpods-max-2-return-to-record-low-399-during-amazons-last-minute-sale?utm_source=rss)
- - [Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander &lpar;Tamara Djurickovic/Tech.eu&rpar;](https://www.techmeme.com/261221/p8#a261221p8)
- - [A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop &lpar;Alicia Park/Forbes&rpar;](https://www.techmeme.com/261221/p7#a261221p7)
- - [Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M &lpar;Nick Lichtenberg/Fortune&rpar;](https://www.techmeme.com/261221/p6#a261221p6)<!-- TECH:END -->
+ - [Save $180 on Apple&#39;s 11-inch M4 iPad Air with an exclusive $569 deal](https://appleinsider.com/articles/26/12/17/save-180-on-apples-11-inch-m4-ipad-air-with-an-exclusive-569-deal?utm_source=rss)
+ - [AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B &lpar;Business Insider&rpar;](https://www.techmeme.com/261221/p33#a261221p33)
+ - [A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance](https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/)
+ - [Anthropic details Claude&#39;s alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL &lpar;Anthropic&rpar;](https://www.techmeme.com/261221/p32#a261221p32)
+ - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Terramaster D4-320U review: Space-efficient storage for racks](https://appleinsider.com/articles/26/12/22/terramaster-d4-320u-review-space-efficient-storage-for-racks?utm_source=rss)
- - [Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads](https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/)
- - [Amazon’s New AI Agent, Instinct, Can Browse and Shop but Can’t Buy](https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/)
- - [Google launches Antigravity apps for Android and iOS; they&#39;re not currently available in the European Economic Area, the UK, or Switzerland &lpar;Ana Maria Constantin/The Next Web&rpar;](https://www.techmeme.com/261221/p47#a261221p47)
- - [What Does the Shake-Up at Nvidia Mean for the Gaming Industry?](https://www.cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry/)<!-- TECH:END -->
+ - [Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p6#a261222p6)
+ - [Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose &lpar;Financial Times&rpar;](https://www.techmeme.com/261222/p5#a261222p5)
+ - [Sources: China&#39;s state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls &lpar;Cheng Leng/Financial Times&rpar;](https://www.techmeme.com/261222/p4#a261222p4)
+ - [Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work &lpar;@artificialanlys&rpar;](https://www.techmeme.com/261222/p3#a261222p3)
+ - [Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks &lpar;Carl Franzen/VentureBeat&rpar;](https://www.techmeme.com/261222/p2#a261222p2)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

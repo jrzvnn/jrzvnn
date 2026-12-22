@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Save $180 on Apple&#39;s 11-inch M4 iPad Air with an exclusive $569 deal](https://appleinsider.com/articles/26/12/17/save-180-on-apples-11-inch-m4-ipad-air-with-an-exclusive-569-deal?utm_source=rss)
- - [AI training data startup Micro1 agrees to acquire AI coding startup OpenHands for $100M+, paid mostly in stock that values Micro1 at $8B &lpar;Business Insider&rpar;](https://www.techmeme.com/261221/p33#a261221p33)
- - [A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance](https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/)
- - [Anthropic details Claude&#39;s alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL &lpar;Anthropic&rpar;](https://www.techmeme.com/261221/p32#a261221p32)
- - [The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas](https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale)<!-- TECH:END -->
+ - [Terramaster D4-320U review: Space-efficient storage for racks](https://appleinsider.com/articles/26/12/22/terramaster-d4-320u-review-space-efficient-storage-for-racks?utm_source=rss)
+ - [Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads](https://www.cnet.com/tech/metas-muse-ai-agent-data-collection-targeted-ads/)
+ - [Amazon’s New AI Agent, Instinct, Can Browse and Shop but Can’t Buy](https://www.cnet.com/tech/amazons-new-ai-agent-instinct-can-browse-shop-cant-buy/)
+ - [Google launches Antigravity apps for Android and iOS; they&#39;re not currently available in the European Economic Area, the UK, or Switzerland &lpar;Ana Maria Constantin/The Next Web&rpar;](https://www.techmeme.com/261221/p47#a261221p47)
+ - [What Does the Shake-Up at Nvidia Mean for the Gaming Industry?](https://www.cnet.com/tech/nvidia-shake-up-mean-for-gaming-industry/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

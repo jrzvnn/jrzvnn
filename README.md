@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Treat your iPhone Duo like a $2000 computer, and you&#39;ll be fine](https://appleinsider.com/articles/26/12/22/treat-your-iphone-duo-like-a-2000-computer-and-youll-be-fine?utm_source=rss)
- - [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
- - [South Korean App Store giving users notice that Apple broke the law](https://appleinsider.com/articles/26/12/22/south-korean-app-store-giving-users-notice-that-apple-broke-the-law?utm_source=rss)
- - [Apple Music may get Instagram Stories-style previews for albums and playlists](https://appleinsider.com/articles/26/12/22/apple-music-may-get-instagram-stories-style-previews-for-albums-and-playlists?utm_source=rss)
- - [Cheap stuff that doesn’t suck, take 4](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)<!-- TECH:END -->
+ - [Don&#39;t let Claude save your website passwords even though it can](https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss)
+ - [Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice &quot;inspired by&quot; real writers without permission &lpar;Noam Scheiber/New York Times&rpar;](https://www.techmeme.com/261222/p40#a261222p40)
+ - [OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident &lpar;OpenAI&rpar;](https://www.techmeme.com/261222/p39#a261222p39)
+ - [Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6](https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/)
+ - [Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more &lpar;Ethan Mollick/One Useful Thing&rpar;](https://www.techmeme.com/261222/p38#a261222p38)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

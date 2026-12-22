@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Data shows a slowdown in US entry-level hiring in fields with major AI exposure, like software development; overall workforce numbers remain strong &lpar;New York Times&rpar;](https://www.techmeme.com/261222/p6#a261222p6)
- - [Analysis: UK financial firms reported 241 material cyber incidents in the first 11 months of 2026, including a record 89 in November, as AI-powered attacks rose &lpar;Financial Times&rpar;](https://www.techmeme.com/261222/p5#a261222p5)
- - [Sources: China&#39;s state planner summoned CXMT and YMTC last week to assess their stocks of DUV lithography equipment and spare parts amid new US export controls &lpar;Cheng Leng/Financial Times&rpar;](https://www.techmeme.com/261222/p4#a261222p4)
- - [Artificial Analysis: Kimi K3.2 Flash improves on K3.1 Pro in physics and coding, matching MiniMax-M4 in intelligence and GPT-6.3 Astra in agentic knowledge work &lpar;@artificialanlys&rpar;](https://www.techmeme.com/261222/p3#a261222p3)
- - [Reflection releases Beam 2.0 Base, an 839B-parameter MoE model, making its weights available only through its Trusted Access Program, citing safety risks &lpar;Carl Franzen/VentureBeat&rpar;](https://www.techmeme.com/261222/p2#a261222p2)<!-- TECH:END -->
+ - [Treat your iPhone Duo like a $2000 computer, and you&#39;ll be fine](https://appleinsider.com/articles/26/12/22/treat-your-iphone-duo-like-a-2000-computer-and-youll-be-fine?utm_source=rss)
+ - [FTC sues Roblox for allegedly misleading parents about child safety](https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit)
+ - [South Korean App Store giving users notice that Apple broke the law](https://appleinsider.com/articles/26/12/22/south-korean-app-store-giving-users-notice-that-apple-broke-the-law?utm_source=rss)
+ - [Apple Music may get Instagram Stories-style previews for albums and playlists](https://appleinsider.com/articles/26/12/22/apple-music-may-get-instagram-stories-style-previews-for-albums-and-playlists?utm_source=rss)
+ - [Cheap stuff that doesn’t suck, take 4](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

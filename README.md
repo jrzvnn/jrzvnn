@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 😝 [Getting tired of this](http://9gag.com/gag/aPxvPeB)
- - 💣 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
- - 😝 [Getting tired of this](http://9gag.com/gag/aPxvPeB)
- - 👉 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)<!-- MEMES:END -->
+ - 😝 [Know your place you trash! It&#39;s Devon you disrespect](http://9gag.com/gag/aRLQZyj)
+ - 💣 [Would you rather live in a world without AI?](http://9gag.com/gag/a9zdv3K)
+ - 😝 [Filipino OF Model Surprises 600 Kids With Christmas Gifts In Her Hometown](http://9gag.com/gag/aj7rOgg)
+ - 👉 [Know your place you trash! It&#39;s Devon you disrespect](http://9gag.com/gag/aRLQZyj)<!-- MEMES:END -->
 
 ---
 

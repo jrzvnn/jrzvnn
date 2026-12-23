@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
  - 😝 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 💣 [Yes indeed](http://9gag.com/gag/aK1zvKO)
  - 😝 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
- - 👉 [Yes indeed](http://9gag.com/gag/aK1zvKO)<!-- MEMES:END -->
+ - 💣 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 😝 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 👉 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)<!-- MEMES:END -->
 
 ---
 

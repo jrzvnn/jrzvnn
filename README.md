@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)
+ - 😝 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
  - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 💣 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)
+ - 💣 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)
  - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 👉 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)<!-- MEMES:END -->
+ - 👉 [I have seen enough early days 4chan to know what is going on.](http://9gag.com/gag/aXLb7bd)<!-- MEMES:END -->
 
 ---
 

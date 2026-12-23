@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Don&#39;t let Claude save your website passwords even though it can](https://appleinsider.com/articles/26/12/22/dont-let-claude-save-your-website-passwords-even-though-it-can?utm_source=rss)
- - [Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice &quot;inspired by&quot; real writers without permission &lpar;Noam Scheiber/New York Times&rpar;](https://www.techmeme.com/261222/p40#a261222p40)
- - [OpenAI says every research job involving inference now needs an approved safety case, enforced via its Control Room system, following the Hugging Face incident &lpar;OpenAI&rpar;](https://www.techmeme.com/261222/p39#a261222p39)
- - [Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6](https://www.cnet.com/tech/services-and-software/anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6/)
- - [Claude Opus 5.6 hands-on: across 5,327 computer-based real-world job tasks, 52% of its work was ready to use, 33% needed 30 minutes or less of fixes, and more &lpar;Ethan Mollick/One Useful Thing&rpar;](https://www.techmeme.com/261222/p38#a261222p38)<!-- TECH:END -->
+ - [An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president &lpar;ProPublica&rpar;](https://www.techmeme.com/261222/p50#a261222p50)
+ - [Bitcoin and Zcash surge after Anthropic published &quot;rough notes&quot; on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin &lpar;Muyao Shen/Bloomberg&rpar;](https://www.techmeme.com/261222/p49#a261222p49)
+ - [Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants &lpar;Washington Post&rpar;](https://www.techmeme.com/261222/p48#a261222p48)
+ - [Trump says the chip export bill Congress passed unanimously could drive chip stocks &quot;down very substantially&quot;, and says &quot;we&#39;ll see&quot; when asked if he&#39;ll sign it &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261222/p47#a261222p47)
+ - [OpenAI&#39;s funding issues raise questions about whether Oracle&#39;s top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 &lpar;Sebastian Pellejero/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p46#a261222p46)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

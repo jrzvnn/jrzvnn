@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 😝 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)
  - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 💣 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)
+ - 💣 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)
  - 😝 [Yes indeed](http://9gag.com/gag/aK1zvKO)
- - 👉 [Contest winners \ud83c\udfc6](http://9gag.com/gag/a5VdwKg)<!-- MEMES:END -->
+ - 👉 [Highly trained martial artist woman is giving her 100/100, average Joe is smiling](http://9gag.com/gag/amWXx8y)<!-- MEMES:END -->
 
 ---
 

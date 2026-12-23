@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [An analysis shows how World Liberty Financial funneled $366M to crypto wallets associated with Trump and his sons, including more than $256M to the president &lpar;ProPublica&rpar;](https://www.techmeme.com/261222/p50#a261222p50)
- - [Bitcoin and Zcash surge after Anthropic published &quot;rough notes&quot; on cryptography, including a Claude review of a proposed post-quantum upgrade for Bitcoin &lpar;Muyao Shen/Bloomberg&rpar;](https://www.techmeme.com/261222/p49#a261222p49)
- - [Investigation: 35 ex-Flock staff say execs rejected plans to curb police misuse; Flock priced some deals to avoid council votes and helped cities seek grants &lpar;Washington Post&rpar;](https://www.techmeme.com/261222/p48#a261222p48)
- - [Trump says the chip export bill Congress passed unanimously could drive chip stocks &quot;down very substantially&quot;, and says &quot;we&#39;ll see&quot; when asked if he&#39;ll sign it &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261222/p47#a261222p47)
- - [OpenAI&#39;s funding issues raise questions about whether Oracle&#39;s top AI customer can pay for capacity, even as Oracle says its buildout is funded through FY 2030 &lpar;Sebastian Pellejero/Wall Street Journal&rpar;](https://www.techmeme.com/261222/p46#a261222p46)<!-- TECH:END -->
+ - [Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more &lpar;Dwarkesh Patel/Dwarkesh Podcast&rpar;](https://www.techmeme.com/261223/p4#a261223p4)
+ - [Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom &lpar;Financial Times&rpar;](https://www.techmeme.com/261223/p3#a261223p3)
+ - [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
+ - [Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh&#39;s &quot;Hot&quot; list &lpar;JFrog Security Research&rpar;](https://www.techmeme.com/261223/p2#a261223p2)
+ - [Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues &lpar;Anthropic&rpar;](https://www.techmeme.com/261223/p1#a261223p1)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

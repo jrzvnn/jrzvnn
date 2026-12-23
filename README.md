@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 23, #821](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/)
- - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
- - [2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)
- - [M5 MacBook Air with 24GB RAM, 1TB SSD plunges to $1,499 in year-end price war](https://appleinsider.com/articles/26/12/23/m5-macbook-air-with-24gb-ram-1tb-ssd-plunges-to-1499-in-year-end-price-war?utm_source=rss)
- - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 23](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-23-2026/)<!-- TECH:END -->
+ - [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
+ - [Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261223/p30#a261223p30)
+ - [How to use SteamCMD to install game servers using macOS Terminal](https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss)
+ - [The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)
+ - [Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M &lpar;Meir Orbach/CTech&rpar;](https://www.techmeme.com/261223/p29#a261223p29)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

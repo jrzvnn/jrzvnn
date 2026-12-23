@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Q&amp;A with Physical Intelligence co-founder Sergey Levine on robots learning from real-world outcomes and not just from simulations, continual learning, and more &lpar;Dwarkesh Patel/Dwarkesh Podcast&rpar;](https://www.techmeme.com/261223/p4#a261223p4)
- - [Analysis: 115 global life sciences equipment makers gained ~$270B in market value from early April to mid-December as investors bet on an AI drug discovery boom &lpar;Financial Times&rpar;](https://www.techmeme.com/261223/p3#a261223p3)
- - [Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place](https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/)
- - [Researchers detail a campaign using 8,000+ malicious AI coding skills to deliver a Windows infostealer, with some pushed to the top of skills.sh&#39;s &quot;Hot&quot; list &lpar;JFrog Security Research&rpar;](https://www.techmeme.com/261223/p2#a261223p2)
- - [Anthropic says its OSS Scanner initiative has enrolled 594 open-source projects and sent 85,077 vulnerability reports, with maintainers patching 21,337 issues &lpar;Anthropic&rpar;](https://www.techmeme.com/261223/p1#a261223p1)<!-- TECH:END -->
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 23, #821](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-23-puzzle-821/)
+ - [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
+ - [2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)
+ - [M5 MacBook Air with 24GB RAM, 1TB SSD plunges to $1,499 in year-end price war](https://appleinsider.com/articles/26/12/23/m5-macbook-air-with-24gb-ram-1tb-ssd-plunges-to-1499-in-year-end-price-war?utm_source=rss)
+ - [Today’s NYT Mini Crossword Answers for Wednesday, Dec. 23](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-23-2026/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist &lpar;Times of India&rpar;](https://www.techmeme.com/261224/p19#a261224p19)
- - [MacBook Pro Christmas deals slash prices by up to $1,000](https://appleinsider.com/articles/26/12/24/macbook-pro-christmas-deals-slash-prices-by-up-to-1000?utm_source=rss)
- - [Congress Passes Bill Banning Death and War Bets on Prediction Markets](https://www.cnet.com/news/politics/congress-passes-bill-banning-death-and-war-bets-on-prediction-markets/)
- - [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
- - [Someone got macOS running on an Oppo tablet](https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss)<!-- TECH:END -->
+ - [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261224/p24#a261224p24)
+ - [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &lpar;Benjamin Oreskes/New York Times&rpar;](https://www.techmeme.com/261224/p23#a261224p23)
+ - [Happy holidays and Merry Christmas, from AppleInsider](https://appleinsider.com/articles/26/12/24/happy-holidays-and-merry-christmas-from-appleinsider?utm_source=rss)
+ - [The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via &quot;Cyber Effects as a Service&quot; &lpar;Dustin Volz/New York Times&rpar;](https://www.techmeme.com/261224/p22#a261224p22)
+ - [You Don’t Need AI to Fix Your Stupid Smart TV](https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

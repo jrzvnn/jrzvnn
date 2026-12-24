@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level &lpar;Abigail Tobias/Financial Times&rpar;](https://www.techmeme.com/261224/p12#a261224p12)
- - [How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261224/p11#a261224p11)
- - [A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale &lpar;Anthropic&rpar;](https://www.techmeme.com/261224/p10#a261224p10)
- - [Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks &lpar;Microsoft Security Blog&rpar;](https://www.techmeme.com/261224/p9#a261224p9)
- - [A review of Anthropic&#39;s 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &quot;proved in Lean&quot; labels mask major gaps &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261224/p8#a261224p8)<!-- TECH:END -->
+ - [OpenAI shares details and images of the group wedding its 17 EIM-1 agents held in a 3D game they built, with an opera and guests including its chief scientist &lpar;Times of India&rpar;](https://www.techmeme.com/261224/p19#a261224p19)
+ - [MacBook Pro Christmas deals slash prices by up to $1,000](https://appleinsider.com/articles/26/12/24/macbook-pro-christmas-deals-slash-prices-by-up-to-1000?utm_source=rss)
+ - [Congress Passes Bill Banning Death and War Bets on Prediction Markets](https://www.cnet.com/news/politics/congress-passes-bill-banning-death-and-war-bets-on-prediction-markets/)
+ - [Aqara’s feature-rich smart thermostat is 25 percent off for today only](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale)
+ - [Someone got macOS running on an Oppo tablet](https://appleinsider.com/articles/26/12/24/someone-got-macos-running-on-an-oppo-tablet?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

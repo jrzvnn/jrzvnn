@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Tesla delivers first steering-wheel-less Cybercab to private buyer](https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet)
- - [Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out attacks &lpar;Sarah Perez/TechCrunch&rpar;](https://www.techmeme.com/261223/p30#a261223p30)
- - [How to use SteamCMD to install game servers using macOS Terminal](https://appleinsider.com/inside/macos/tips/how-to-use-steamcmd-to-install-game-servers-using-macos-terminal?utm_source=rss)
- - [The New York Times Embraces Photoshop Again Now That Adobe Lets You Turn Off AI](https://www.cnet.com/tech/generative-ai-adobe-added-off-switch-photoshop-and-lightroom/)
- - [Palo Alto Networks agrees to buy two-year-old Terra Security, whose AI agents simulate cyberattacks to find flaws, sources say for ~$550M; Terra has raised $38M &lpar;Meir Orbach/CTech&rpar;](https://www.techmeme.com/261223/p29#a261223p29)<!-- TECH:END -->
+ - [The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 &lpar;Reuters&rpar;](https://www.techmeme.com/261223/p38#a261223p38)
+ - [Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&#39;s November 2025 lawsuit alleging it misrepresented its safety measures &lpar;Alejandro Serrano/The Texas Tribune&rpar;](https://www.techmeme.com/261223/p37#a261223p37)
+ - [Alexa Tablet 12 Pro review: Great for media, less so for work](https://appleinsider.com/articles/26/12/24/alexa-tablet-12-pro-review-great-for-media-less-so-for-work?utm_source=rss)
+ - [Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)
+ - [A letter shows the SEC pressed Anthropic to use &quot;super intelligence&quot;, Trump&#39;s preferred term for AI, before the company added the term to its IPO prospectus &lpar;Shira Ovide/Washington Post&rpar;](https://www.techmeme.com/261223/p36#a261223p36)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

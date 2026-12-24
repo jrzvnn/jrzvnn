@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 &lpar;Reuters&rpar;](https://www.techmeme.com/261223/p38#a261223p38)
- - [Roblox agrees to pay $75M and implement child safety reforms to settle the Texas AG&#39;s November 2025 lawsuit alleging it misrepresented its safety measures &lpar;Alejandro Serrano/The Texas Tribune&rpar;](https://www.techmeme.com/261223/p37#a261223p37)
- - [Alexa Tablet 12 Pro review: Great for media, less so for work](https://appleinsider.com/articles/26/12/24/alexa-tablet-12-pro-review-great-for-media-less-so-for-work?utm_source=rss)
- - [Friend’s $999 Monthly AI Pendant Plan Now Costs Almost as Much as Your Rent](https://www.cnet.com/tech/services-and-software/friend-ai-pendant-plan-999-monthly-subscription/)
- - [A letter shows the SEC pressed Anthropic to use &quot;super intelligence&quot;, Trump&#39;s preferred term for AI, before the company added the term to its IPO prospectus &lpar;Shira Ovide/Washington Post&rpar;](https://www.techmeme.com/261223/p36#a261223p36)<!-- TECH:END -->
+ - [Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level &lpar;Abigail Tobias/Financial Times&rpar;](https://www.techmeme.com/261224/p12#a261224p12)
+ - [How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261224/p11#a261224p11)
+ - [A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale &lpar;Anthropic&rpar;](https://www.techmeme.com/261224/p10#a261224p10)
+ - [Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks &lpar;Microsoft Security Blog&rpar;](https://www.techmeme.com/261224/p9#a261224p9)
+ - [A review of Anthropic&#39;s 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues &quot;proved in Lean&quot; labels mask major gaps &lpar;Symbolic Software&rpar;](https://www.techmeme.com/261224/p8#a261224p8)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

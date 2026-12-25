@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers &lpar;Greg Otto/CyberScoop&rpar;](https://www.techmeme.com/261224/p24#a261224p24)
- - [Gov. Kathy Hochul signs a law that restricts the development of large data centers in New York, creating some of the most stringent data center rules in the US &lpar;Benjamin Oreskes/New York Times&rpar;](https://www.techmeme.com/261224/p23#a261224p23)
- - [Happy holidays and Merry Christmas, from AppleInsider](https://appleinsider.com/articles/26/12/24/happy-holidays-and-merry-christmas-from-appleinsider?utm_source=rss)
- - [The Pentagon releases a cyber strategy that aims to embed private contractors more deeply into its cyberattack operations via &quot;Cyber Effects as a Service&quot; &lpar;Dustin Volz/New York Times&rpar;](https://www.techmeme.com/261224/p22#a261224p22)
- - [You Don’t Need AI to Fix Your Stupid Smart TV](https://www.cnet.com/tech/home-entertainment/using-ai-to-vibe-code-your-tv-is-stupid/)<!-- TECH:END -->
+ - [Filing: Meta staff discussed how AI answers could hurt sites used for training; one said &quot;we&#39;re benefitting from their content without sharing the benefits&lpar;$&rpar;&quot; &lpar;Dominic Preston/The Verge&rpar;](https://www.techmeme.com/261224/p26#a261224p26)
+ - [METR&#39;s Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed &lpar;Ajeya Cotra/@ajeya_cotra&rpar;](https://www.techmeme.com/261224/p25#a261224p25)
+ - [Today’s NYT Wordle Hints, Answer and Help for Friday, Dec. 25, #2015](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-25-puzzle-2015/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Dec. 25, #1027](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-25-puzzle-1027/)
+ - [Today’s NYT Connections Hints and Answers for Friday, Dec. 25, #1293](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-25-puzzle-1293/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

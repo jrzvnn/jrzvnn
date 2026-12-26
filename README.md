@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
+ - [One song can ruin your entire Apple Music algorithm &amp; there needs to be a fix](https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss)
+ - [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&#39;s dying; the bottom will fall out of the software industry &lpar;Steven Troughton-Smith/High Caffeine ...&rpar;](https://www.techmeme.com/261226/p9#a261226p9)
  - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)
  - [Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &lpar;Cristina Criddle/Financial Times&rpar;](https://www.techmeme.com/261226/p8#a261226p8)
- - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)
- - [Five apps Malcolm Owen uses every day](https://appleinsider.com/articles/26/12/26/five-apps-malcolm-owen-uses-every-day?utm_source=rss)
- - [What&#39;s on your desk as 2026 ends, William Gallagher?](https://appleinsider.com/articles/26/12/26/whats-on-your-desk-as-2026-ends-william-gallagher?utm_source=rss)<!-- TECH:END -->
+ - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 26, #2016](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-26-puzzle-2016/)
- - [Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &lpar;Angelina Chapin/The Cut&rpar;](https://www.techmeme.com/261225/p15#a261225p15)
- - [‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford](https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/)
- - [A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns &lpar;Fang Wu/@wufang40615703&rpar;](https://www.techmeme.com/261225/p14#a261225p14)
- - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)<!-- TECH:END -->
+ - [A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261226/p5#a261226p5)
+ - [Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail &lpar;Josh Spero/Financial Times&rpar;](https://www.techmeme.com/261226/p4#a261226p4)
+ - [Filing: Meta spends &quot;somewhere north of $100M in an annual run rate&quot; for news content, including an October 2024 deal worth $11.2M/year for &quot;real-time AI use&quot; &lpar;Lara O&#39;Reilly/Business Insider&rpar;](https://www.techmeme.com/261226/p3#a261226p3)
+ - [Chinese state media: China&#39;s National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference &lpar;Bloomberg&rpar;](https://www.techmeme.com/261226/p2#a261226p2)
+ - [Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink&#39;s 11K+ active satellites &lpar;Rafe Rosner-Uddin/Financial Times&rpar;](https://www.techmeme.com/261226/p1#a261226p1)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [New Apple Watch for Christmas? Do these 6 things first](https://appleinsider.com/articles/26/12/26/new-apple-watch-for-christmas-do-these-6-things-first?utm_source=rss)
- - [I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)
- - [What to do first with that new Apple Vision Pro under the Christmas Tree](https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss)
- - [Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027](https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/)
- - [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)<!-- TECH:END -->
+ - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)
+ - [Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &lpar;Cristina Criddle/Financial Times&rpar;](https://www.techmeme.com/261226/p8#a261226p8)
+ - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)
+ - [Five apps Malcolm Owen uses every day](https://appleinsider.com/articles/26/12/26/five-apps-malcolm-owen-uses-every-day?utm_source=rss)
+ - [What&#39;s on your desk as 2026 ends, William Gallagher?](https://appleinsider.com/articles/26/12/26/whats-on-your-desk-as-2026-ends-william-gallagher?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

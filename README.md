@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)
- - [New US chip export controls could delay Xi Jinping&#39;s strategy of world domination via techno-industrial supremacy, lowering the risk of a Taiwan invasion &lpar;Noah Smith/Noahpinion&rpar;](https://www.techmeme.com/261225/p13#a261225p13)
- - [Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and stable Ubuntu 26.10 &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261225/p12#a261225p12)
- - [China&#39;s humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years &lpar;Financial Times&rpar;](https://www.techmeme.com/261225/p11#a261225p11)
- - [Sources: Amazon is in talks to connect with OpenAI&#39;s and Meta&#39;s AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions &lpar;Rafe Rosner-Uddin/Financial Times&rpar;](https://www.techmeme.com/261225/p10#a261225p10)<!-- TECH:END -->
+ - [Today’s NYT Wordle Hints, Answer and Help for Saturday, Dec. 26, #2016](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-26-puzzle-2016/)
+ - [Influencers detail financial struggles as content creation became less lucrative due to a saturated market, changed algorithms, and brands offering lower rates &lpar;Angelina Chapin/The Cut&rpar;](https://www.techmeme.com/261225/p15#a261225p15)
+ - [‘P-Valley’ Star Nicco Annan on What a Happy Ending Means for Uncle Clifford](https://www.cnet.com/culture/entertainment/p-valley-star-nicco-annan-uncle-clifford-interview/)
+ - [A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently over biosafety concerns &lpar;Fang Wu/@wufang40615703&rpar;](https://www.techmeme.com/261225/p14#a261225p14)
+ - [Is Apple One still worth it in 2027? We did the math.](https://appleinsider.com/articles/26/12/25/is-apple-one-still-worth-it-in-2027-we-did-the-math?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

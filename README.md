@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261226/p5#a261226p5)
- - [Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail &lpar;Josh Spero/Financial Times&rpar;](https://www.techmeme.com/261226/p4#a261226p4)
- - [Filing: Meta spends &quot;somewhere north of $100M in an annual run rate&quot; for news content, including an October 2024 deal worth $11.2M/year for &quot;real-time AI use&quot; &lpar;Lara O&#39;Reilly/Business Insider&rpar;](https://www.techmeme.com/261226/p3#a261226p3)
- - [Chinese state media: China&#39;s National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference &lpar;Bloomberg&rpar;](https://www.techmeme.com/261226/p2#a261226p2)
- - [Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink&#39;s 11K+ active satellites &lpar;Rafe Rosner-Uddin/Financial Times&rpar;](https://www.techmeme.com/261226/p1#a261226p1)<!-- TECH:END -->
+ - [New Apple Watch for Christmas? Do these 6 things first](https://appleinsider.com/articles/26/12/26/new-apple-watch-for-christmas-do-these-6-things-first?utm_source=rss)
+ - [I Touched the Future With Robotic Hands at the Humanoids Summit](https://www.cnet.com/tech/computing/humanoid-robotics-physical-ai-haptic-capture-honda-hand/)
+ - [What to do first with that new Apple Vision Pro under the Christmas Tree](https://appleinsider.com/articles/26/12/26/what-to-do-first-with-that-new-apple-vision-pro-under-the-christmas-tree?utm_source=rss)
+ - [Your Next Phone Upgrade Might Look Different as RAMageddon Continues Into 2027](https://www.cnet.com/tech/mobile/your-next-phone-upgrade-might-look-different-as-ramageddon-continues-into-2027/)
+ - [One company says Congress just gave it a green light for deep-sea mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

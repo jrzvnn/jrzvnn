@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [A look at AI models&#39; progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra&#39;s release &lpar;Dylan Freedman/New York Times&rpar;](https://www.techmeme.com/261227/p6#a261227p6)
- - [Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &lpar;Bloomberg&rpar;](https://www.techmeme.com/261227/p5#a261227p5)
- - [USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids&#39; firm sues with his patents &lpar;Mike Masnick/Techdirt&rpar;](https://www.techmeme.com/261227/p4#a261227p4)
- - [Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle&#39;s Arc blockchain &lpar;Ben Weiss/Bloomberg&rpar;](https://www.techmeme.com/261227/p3#a261227p3)
- - [Kawasaki Heavy Industries&#39; CEO calls humanoids &quot;almost meaningless&quot; in mass production tasks, arguing general-purpose robots cannot beat specialized hardware &lpar;Harry Dempsey/Financial Times&rpar;](https://www.techmeme.com/261227/p2#a261227p2)<!-- TECH:END -->
+ - [Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy &lpar;Google DeepMind&rpar;](https://www.techmeme.com/261227/p9#a261227p9)
+ - [What&#39;s in Andrew O&#39;Hara&#39;s renovated video studio?](https://appleinsider.com/articles/26/12/27/whats-in-andrew-oharas-renovated-video-studio?utm_source=rss)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
+ - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

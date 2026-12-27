@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/)
- - [A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports &lpar;Christine Murray/Financial Times&rpar;](https://www.techmeme.com/261226/p10#a261226p10)
- - [One song can ruin your entire Apple Music algorithm &amp; there needs to be a fix](https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss)
- - [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&#39;s dying; the bottom will fall out of the software industry &lpar;Steven Troughton-Smith/High Caffeine ...&rpar;](https://www.techmeme.com/261226/p9#a261226p9)
- - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)<!-- TECH:END -->
+ - [A look at AI models&#39; progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with GPT-6 Astra&#39;s release &lpar;Dylan Freedman/New York Times&rpar;](https://www.techmeme.com/261227/p6#a261227p6)
+ - [Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan &lpar;Bloomberg&rpar;](https://www.techmeme.com/261227/p5#a261227p5)
+ - [USPTO tries dismantling inter partes review, boosting patent trolls; Sec. of Commerce Lutnick has 50+ patents pending, and his kids&#39; firm sues with his patents &lpar;Mike Masnick/Techdirt&rpar;](https://www.techmeme.com/261227/p4#a261227p4)
+ - [Circle partners with Hyperliquid competitor Variational Research in a $300M deal, including a $100M initial investment, bringing it to Circle&#39;s Arc blockchain &lpar;Ben Weiss/Bloomberg&rpar;](https://www.techmeme.com/261227/p3#a261227p3)
+ - [Kawasaki Heavy Industries&#39; CEO calls humanoids &quot;almost meaningless&quot; in mass production tasks, arguing general-purpose robots cannot beat specialized hardware &lpar;Harry Dempsey/Financial Times&rpar;](https://www.techmeme.com/261227/p2#a261227p2)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

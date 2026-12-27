@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
+ - [Today’s NYT Wordle Hints, Answer and Help for Sunday, Dec. 27, #2017](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-27-puzzle-2017/)
+ - [A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports &lpar;Christine Murray/Financial Times&rpar;](https://www.techmeme.com/261226/p10#a261226p10)
  - [One song can ruin your entire Apple Music algorithm &amp; there needs to be a fix](https://appleinsider.com/articles/26/12/26/one-song-can-ruin-your-entire-apple-music-algorithm-there-needs-to-be-a-fix?utm_source=rss)
  - [AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source&#39;s dying; the bottom will fall out of the software industry &lpar;Steven Troughton-Smith/High Caffeine ...&rpar;](https://www.techmeme.com/261226/p9#a261226p9)
- - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)
- - [Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated &lpar;Cristina Criddle/Financial Times&rpar;](https://www.techmeme.com/261226/p8#a261226p8)
- - [Year-end AirPods deals drive prices down to $99](https://appleinsider.com/articles/26/12/26/year-end-airpods-deals-drive-prices-down-to-99?utm_source=rss)<!-- TECH:END -->
+ - [Live Activities for App Store downloads could arrive in iOS 27.4](https://appleinsider.com/articles/26/12/26/live-activities-for-app-store-downloads-could-arrive-in-ios-274?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

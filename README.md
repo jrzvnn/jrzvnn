@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 😝 [The Difference](http://9gag.com/gag/aVgO2AO)
- - 💣 [Converse with god](http://9gag.com/gag/ae4N2Lb)
- - 😝 [Art!?](http://9gag.com/gag/aD70OXK)
- - 👉 [Must resist temptation](http://9gag.com/gag/ayq5YQq)<!-- MEMES:END -->
+ - 😝 [My favorite is Tirpitz](http://9gag.com/gag/a6DwjGe)
+ - 😝 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
+ - 💣 [X-mas](http://9gag.com/gag/ayq5YYq)
+ - 😝 [Sea Urchins in hats?](http://9gag.com/gag/aPxv11G)
+ - 👉 [Queen victoria really took the crown on this one](http://9gag.com/gag/a8AWKKZ)<!-- MEMES:END -->
 
 ---
 

@@ -171,10 +171,10 @@ R                        1 repo              ░░░░░░░░░░░�
 
 <!-- MEMES:START -->
  - 😝 [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 😝 [What is the FIRST thing you would look for?](http://9gag.com/gag/aBZKXoQ)
+ - 😝 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)
  - 💣 [Must resist temptation](http://9gag.com/gag/ayq5YQq)
  - 😝 [Cat be like: Hello?? I exist too.\u00a0Blame the Predator Atlas 8 with Intel\u00ae Arc\u2122 G3 Extreme. One more game always turns into five.](http://9gag.com/gag/aMd1zM6)
- - 👉 [What is the FIRST thing you would look for?](http://9gag.com/gag/aBZKXoQ)<!-- MEMES:END -->
+ - 👉 [Merry Christmas from Canada](http://9gag.com/gag/aLLKdm6)<!-- MEMES:END -->
 
 ---
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy &lpar;Google DeepMind&rpar;](https://www.techmeme.com/261227/p9#a261227p9)
- - [What&#39;s in Andrew O&#39;Hara&#39;s renovated video studio?](https://appleinsider.com/articles/26/12/27/whats-in-andrew-oharas-renovated-video-studio?utm_source=rss)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Sunday, Dec. 27, #825](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-27-puzzle-825/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-27-puzzle-1029/)
- - [Today’s NYT Connections Hints and Answers for Sunday, Dec. 27, #1295](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-27-puzzle-1295/)<!-- TECH:END -->
+ - [Sources: a text sent on Trump&#39;s behalf tells GOP lawmakers the chip export bill makes a Chinese attack on Taiwan &quot;inevitable&quot;, days after he said he&#39;d sign it &lpar;Alex Isenstadt/Axios&rpar;](https://www.techmeme.com/261227/p12#a261227p12)
+ - [Insurance against default on bonds from Oracle, Meta, Nvidia, and others hit record prices in Dec.; Morgan Stanley: trading in such insurance grew 6x+ in 2026 &lpar;Financial Times&rpar;](https://www.techmeme.com/261227/p11#a261227p11)
+ - [Florida&#39;s Orlando Health says an attack using AI hacking tool ARTEX led it to take some IT systems offline on December 20, forcing staff to use pen and paper &lpar;Lawrence Abrams/BleepingComputer&rpar;](https://www.techmeme.com/261227/p10#a261227p10)
+ - [Five apps Mike Wuerthele uses every day](https://appleinsider.com/articles/26/12/27/five-apps-mike-wuerthele-uses-every-day?utm_source=rss)
+ - [Google is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will explicitly prohibit such use in its policy &lpar;Google DeepMind&rpar;](https://www.techmeme.com/261227/p9#a261227p9)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Dave spent the whole morning licking his balls](http://9gag.com/gag/aqRmYYj)
- - 😝 [X-mas](http://9gag.com/gag/ayq5YYq)
- - 💣 [Sea Urchins in hats?](http://9gag.com/gag/aPxv11G)
- - 😝 [Queen victoria really took the crown on this one](http://9gag.com/gag/a8AWKKZ)
- - 👉 [Soothing](http://9gag.com/gag/amWXppX)<!-- MEMES:END -->
+ - 😝 [When stupidity and perversity have no limits ...](http://9gag.com/gag/a785nmr)
+ - 😝 [He wouldn&#39;t do that again](http://9gag.com/gag/aLLKbzg)
+ - 💣 [I would fail miserably.](http://9gag.com/gag/aVgOBxP)
+ - 😝 [I envy this lucky fella.](http://9gag.com/gag/a5VdxQV)
+ - 👉 [The future is now, old man](http://9gag.com/gag/ae4NdGQ)<!-- MEMES:END -->
 
 ---
 

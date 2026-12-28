@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Activate Consulting: adults&#39; daily time spent with tech and media rose to 13 hours and 32 minutes in 2026, up 21 minutes from 2020, attributed to GenAI use &lpar;Julie Jargon/Wall Street Journal&rpar;](https://www.techmeme.com/261228/p5#a261228p5)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Monday, Dec. 28, #826](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-28-puzzle-826/)
- - [Today’s NYT Wordle Hints, Answer and Help for Monday, Dec. 28, #2018](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-28-puzzle-2018/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Monday, Dec. 28, #1030](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-28-puzzle-1030/)
- - [Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/)<!-- TECH:END -->
+ - [An attacker breached Ansible&#39;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates &lpar;Lava&rpar;](https://www.techmeme.com/261228/p21#a261228p21)
+ - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
+ - [Apple Offers Free Human-Created DJ Mixes for New Year’s Eve](https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/)
+ - [Potential Apple RAM supplier in China removed from US ban list](https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list?utm_source=rss)
+ - [Five apps William Gallagher uses every day](https://appleinsider.com/articles/26/12/28/five-apps-william-gallagher-uses-every-day?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

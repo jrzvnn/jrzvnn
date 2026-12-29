@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 😝 [Giong Swimming?](http://9gag.com/gag/aAQYqX0)
- - 💣 [Holidays are over already?](http://9gag.com/gag/aBZKjrN)
- - 😝 [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)
- - 👉 [Go sports](http://9gag.com/gag/ayq5VDW)<!-- MEMES:END -->
+ - 😝 [9gaggers with 5k+ days](http://9gag.com/gag/aLLKO15)
+ - 😝 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)
+ - 💣 [Go sports](http://9gag.com/gag/ayq5VDW)
+ - 😝 [9gaggers with 5k+ days](http://9gag.com/gag/aLLKO15)
+ - 👉 [Do you consider her beautiful?](http://9gag.com/gag/a6DweXN)<!-- MEMES:END -->
 
 ---
 

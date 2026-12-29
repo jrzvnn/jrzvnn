@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Anthropic removes a Claude Desktop &quot;fraud prevention&quot; test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test &lpar;Claude Support&rpar;](https://www.techmeme.com/261228/p23#a261228p23)
- - [Rein Security says it was able to manipulate Amazon&#39;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &lpar;Financial Times&rpar;](https://www.techmeme.com/261228/p22#a261228p22)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/)
- - [Today’s NYT Mini Crossword Answers for Monday, Dec. 28](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/)
- - [A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’](https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/)<!-- TECH:END -->
+ - [What&#39;s in your office as 2027 is about to start, Wes Hilliard?](https://appleinsider.com/articles/26/12/29/whats-in-your-office-as-2027-is-about-to-start-wes-hilliard?utm_source=rss)
+ - [Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared](https://www.wired.com/story/dell-xps-13-vs-surface-laptop/)
+ - [iFixit’s Workbench Is a Repair Shop on Your Phone](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)
+ - [The movies we couldn’t stop talking about in 2026](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important)
+ - [Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks](https://www.wired.com/story/chromebooks-vs-windows-laptops/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

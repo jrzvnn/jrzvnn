@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [An attacker breached Ansible&#39;s automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates &lpar;Lava&rpar;](https://www.techmeme.com/261228/p21#a261228p21)
- - [The Truth About Cuba’s ‘Dangerous’ Drone Program](https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/)
- - [Apple Offers Free Human-Created DJ Mixes for New Year’s Eve](https://www.cnet.com/tech/services-and-software/apple-offers-free-human-created-dj-mixes-for-new-years-eve/)
- - [Potential Apple RAM supplier in China removed from US ban list](https://appleinsider.com/articles/26/12/28/potential-apple-ram-supplier-in-china-removed-from-us-ban-list?utm_source=rss)
- - [Five apps William Gallagher uses every day](https://appleinsider.com/articles/26/12/28/five-apps-william-gallagher-uses-every-day?utm_source=rss)<!-- TECH:END -->
+ - [Anthropic removes a Claude Desktop &quot;fraud prevention&quot; test that profiled devices on &lt;10% of personal accounts, says its iOS and Android apps had a similar test &lpar;Claude Support&rpar;](https://www.techmeme.com/261228/p23#a261228p23)
+ - [Rein Security says it was able to manipulate Amazon&#39;s Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes &lpar;Financial Times&rpar;](https://www.techmeme.com/261228/p22#a261228p22)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Tuesday, Dec. 29, #827](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-29-puzzle-827/)
+ - [Today’s NYT Mini Crossword Answers for Monday, Dec. 28](https://www.cnet.com/tech/gaming/todays-nyt-mini-crossword-answers-december-28-2026/)
+ - [A Major Research Publisher Is Down Because of a ‘Cybersecurity Incident’](https://www.cnet.com/tech/services-and-software/springer-nature-cybersecurity-incident-outage/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -172,9 +172,9 @@ R                        1 repo              ░░░░░░░░░░░�
 <!-- MEMES:START -->
  - 😝 [Gamers always see bonus playtime. Turn every spare moment into game time with the Predator Atlas 8.](http://9gag.com/gag/aBZKoqx)
  - 😝 [Corporate Office Promotion Hack](http://9gag.com/gag/aQgqrjd)
- - 💣 [The Core Memory He Didn&#39;t Know He Was Making.](http://9gag.com/gag/a17Aw2Y)
- - 😝 [Go sports](http://9gag.com/gag/ayq5VDW)
- - 👉 [Did she sell herself?](http://9gag.com/gag/a3GYn1e)<!-- MEMES:END -->
+ - 💣 [Ok class, what was his first mistake?](http://9gag.com/gag/aAQYN9g)
+ - 😝 [The future is now, old man](http://9gag.com/gag/ae4NdGQ)
+ - 👉 [Good news](http://9gag.com/gag/aBZKjKZ)<!-- MEMES:END -->
 
 ---
 

@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [What&#39;s in your office as 2027 is about to start, Wes Hilliard?](https://appleinsider.com/articles/26/12/29/whats-in-your-office-as-2027-is-about-to-start-wes-hilliard?utm_source=rss)
- - [Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared](https://www.wired.com/story/dell-xps-13-vs-surface-laptop/)
- - [iFixit’s Workbench Is a Repair Shop on Your Phone](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)
- - [The movies we couldn’t stop talking about in 2026](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important)
- - [Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks](https://www.wired.com/story/chromebooks-vs-windows-laptops/)<!-- TECH:END -->
+ - [Google Gemini models stolen in major AI code breach](https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach?utm_source=rss)
+ - [Samsung OLED screen destined for iPhone 20 gets Apple approval](https://appleinsider.com/articles/26/12/29/samsung-displays-m17-oled-material-set-clears-initial-apple-approval-for-iphone-20?utm_source=rss)
+ - [The Official Best of CES 2027 Awards Are Coming. We’ll Be the Judges](https://www.cnet.com/tech/the-official-best-of-ces-2027-awards-are-coming-well-be-the-judges/)
+ - [An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math&#39;s &quot;grand unified theory&quot;; an ongoing audit has found no errors &lpar;Joseph Howlett/Scientific American&rpar;](https://www.techmeme.com/261229/p16#a261229p16)
+ - [Five apps Amber keeps coming back to on iPhone, iPad, and Mac](https://appleinsider.com/articles/26/12/29/five-apps-amber-keeps-coming-back-to-on-iphone-ipad-and-mac?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

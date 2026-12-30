@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs &lpar;Sune Engel Rasmussen/Wall Street Journal&rpar;](https://www.techmeme.com/261230/p11#a261230p11)
- - [Backlash over Claude Desktop fraud prevention tech tests Anthropic&#39;s safety pitch; CrowdStrike CEO George Kurtz said, &quot;Trust. Earned in drips. Lost in buckets.&quot; &lpar;Shikhar Gupta/CNBC&rpar;](https://www.techmeme.com/261230/p10#a261230p10)
- - [Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261230/p9#a261230p9)
- - [Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&amp;P 500 companies combined &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/261230/p8#a261230p8)
- - [Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals &lpar;Reuters&rpar;](https://www.techmeme.com/261230/p7#a261230p7)<!-- TECH:END -->
+ - [Apple&#39;s M6 Mac mini with 24GB RAM dips to $1,169 ahead of 2027](https://appleinsider.com/articles/26/12/30/apples-m6-mac-mini-with-24gb-ram-dips-to-1169-ahead-of-2027?utm_source=rss)
+ - [Sources: SpaceX covertly used Anthropic&#39;s models to train Grok for over a year; after Anthropic complained, SpaceX ended the projects and cut access last month &lpar;New York Times&rpar;](https://www.techmeme.com/261230/p26#a261230p26)
+ - [India&#39;s Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws &lpar;Shaurya Malwa/CoinDesk&rpar;](https://www.techmeme.com/261230/p25#a261230p25)
+ - [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
+ - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

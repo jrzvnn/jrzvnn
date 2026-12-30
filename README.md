@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Apple&#39;s M6 Mac mini with 24GB RAM dips to $1,169 ahead of 2027](https://appleinsider.com/articles/26/12/30/apples-m6-mac-mini-with-24gb-ram-dips-to-1169-ahead-of-2027?utm_source=rss)
- - [Sources: SpaceX covertly used Anthropic&#39;s models to train Grok for over a year; after Anthropic complained, SpaceX ended the projects and cut access last month &lpar;New York Times&rpar;](https://www.techmeme.com/261230/p26#a261230p26)
- - [India&#39;s Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws &lpar;Shaurya Malwa/CoinDesk&rpar;](https://www.techmeme.com/261230/p25#a261230p25)
- - [Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)
- - [Rave might stream porn, but a court says it isn&#39;t malware](https://appleinsider.com/articles/26/12/30/rave-might-stream-porn-but-a-court-says-it-isnt-malware?utm_source=rss)<!-- TECH:END -->
+ - [The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won&#39;t suffer the consequences &lpar;Nate Silver/Silver Bulletin&rpar;](https://www.techmeme.com/261230/p31#a261230p31)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/)
+ - [Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/)
+ - [Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/)
+ - [Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims](https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

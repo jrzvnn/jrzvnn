@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Google Gemini models stolen in major AI code breach](https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach?utm_source=rss)
- - [Samsung OLED screen destined for iPhone 20 gets Apple approval](https://appleinsider.com/articles/26/12/29/samsung-displays-m17-oled-material-set-clears-initial-apple-approval-for-iphone-20?utm_source=rss)
- - [The Official Best of CES 2027 Awards Are Coming. We’ll Be the Judges](https://www.cnet.com/tech/the-official-best-of-ces-2027-awards-are-coming-well-be-the-judges/)
- - [An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math&#39;s &quot;grand unified theory&quot;; an ongoing audit has found no errors &lpar;Joseph Howlett/Scientific American&rpar;](https://www.techmeme.com/261229/p16#a261229p16)
- - [Five apps Amber keeps coming back to on iPhone, iPad, and Mac](https://appleinsider.com/articles/26/12/29/five-apps-amber-keeps-coming-back-to-on-iphone-ipad-and-mac?utm_source=rss)<!-- TECH:END -->
+ - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)
+ - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/)
+ - [Smugglers detail schemes to get Nvidia chips into China, including a seller&#39;s pitch to set fire to a South Korean data center and report the chips destroyed &lpar;The Information&rpar;](https://www.techmeme.com/261229/p25#a261229p25)
+ - [Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies &lpar;Laura Bratton/The Information&rpar;](https://www.techmeme.com/261229/p24#a261229p24)
+ - [What New Reports Tell Us About Apple’s 2027 iPhone Lineup](https://www.cnet.com/tech/mobile/iphone-2027-details/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

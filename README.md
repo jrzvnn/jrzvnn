@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography&#39;s credibility as a 200-year-old institution &lpar;Jason Farago/New York Times&rpar;](https://www.techmeme.com/261229/p26#a261229p26)
- - [Today’s NYT Connections: Sports Edition Hints and Answers for Wednesday, Dec. 30, #828](https://www.cnet.com/tech/gaming/todays-nyt-sports-connections-hints-answers-december-30-puzzle-828/)
- - [Smugglers detail schemes to get Nvidia chips into China, including a seller&#39;s pitch to set fire to a South Korean data center and report the chips destroyed &lpar;The Information&rpar;](https://www.techmeme.com/261229/p25#a261229p25)
- - [Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies &lpar;Laura Bratton/The Information&rpar;](https://www.techmeme.com/261229/p24#a261229p24)
- - [What New Reports Tell Us About Apple’s 2027 iPhone Lineup](https://www.cnet.com/tech/mobile/iphone-2027-details/)<!-- TECH:END -->
+ - [How gangs and hostile states use online forums and services like Telegram, Signal, TikTok, and Snapchat to recruit young people for one-off criminal jobs &lpar;Sune Engel Rasmussen/Wall Street Journal&rpar;](https://www.techmeme.com/261230/p11#a261230p11)
+ - [Backlash over Claude Desktop fraud prevention tech tests Anthropic&#39;s safety pitch; CrowdStrike CEO George Kurtz said, &quot;Trust. Earned in drips. Lost in buckets.&quot; &lpar;Shikhar Gupta/CNBC&rpar;](https://www.techmeme.com/261230/p10#a261230p10)
+ - [Sources: Kalshi gives its biggest traders free, fast data feeds for split-second advantages over retail bettors in parlays and tools to avoid sharp bettors &lpar;Wall Street Journal&rpar;](https://www.techmeme.com/261230/p9#a261230p9)
+ - [Visible Alpha: Amazon, Alphabet, Meta, Microsoft, and Oracle will spend a combined $1.2T on capex in 2027, more than all other S&amp;P 500 companies combined &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/261230/p8#a261230p8)
+ - [Sources: Google expects to match Nvidia in AI chip production volumes at contract chipmakers like TSMC in 2027, as Nvidia customers become more open to rivals &lpar;Reuters&rpar;](https://www.techmeme.com/261230/p7#a261230p7)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

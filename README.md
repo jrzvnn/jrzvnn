@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)
- - [US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs&#39; findings and urge immediate mitigation &lpar;David DiMolfetta/Nextgov/FCW&rpar;](https://www.techmeme.com/261230/p35#a261230p35)
- - [A US federal judge rejects Google, Meta, and TikTok&#39;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 &lpar;Jonathan Stempel/Reuters&rpar;](https://www.techmeme.com/261230/p34#a261230p34)
- - [Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months &lpar;Stephen Alpher/CoinDesk&rpar;](https://www.techmeme.com/261230/p33#a261230p33)
- - [Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles](https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/)<!-- TECH:END -->
+ - [10 Best Travel Cameras &lpar;2026&rpar;, Tested and Reviewed](https://www.wired.com/gallery/best-travel-cameras/)
+ - [The Best US Mobile Phone Carrier: AT&amp;T, T-Mobile, and More](https://www.wired.com/gallery/best-mobile-phone-carrier/)
+ - [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)
+ - [OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 &lpar;Tim Bradshaw/Financial Times&rpar;](https://www.techmeme.com/261231/p6#a261231p6)
+ - [Analysis: Spotify&#39;s top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better &lpar;Soulless&rpar;](https://www.techmeme.com/261231/p5#a261231p5)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

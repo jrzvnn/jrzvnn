@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [10 Best Travel Cameras &lpar;2026&rpar;, Tested and Reviewed](https://www.wired.com/gallery/best-travel-cameras/)
- - [The Best US Mobile Phone Carrier: AT&amp;T, T-Mobile, and More](https://www.wired.com/gallery/best-mobile-phone-carrier/)
- - [The QR Code Backlash Is Back](https://www.wired.com/story/the-qr-code-backlash-is-back/)
- - [OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 &lpar;Tim Bradshaw/Financial Times&rpar;](https://www.techmeme.com/261231/p6#a261231p6)
- - [Analysis: Spotify&#39;s top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better &lpar;Soulless&rpar;](https://www.techmeme.com/261231/p5#a261231p5)<!-- TECH:END -->
+ - [‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January](https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/)
+ - [There&#39;s a new driver for the ImageWriter II for modern Macs](https://appleinsider.com/articles/26/12/31/theres-a-new-driver-for-the-imagewriter-ii-for-modern-macs?utm_source=rss)
+ - [In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys &lpar;Stephanie Palazzolo/The Information&rpar;](https://www.techmeme.com/261231/p13#a261231p13)
+ - [Ethereum researcher Justin Drake urges users to &quot;safely&quot; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI &lpar;Justin Drake/@drakefjustin&rpar;](https://www.techmeme.com/261231/p12#a261231p12)
+ - [HunterSmart ZenTech Smart Fan review: Stylish Apple Home-first comfort control](https://appleinsider.com/articles/26/12/31/huntersmart-zentech-smart-fan-review-stylish-apple-home-first-comfort-control?utm_source=rss)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

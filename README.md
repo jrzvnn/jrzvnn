@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
+ - 😝 [Power wash](http://9gag.com/gag/aO2qE8N)
+ - 😝 [Why the cat didn&#39;t cross the road?](http://9gag.com/gag/ayq5AQX)
+ - 💣 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
  - 😝 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
- - 💣 [That would be awkward](http://9gag.com/gag/a3GYDY8)
- - 😝 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
- - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
+ - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
 
 ---
 

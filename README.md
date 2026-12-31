@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won&#39;t suffer the consequences &lpar;Nate Silver/Silver Bulletin&rpar;](https://www.techmeme.com/261230/p31#a261230p31)
- - [Today’s NYT Strands Hints, Spangram and Answers for Thursday, Dec. 31, #1033](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-december-31-puzzle-1033/)
- - [Today’s NYT Connections Hints and Answers for Thursday, Dec. 31, #1299](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-31-puzzle-1299/)
- - [Today’s NYT Wordle Hints, Answer and Help for Thursday, Dec. 31, #2021](https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-31-puzzle-2021/)
- - [Snapchat Agrees to Teen Protections in Potential $500M Settlement of Social Media Addiction Claims](https://www.cnet.com/news/social-media/snapchat-teen-protections-500m-settlement/)<!-- TECH:END -->
+ - [Dario Amodei says Anthropic is &quot;making security its top priority in the new year&quot; and supports legislation tying AI labs&#39; R&amp;D compute to security milestones &lpar;Dario Amodei/@darioamodei&rpar;](https://www.techmeme.com/261230/p36#a261230p36)
+ - [US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs&#39; findings and urge immediate mitigation &lpar;David DiMolfetta/Nextgov/FCW&rpar;](https://www.techmeme.com/261230/p35#a261230p35)
+ - [A US federal judge rejects Google, Meta, and TikTok&#39;s bid to block a California law limiting addictive features for under-16s set to take effect on January 1 &lpar;Jonathan Stempel/Reuters&rpar;](https://www.techmeme.com/261230/p34#a261230p34)
+ - [Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months &lpar;Stephen Alpher/CoinDesk&rpar;](https://www.techmeme.com/261230/p33#a261230p33)
+ - [Tesla Door Handle Investigation Expands to 3.7 Million US Vehicles](https://www.cnet.com/home/electric-vehicles/tesla-door-handle-investigation-expands-to-3-7-million-us-vehicles/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Power wash](http://9gag.com/gag/aO2qE8N)
- - 😝 [Why the cat didn&#39;t cross the road?](http://9gag.com/gag/ayq5AQX)
- - 💣 [Female Amazon Driver, 27, Accused Of Having Sex With Boy, 16, Ten Times After Sneaking Into House](http://9gag.com/gag/aZnPXgQ)
+ - 😝 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
  - 😝 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
- - 👉 [That would be awkward](http://9gag.com/gag/a3GYDY8)<!-- MEMES:END -->
+ - 💣 [That would be awkward](http://9gag.com/gag/a3GYDY8)
+ - 😝 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
+ - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
 
 ---
 

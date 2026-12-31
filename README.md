@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
+ - 😝 [Educational](http://9gag.com/gag/aRLQd8q)
  - 😝 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - 😝 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)
  - 💣 [That would be awkward](http://9gag.com/gag/a3GYDY8)
- - 😝 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)
- - 👉 [Gobble! Gobble! She got THICC.](http://9gag.com/gag/aZnP4Op)<!-- MEMES:END -->
+ - 😝 [Educational](http://9gag.com/gag/aRLQd8q)
+ - 👉 [Good business, total 166,000 dollars](http://9gag.com/gag/aVgO5qP)<!-- MEMES:END -->
 
 ---
 

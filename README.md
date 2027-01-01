@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [‘The Pitt,’ A24’s ‘Primetime’ and ‘The Lion Queen’ Are New on HBO Max This January](https://www.cnet.com/tech/the-pitt-a24s-primetime-and-the-lion-queen-are-new-on-hbo-max-this-january/)
- - [There&#39;s a new driver for the ImageWriter II for modern Macs](https://appleinsider.com/articles/26/12/31/theres-a-new-driver-for-the-imagewriter-ii-for-modern-macs?utm_source=rss)
- - [In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys &lpar;Stephanie Palazzolo/The Information&rpar;](https://www.techmeme.com/261231/p13#a261231p13)
- - [Ethereum researcher Justin Drake urges users to &quot;safely&quot; exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI &lpar;Justin Drake/@drakefjustin&rpar;](https://www.techmeme.com/261231/p12#a261231p12)
- - [HunterSmart ZenTech Smart Fan review: Stylish Apple Home-first comfort control](https://appleinsider.com/articles/26/12/31/huntersmart-zentech-smart-fan-review-stylish-apple-home-first-comfort-control?utm_source=rss)<!-- TECH:END -->
+ - [How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit &lpar;Bloomberg&rpar;](https://www.techmeme.com/261231/p24#a261231p24)
+ - [Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261231/p23#a261231p23)
+ - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)
+ - [Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

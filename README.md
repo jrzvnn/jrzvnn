@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
- - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
- - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)
- - [If the rumors are true, Apple&#39;s 2027 will be far more exciting than 2026](https://appleinsider.com/articles/27/01/01/if-the-rumors-are-true-apples-2027-will-be-far-more-exciting-than-2026?utm_source=rss)
- - [Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them &lpar;Zehra Munir/Financial Times&rpar;](https://www.techmeme.com/270101/p7#a270101p7)<!-- TECH:END -->
+ - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
+ - [US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens &lpar;Arcee AI&rpar;](https://www.techmeme.com/270101/p13#a270101p13)
+ - [AirPods Max 2, Siri AI, &amp; terrible rumors: Apple&#39;s worst moments of 2026](https://appleinsider.com/articles/27/01/01/airpods-max-2-siri-ai-terrible-rumors-apples-worst-moments-of-2026?utm_source=rss)
+ - [Five apps Andrew O&#39;Hara uses every day for work and play](https://appleinsider.com/articles/27/01/01/five-apps-andrew-ohara-uses-every-day-for-work-and-play?utm_source=rss)
+ - [A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&#39; feeds in New York &lpar;The Verge&rpar;](https://www.techmeme.com/270101/p12#a270101p12)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

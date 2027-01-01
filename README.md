@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years &lpar;Collin Binkley/Associated Press&rpar;](https://www.techmeme.com/270101/p3#a270101p3)
- - [Columbia Promo Codes: 15% Off | January 2027](https://www.wired.com/story/columbia-promo-code/)
- - [Peacock Promo Codes: 40% Off January 2027](https://www.wired.com/story/peacock-promo-code/)
- - [Google Workspace Promo Codes: 14% Off for January 2027](https://www.wired.com/story/google-workspace-promo-code/)
- - [Paramount+ Coupon Codes and Deals for January 2027](https://www.wired.com/story/paramount-plus-coupon-code/)<!-- TECH:END -->
+ - [What happens when you disable System Integrity Protection on a Mac](https://appleinsider.com/articles/27/01/01/what-happens-when-you-disable-system-integrity-protection-on-a-mac?utm_source=rss)
+ - [Apple&#39;s M5 MacBook Air drops to $999, save up to $299 for 2027](https://appleinsider.com/articles/27/01/01/apples-m5-macbook-air-drops-to-999-save-up-to-299-for-2027?utm_source=rss)
+ - [Unofficial eGPU support for Apple Silicon Macs has arrived, with caveats](https://appleinsider.com/articles/27/01/01/unofficial-egpu-support-for-apple-silicon-macs-has-arrived-with-caveats?utm_source=rss)
+ - [If the rumors are true, Apple&#39;s 2027 will be far more exciting than 2026](https://appleinsider.com/articles/27/01/01/if-the-rumors-are-true-apples-2027-will-be-far-more-exciting-than-2026?utm_source=rss)
+ - [Some US data center developers are offering cash payments and &quot;rebates&quot; to residents to back their projects, as well as hiring &quot;local liaisons&quot; to persuade them &lpar;Zehra Munir/Financial Times&rpar;](https://www.techmeme.com/270101/p7#a270101p7)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

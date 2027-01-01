@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit &lpar;Bloomberg&rpar;](https://www.techmeme.com/261231/p24#a261231p24)
- - [Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation &lpar;John Koetsier/Forbes&rpar;](https://www.techmeme.com/261231/p23#a261231p23)
- - [Happy New Year from all of us here at AppleInsider](https://appleinsider.com/articles/26/12/31/happy-new-year-from-all-of-us-here-at-appleinsider?utm_source=rss)
- - [Today’s NYT Connections Hints and Answers for Friday, Jan. 1, #1300](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-1-puzzle-1300/)
- - [Today’s NYT Strands Hints, Spangram and Answers for Friday, Jan. 1, #1034](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-1-puzzle-1034/)<!-- TECH:END -->
+ - [Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years &lpar;Collin Binkley/Associated Press&rpar;](https://www.techmeme.com/270101/p3#a270101p3)
+ - [Columbia Promo Codes: 15% Off | January 2027](https://www.wired.com/story/columbia-promo-code/)
+ - [Peacock Promo Codes: 40% Off January 2027](https://www.wired.com/story/peacock-promo-code/)
+ - [Google Workspace Promo Codes: 14% Off for January 2027](https://www.wired.com/story/google-workspace-promo-code/)
+ - [Paramount+ Coupon Codes and Deals for January 2027](https://www.wired.com/story/paramount-plus-coupon-code/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

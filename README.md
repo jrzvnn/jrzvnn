@@ -170,10 +170,10 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
- - 😝 [Educational](http://9gag.com/gag/aRLQd8q)
+ - 😝 [Interesting dilemma, i wonder whose side will 9gag take](http://9gag.com/gag/aK1zMAQ)
  - 😝 [What would it be?](http://9gag.com/gag/aoWz7MA)
- - 💣 [It&#39;s almost midnight.](http://9gag.com/gag/avW0jgO)
- - 😝 [Educational](http://9gag.com/gag/aRLQd8q)
+ - 💣 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)
+ - 😝 [Interesting dilemma, i wonder whose side will 9gag take](http://9gag.com/gag/aK1zMAQ)
  - 👉 [What would it be?](http://9gag.com/gag/aoWz7MA)<!-- MEMES:END -->
 
 ---

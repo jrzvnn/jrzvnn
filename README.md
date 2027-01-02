@@ -27,7 +27,7 @@ npx jrzvnn
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 
-<h2 align="center">GitHub stats</h2>
+<h2 align="center">Commit Happens</h2>
 
 <p align="center">
   <a href="https://github.com/jrzvnn">

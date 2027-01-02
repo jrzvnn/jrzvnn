@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media &lpar;Erika Kinetz/Associated Press&rpar;](https://www.techmeme.com/270101/p16#a270101p16)
- - [China&#39;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks &lpar;The Guardian&rpar;](https://www.techmeme.com/270101/p15#a270101p15)
- - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/)
- - [Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/)
- - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)<!-- TECH:END -->
+ - [Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/270102/p4#a270102p4)
+ - [A look at RedNote&#39;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more &lpar;South China Morning Post&rpar;](https://www.techmeme.com/270102/p3#a270102p3)
+ - [EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&#39; bargaining power in negotiations with AI labs over training data &lpar;Barbara Moens/Financial Times&rpar;](https://www.techmeme.com/270102/p2#a270102p2)
+ - [Nomad Goods Promo Codes: Get 25% Off in January 2027](https://www.wired.com/story/nomad-discount-code/)
+ - [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

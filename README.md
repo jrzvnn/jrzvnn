@@ -101,6 +101,15 @@ R                        1 repo              ░░░░░░░░░░░�
 
 ![WakaTime activity chart](https://wakatime.com/share/@jrzvnn/70a4618c-7cd9-4016-b7b9-eabe75c837ee.svg)
 
+## GitHub activity
+
+<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D calendar of my GitHub contributions">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg" width="100%" alt="Animated snake moving through my GitHub contributions">
+</picture>
+
 </div>
 
 ---

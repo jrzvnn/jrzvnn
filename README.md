@@ -1,7 +1,5 @@
 <h1 align="center">Hi, I’m Joriz Villanueva 👋</h1>
 
-<p align="center">Site Reliability Engineer and DevOps Lead at Samsung Electronics</p>
-
 <div align="center">
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/Horisyo/)
@@ -13,13 +11,20 @@
 
 </div>
 
-I’m learning Go and vLLM. When I get stuck debugging, I explain the problem to a rubber duck. 🦆
+<p align="center">
+  💻 Site Reliability Engineer and DevOps Lead at Samsung Electronics<br>
+  🤖 I’m learning Go and vLLM.<br>
+  🎯 When I get stuck debugging, I explain the problem to a rubber duck. 🦆<br>
+  👉 Run <code>npx jrzvnn</code> to connect with me from your terminal.
+</p>
 
-Run `npx jrzvnn` to connect with me from your terminal.
+---
 
 <p align="center">
   <a href="https://app.daily.dev/jorizvillanueva"><img src="devcard.svg" width="400" alt="Joriz’s daily.dev profile"></a>
 </p>
+
+<div align="center">
 
 ## Coding activity
 
@@ -95,6 +100,10 @@ R                        1 repo              ░░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ![WakaTime activity chart](https://wakatime.com/share/@jrzvnn/70a4618c-7cd9-4016-b7b9-eabe75c837ee.svg)
+
+</div>
+
+---
 
 ## 💻 Latest tech news
 

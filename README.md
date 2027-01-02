@@ -7,10 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jrz-vnn/">LinkedIn</a> ·
-  <a href="mailto:jrzvnn@gmail.com">Email</a> ·
-  <a href="https://x.com/jrzvnn_">X</a> ·
-  <a href="https://app.daily.dev/jorizvillanueva">daily.dev</a>
+  <a href="https://www.linkedin.com/in/jrz-vnn/">https://www.linkedin.com/in/jrz-vnn/</a><br>
+  <a href="mailto:jrzvnn@gmail.com">jrzvnn@gmail.com</a><br>
+  <a href="https://x.com/jrzvnn_">https://x.com/jrzvnn_</a><br>
+  <a href="https://app.daily.dev/jorizvillanueva">https://app.daily.dev/jorizvillanueva</a>
 </p>
 
 <p align="center">
@@ -24,26 +24,6 @@
 - SRE at Samsung Research R&D Philippines: cloud infrastructure, observability, AIOps.
 - Lead DevOps Engineer for an on-prem AI platform running LLM inference.
 - Focused on AI infrastructure and MLOps.
-
-## Tools
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Ckubernetes%2Cterraform%2Cdocker%2Cjenkins%2Cpy%2Cbash%2Clinux%2Cgrafana&amp;perline=9&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Ckubernetes%2Cterraform%2Cdocker%2Cjenkins%2Cpy%2Cbash%2Clinux%2Cgrafana&amp;perline=9&amp;theme=light">
-    <img src="https://skillicons.dev/icons?i=aws%2Ckubernetes%2Cterraform%2Cdocker%2Cjenkins%2Cpy%2Cbash%2Clinux%2Cgrafana&amp;perline=9&amp;theme=light" width="420" alt="Icons for AWS, Kubernetes, Terraform, Docker, Jenkins, Python, Bash, Linux and Grafana">
-  </picture>
-</p>
-
-AWS · Kubernetes · Helm · Terraform · ArgoCD · Docker · Python · Grafana
-
-AI tools: Kiro · Claude · Codex · Grok Bot
-
-## Projects
-
-- **[strava-grafana-infra](https://github.com/jrzvnn/strava-grafana-infra)** — AWS infrastructure in Terraform for a Grafana dashboard.
-- **[docker-ecr-actions](https://github.com/jrzvnn/docker-ecr-actions)** — CI that ships Docker images to Amazon ECR.
-- **[tour-in-tramuros](https://github.com/jrzvnn/tour-in-tramuros)** — YOLOv8 computer-vision team project.
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 
@@ -78,3 +58,13 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 <p align="center">
   <a href="https://app.daily.dev/jorizvillanueva"><img src="./devcard.svg" width="300" alt="daily.dev developer card for Joriz Villanueva"></a>
 </p>
+
+## Latest tech news
+
+<!-- TECH:START -->
+- [Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/270102/p4#a270102p4)
+- [A look at RedNote&#39;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more &lpar;South China Morning Post&rpar;](https://www.techmeme.com/270102/p3#a270102p3)
+- [EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&#39; bargaining power in negotiations with AI labs over training data &lpar;Barbara Moens/Financial Times&rpar;](https://www.techmeme.com/270102/p2#a270102p2)
+- [Nomad Goods Promo Codes: Get 25% Off in January 2027](https://www.wired.com/story/nomad-discount-code/)
+- [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)
+<!-- TECH:END -->

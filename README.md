@@ -20,8 +20,8 @@ npx jrzvnn
 
 ## Behind the Pager
 
-- **Site Reliability Engineer** and **DevOps Lead** at Samsung Research 📱🧬
-- 🎓 Computer Science degree · **AI & Machine Learning** major
+- Site Reliability Engineer · DevOps Lead at **Samsung R&D** 📱🧬
+- 🎓 **Computer Science Degree** · AI & Machine Learning major
 - 📚 **Master of Technology Management** candidate at the University of the Philippines Diliman ❤️💚🌻
 - 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
 

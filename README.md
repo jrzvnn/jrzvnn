@@ -1,120 +1,60 @@
-<h1 align="center">Hi, I’m Joriz Villanueva 👋</h1>
+<h1 align="center">Hi, I'm Joriz Villanueva <img src="assets/wave.gif" width="36" alt="Waving hand"></h1>
 
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/Horisyo/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/jrzvnn_/)
-[![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)](https://twitter.com/jrz_studies)
-[![Spotify](https://img.shields.io/badge/Spotify-%231ED760.svg?style=for-the-badge&logo=Spotify&logoColor=white)](https://open.spotify.com/user/217td4qrc6mzqjodfalmzjpdi?si=b93099b9078c4ccb)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/jrz-vnn/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jrzvnn@gmail.com)
-
-</div>
+<p align="center">Metro Manila, Philippines (UTC+8) · Always open to meaningful collaborations ⭐</p>
 
 <p align="center">
-  💻 Site Reliability Engineer and DevOps Lead at Samsung Electronics<br>
-  🤖 I’m learning Go and vLLM.<br>
-  🎯 When I get stuck debugging, I explain the problem to a rubber duck. 🦆<br>
-  👉 Run <code>npx jrzvnn</code> to connect with me from your terminal.
+  <a href="https://www.instagram.com/jrzvnn_/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&amp;logo=Instagram&amp;logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/jrzvnn_"><img src="https://img.shields.io/badge/Twitter-000000.svg?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Twitter" title="Twitter"></a>
+  <a href="https://open.spotify.com/user/217td4qrc6mzqjodfalmzjpdi?si=b93099b9078c4ccb"><img src="https://img.shields.io/badge/Spotify-%231ED760.svg?style=for-the-badge&amp;logo=Spotify&amp;logoColor=white" alt="Spotify"></a>
+  <a href="https://www.linkedin.com/in/jrz-vnn/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:jrzvnn@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
----
+<p align="center"><em>I keep the models running and the pagers quiet.</em> <img src="assets/cat-typing.gif" width="36" alt="Cat typing on a keyboard"></p>
+
+## Behind the Pager
+
+- ⚙️ Site Reliability Engineer · DevOps Lead at **Samsung R&D** 📱🧬
+- 🎓 **Computer Science Degree** · AI & Machine Learning major 🧠
+- 📚 **Master of Technology Management** candidate at the University of the Philippines ❤️💚🌻
+- 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
+- 🪪 Run `npx jrzvnn` to open my business card in your terminal.
+
+Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
+
+<h2 align="center">Commit Happens</h2>
 
 <p align="center">
-  <a href="https://app.daily.dev/jorizvillanueva"><img src="devcard.svg" width="400" alt="Joriz’s daily.dev profile"></a>
+  <a href="https://github.com/jrzvnn">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrzvnn&amp;theme=github_dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrzvnn&amp;theme=github">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=jrzvnn&amp;theme=github" width="700" alt="GitHub profile summary for jrzvnn, showing contributions, public repositories and a chart of contributions in the last year">
+    </picture>
+  </a>
 </p>
 
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-gitblock.svg">
+    <img src="./profile-3d-contrib/profile-gitblock.svg" width="700" alt="3D chart of GitHub contributions by jrzvnn">
+  </picture>
+</p>
 
-## Coding activity
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg" width="700" alt="Snake animation eating the GitHub contribution graph of jrzvnn">
+  </picture>
+</p>
 
-<!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/Code%20Time-259%20hrs%2059%20mins-blue)
+<p align="center">
+  <a href="https://app.daily.dev/jorizvillanueva"><img src="./devcard.svg" width="300" alt="daily.dev developer card for Joriz Villanueva"></a>
+</p>
 
-![Profile Views](https://img.shields.io/badge/Profile%20Views-93-blue)
-
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.6%20million%20lines%20of%20code-blue)
-
-**🐱 My GitHub Data** 
-
-> 📦 357.0 kB Used in GitHub's Storage 
- > 
-> 🏆 21,503 Contributions in the Year 2024
- > 
-> 🚫 Not Opted to Hire
- > 
-> 📜 50 Public Repositories 
- > 
-> 🔑 4 Private Repositories 
- > 
-**I'm a Night 🦉** 
-
-```text
-🌞 Morning                15699 commits       █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
-🌆 Daytime                17165 commits       █████░░░░░░░░░░░░░░░░░░░░   20.66 % 
-🌃 Evening                24719 commits       ███████░░░░░░░░░░░░░░░░░░   29.75 % 
-🌙 Night                  25508 commits       ████████░░░░░░░░░░░░░░░░░   30.70 % 
-```
-📅 **I'm Most Productive on Wednesday** 
-
-```text
-Monday                   10385 commits       ███░░░░░░░░░░░░░░░░░░░░░░   12.50 % 
-Tuesday                  12827 commits       ████░░░░░░░░░░░░░░░░░░░░░   15.44 % 
-Wednesday                13558 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.32 % 
-Thursday                 13392 commits       ████░░░░░░░░░░░░░░░░░░░░░   16.12 % 
-Friday                   12403 commits       ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Saturday                 11047 commits       ███░░░░░░░░░░░░░░░░░░░░░░   13.30 % 
-Sunday                   9479 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.41 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-🕑︎ Time Zone: Asia/Manila
-
-💬 Programming Languages: 
-No Activity Tracked This Week
-
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
-```
-
-**I Mostly Code in Python** 
-
-```text
-Python                   10 repos            █████░░░░░░░░░░░░░░░░░░░░   18.18 % 
-HCL                      8 repos             ████░░░░░░░░░░░░░░░░░░░░░   14.55 % 
-HTML                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   05.45 % 
-TypeScript               2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.64 % 
-R                        1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.82 % 
-```
-
-
-
-
- Last Updated on 18/07/2024 01:40:44 UTC
-<!--END_SECTION:waka-->
-
-![WakaTime activity chart](https://wakatime.com/share/@jrzvnn/70a4618c-7cd9-4016-b7b9-eabe75c837ee.svg)
-
-## GitHub activity
-
-<img src="profile-3d-contrib/profile-night-green.svg" width="100%" alt="3D calendar of my GitHub contributions">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg" width="100%" alt="Animated snake moving through my GitHub contributions">
-</picture>
-
-</div>
-
----
-
-## 💻 Latest tech news
+## Latest tech news
 
 <!-- TECH:START -->
 - [Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/270102/p4#a270102p4)
@@ -124,10 +64,12 @@ R                        1 repo              ░░░░░░░░░░░�
 - [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)
 <!-- TECH:END -->
 
+More tech discussions on Reddit · [r/technology](https://www.reddit.com/r/technology/) · [r/technews](https://www.reddit.com/r/technews/)
+
 ## 😂 Latest memes
 
 <!-- MEMES:START -->
-- [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](https://9gag.com/gag/az5bW7q)
+- [Americans : Oh Finally The Gass ⛽️ Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](https://9gag.com/gag/az5bW7q)
 - [What would it be?](https://9gag.com/gag/aoWz7MA)
 - [Time to bring this gem back](https://9gag.com/gag/a9zdgg6)
 - [Cat&#39;s in the cradle &amp; the silver spoon...](https://9gag.com/gag/aqRmEvL)

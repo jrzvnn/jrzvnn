@@ -1,9 +1,9 @@
-name: Refresh README feeds
+name: Update tech news and memes
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "21,51 * * * *"
+    - cron: "45 0 * * *"
 
 permissions:
   contents: write
@@ -17,7 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Check out repository
+        id: checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Refresh tech headlines
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
         with:
@@ -35,14 +37,14 @@ jobs:
             https://www.theverge.com/rss/full.xml
 
       - name: Refresh meme links
-        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
-        with:
-          comment_tag_name: MEMES
-          commit_message: "docs(readme): refresh meme links"
-          remove_duplicates: "true"
-          enable_keepalive: "false"
-          max_post_count: 5
-          feed_list: >-
-            https://9gagrss.com/feed/,
-            https://www.reddit.com/r/funny/.rss,
-            https://www.reddit.com/r/memes/.rss
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        run: |
+          python3 .github/scripts/update_memes.py
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(readme): refresh meme links" -- README.md
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF"

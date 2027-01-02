@@ -25,6 +25,9 @@ jobs:
           persist-credentials: false
           sparse-checkout: .github/scripts
 
+      - name: Prepare runner-owned output directory
+        run: mkdir -p dist
+
       - name: Generate snake SVGs and GIF
         uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:

@@ -27,7 +27,11 @@ def style(path, dark):
         sheet.text += f".s.s{index}{{fill:{color}}}\n"
     if dark:
         sheet.text += ":root{--c1:#0e4429;--c2:#006d32;--c3:#26a641;--c4:#39d353}"
-    tree.write(path, encoding="utf-8")
+    # The generator container owns the original file. Replace it in the
+    # runner-owned directory without requiring write access to the original.
+    styled = path.with_suffix(".tmp")
+    tree.write(styled, encoding="utf-8")
+    styled.replace(path)
 
 
 if __name__ == "__main__":

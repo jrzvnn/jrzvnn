@@ -59,20 +59,32 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 <details>
 <summary>A debugging reminder</summary>
 
-<p align="center">
-  Programming isn't about what you know.<br>
-  <strong>It's about what you can figure out.</strong>
-</p>
+<table align="center"><tr><td align="left">
 
-<p align="center"><samp>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;o&nbsp;o&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_L_L_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;❮\/__-__\/❯&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;❮(|~o.o~|)❯&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;❮/&nbsp;\`-'/&nbsp;\❯&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_/`U'\_&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;(&nbsp;.&nbsp;&nbsp;&nbsp;.&nbsp;)&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;/&nbsp;/&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\&nbsp;\&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;\&nbsp;|&nbsp;&nbsp;,&nbsp;&nbsp;|&nbsp;/&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;\|=====|/&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|_.^._|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;|"|&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;(&nbsp;)&nbsp;(&nbsp;)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|_|&nbsp;|_|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>&nbsp;_.-'&nbsp;_j&nbsp;L_&nbsp;'-._&nbsp;<br>
-(___.'&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'.___)</samp></p>
+```diff
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+@@       o o                                           @@
+@@       | |                                           @@
+@@      _L_L_                                          @@
+@@   ❮\/__-__\/❯ Programming isn't about what you know @@
+@@   ❮(|~o.o~|)❯  It's about what you can figure out   @@
+@@   ❮/ \`-'/ \❯                                       @@
+@@     _/`U'\_                                         @@
+@@    ( .   . )     .----------------------------.     @@
+@@   / /     \ \    | while( ! (succeed=try()) ) |     @@
+@@   \ |  ,  | /    '----------------------------'     @@
+@@    \|=====|/                                        @@
+@@     |_.^._|                                         @@
+@@     | |"| |                                         @@
+@@     ( ) ( )   Testing leads to failure              @@
+@@     |_| |_|   and failure leads to understanding    @@
+@@ _.-' _j L_ '-._                                     @@
+@@(___.'     '.___)                                    @@
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
 
-<p align="center"><code>while( ! (succeed=try()) )</code></p>
+```
 
-<p align="center">
-  Testing leads to failure<br>
-  and failure leads to understanding.
-</p>
+</td></tr></table>
 
 </details>
 

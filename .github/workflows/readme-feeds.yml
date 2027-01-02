@@ -1,4 +1,4 @@
-name: Update tech news and memes
+name: Update tech news, AI Radar and memes
 
 on:
   workflow_dispatch:
@@ -35,6 +35,17 @@ jobs:
             https://appleinsider.com/rss/news/,
             https://techcrunch.com/feed/,
             https://www.theverge.com/rss/full.xml
+
+      - name: Refresh AI Radar
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
+        with:
+          comment_tag_name: AI
+          commit_message: "docs(readme): refresh AI Radar"
+          remove_duplicates: "true"
+          enable_keepalive: "false"
+          max_post_count: 3
+          feed_list: https://huggingface.co/blog/feed.xml
 
       - name: Refresh meme links
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}

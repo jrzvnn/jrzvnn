@@ -18,7 +18,7 @@ npx jrzvnn
 
 <p align="center"><em>I keep the models running and the pagers quiet.</em> <img src="assets/cat-typing.gif" width="36" alt="Cat typing on a keyboard"></p>
 
-## About
+## Behind the Pager
 
 - **Site Reliability Engineer** and **DevOps Lead** at Samsung Research 📱🧬
 - 🎓 Computer Science degree · **AI & Machine Learning** major

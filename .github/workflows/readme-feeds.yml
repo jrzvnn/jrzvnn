@@ -1,4 +1,4 @@
-name: Refresh README feeds
+name: Update tech news and memes
 
 on:
   workflow_dispatch:
@@ -17,7 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - id: checkout
+      - name: Check out repository
+        id: checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Refresh tech headlines
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master

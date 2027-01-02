@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Joriz Villanueva <img src="assets/wave.gif" width="36" alt="Waving hand"></h1>
 
-<p align="center">Metro Manila, Philippines (UTC+8) · Open to collaboration</p>
+<p align="center">Metro Manila, Philippines (UTC+8) · Always open to meaningful collaborations ⭐</p>
 
 <p align="center">
   <a href="https://www.instagram.com/jrzvnn_/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&amp;logo=Instagram&amp;logoColor=white" alt="Instagram"></a>

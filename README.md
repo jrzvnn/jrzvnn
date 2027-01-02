@@ -24,6 +24,7 @@ npx jrzvnn
 - 🎓 **Computer Science Degree** · AI & Machine Learning major
 - 📚 **Master of Technology Management** candidate at the University of the Philippines Diliman ❤️💚🌻
 - 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
+- 🐛 My favorite plot twist? The bug was in the monitoring.
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 

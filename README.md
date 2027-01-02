@@ -161,11 +161,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 💻 Tech news for the hour
 
 <!-- TECH:START -->
- - [Plaud says a hacker may have accessed your private recordings and conversations](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
- - [US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens &lpar;Arcee AI&rpar;](https://www.techmeme.com/270101/p13#a270101p13)
- - [AirPods Max 2, Siri AI, &amp; terrible rumors: Apple&#39;s worst moments of 2026](https://appleinsider.com/articles/27/01/01/airpods-max-2-siri-ai-terrible-rumors-apples-worst-moments-of-2026?utm_source=rss)
- - [Five apps Andrew O&#39;Hara uses every day for work and play](https://appleinsider.com/articles/27/01/01/five-apps-andrew-ohara-uses-every-day-for-work-and-play?utm_source=rss)
- - [A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids&#39; feeds in New York &lpar;The Verge&rpar;](https://www.techmeme.com/270101/p12#a270101p12)<!-- TECH:END -->
+ - [How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media &lpar;Erika Kinetz/Associated Press&rpar;](https://www.techmeme.com/270101/p16#a270101p16)
+ - [China&#39;s draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks &lpar;The Guardian&rpar;](https://www.techmeme.com/270101/p15#a270101p15)
+ - [Today’s NYT Strands Hints, Spangram and Answers for Saturday, Jan. 2, #1035](https://www.cnet.com/tech/gaming/todays-nyt-strands-hints-answers-spangram-january-2-puzzle-1035/)
+ - [Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301](https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/)
+ - [PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding &lpar;Todd Bishop/GeekWire&rpar;](https://www.techmeme.com/270101/p14#a270101p14)<!-- TECH:END -->
 
 ### 😂 Memes of the hour
 

@@ -44,9 +44,9 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake-dark.svg?v=8">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg?v=8">
-    <img src="https://raw.githubusercontent.com/jrzvnn/jrzvnn/output/github-snake.svg?v=8" width="100%" alt="Snake animation eating the GitHub contribution graph of jrzvnn">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/refs/heads/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jrzvnn/jrzvnn/refs/heads/output/github-snake.svg">
+    <img src="https://raw.githubusercontent.com/jrzvnn/jrzvnn/refs/heads/output/github-snake.svg" width="100%" alt="Snake animation eating the GitHub contribution graph of jrzvnn">
   </picture>
 </p>
 

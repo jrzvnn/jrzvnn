@@ -1,4 +1,7 @@
-<h5 align="center">💬 Follow</h5>
+<h1 align="center">Hi, I’m Joriz Villanueva 👋</h1>
+
+<p align="center">Site Reliability Engineer and DevOps Lead at Samsung Electronics</p>
+
 <div align="center">
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/Horisyo/)
@@ -9,41 +12,21 @@
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jrzvnn@gmail.com)
 
 </div>
-<h4 align="center"><samp>Greetings 👋, fellow code adventurer! Prepare to embark on a journey through my GitHub repository, where every line of code has been carefully crafted to deliver maximum pun-tastic enjoyment. 🚀 </samp></h4>
 
-<!--horizontal divider(gradiant)-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+I’m learning Go and vLLM. When I get stuck debugging, I explain the problem to a rubber duck. 🦆
 
+Run `npx jrzvnn` to connect with me from your terminal.
 
-
-&nbsp; 
-<img align='right' src='https://github.com/Rishit-dagli/Rishit-dagli/blob/master/images/octocat-anime.gif' width='150"'>
-
-- 🚀 Top 3 Github User in the Philipppines. [![committers.top badge](https://user-badge.committers.top/philippines/jrzvnn.svg)](https://user-badge.committers.top/philippines/USERNAME)
-- 💻 I’m an SRE, DevOps Lead @ Samsung Electronics.
-- 🤖 Currently learning Golang & vLLM.
-- 🎯 Life Hack: Talking to a rubber ducky uncovers hidden coding errors.
-- 👉 `npx jrzvnn` Hit in your console or terminal to connect with me.
-- 📫 How to reach me: jrzvnn@gmail.com
-
----
-
-
-<!--🖼️OCTOCAT-->
 <p align="center">
-
-<img src="https://media.giphy.com/media/IP7sarl7C5lSFCw9rG/giphy.gif"  width="100px" height="100px">
-<br />
-<a href="https://app.daily.dev/jorizvillanueva"><img src="https://github.com/jrzvnn/jrzvnn/blob/main/devcard.svg" width="400" alt="Joriz Dev Card"/></a>
+  <a href="https://app.daily.dev/jorizvillanueva"><img src="devcard.svg" width="400" alt="Joriz’s daily.dev profile"></a>
 </p>
 
-<br />
-<div align="center">
+## Coding activity
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-259%20hrs%2059%20mins-blue)
+![Code Time](https://img.shields.io/badge/Code%20Time-259%20hrs%2059%20mins-blue)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-93-blue)
+![Profile Views](https://img.shields.io/badge/Profile%20Views-93-blue)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-1.6%20million%20lines%20of%20code-blue)
 
@@ -111,11 +94,29 @@ R                        1 repo              ░░░░░░░░░░░�
  Last Updated on 18/07/2024 01:40:44 UTC
 <!--END_SECTION:waka-->
 
-<img src="https://wakatime.com/share/@jrzvnn/70a4618c-7cd9-4016-b7b9-eabe75c837ee.svg">
+![WakaTime activity chart](https://wakatime.com/share/@jrzvnn/70a4618c-7cd9-4016-b7b9-eabe75c837ee.svg)
 
-<br />
-<br />
+## 💻 Latest tech news
 
+<!-- TECH:START -->
+- [Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/270102/p4#a270102p4)
+- [A look at RedNote&#39;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more &lpar;South China Morning Post&rpar;](https://www.techmeme.com/270102/p3#a270102p3)
+- [EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&#39; bargaining power in negotiations with AI labs over training data &lpar;Barbara Moens/Financial Times&rpar;](https://www.techmeme.com/270102/p2#a270102p2)
+- [Nomad Goods Promo Codes: Get 25% Off in January 2027](https://www.wired.com/story/nomad-discount-code/)
+- [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)
+<!-- TECH:END -->
+
+## 😂 Latest memes
+
+<!-- MEMES:START -->
+- [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](https://9gag.com/gag/az5bW7q)
+- [What would it be?](https://9gag.com/gag/aoWz7MA)
+- [Time to bring this gem back](https://9gag.com/gag/a9zdgg6)
+- [Cat&#39;s in the cradle &amp; the silver spoon...](https://9gag.com/gag/aqRmEvL)
+<!-- MEMES:END -->
+
+<details>
+<summary>A debugging reminder</summary>
 
 ```diff
 +@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
@@ -127,7 +128,7 @@ R                        1 repo              ░░░░░░░░░░░�
 @@   ❮/ \`-'/ \❯                                       @@
 @@     _/`U'\_                                         @@
 @@    ( .   . )     .----------------------------.     @@
-@@   / /     \ \    | while( ! (succed=try() ) ) |     @@
+@@   / /     \ \    | while( ! (succeed=try()) ) |     @@
 @@   \ |  ,  | /    '----------------------------'     @@
 @@    \|=====|/                                        @@
 @@     |_.^._|                                         @@
@@ -140,42 +141,4 @@ R                        1 repo              ░░░░░░░░░░░�
 
 ```
 
-</div>
-
-
-<!--  [![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=jrzvnn&theme=github-compact)](https://github.com/ashutosh00710/github-readme-activity-graph) -->
-
-
-![svg](profile-3d-contrib/profile-night-green.svg)
-
-<div align="center">
-<img src="https://github.com/jrzvnn/jrzvnn/blob/output/github-snake-dark.svg">
-</div>
-
-<div align=center>
-<img align=center src=https://metrics.lecoq.io/jrzvnn?template=classic&isocalendar=1&languages=1&achievements=1&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&base.indepth=false&base.hireable=false&base.skip=false&isocalendar=false&isocalendar.duration=full-year&languages=false&languages.limit=8&languages.threshold=0%25&languages.other=false&languages.colors=github&languages.sections=most-used&languages.indepth=false&languages.analysis.timeout=15&languages.analysis.timeout.repositories=7.5&languages.categories=markup%2C%20programming&languages.recent.categories=markup%2C%20programming&languages.recent.load=300&languages.recent.days=14&achievements=false&achievements.threshold=C&achievements.secrets=true&achievements.display=detailed&achievements.limit=0&config.timezone=Asia%2FManila)
-</div>
-<div align="left">
----
-
-### 💻 Tech news for the hour
-
-<!-- TECH:START -->
- - [Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats &lpar;Joshua Franklin/Financial Times&rpar;](https://www.techmeme.com/270102/p4#a270102p4)
- - [A look at RedNote&#39;s quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more &lpar;South China Morning Post&rpar;](https://www.techmeme.com/270102/p3#a270102p3)
- - [EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders&#39; bargaining power in negotiations with AI labs over training data &lpar;Barbara Moens/Financial Times&rpar;](https://www.techmeme.com/270102/p2#a270102p2)
- - [Nomad Goods Promo Codes: Get 25% Off in January 2027](https://www.wired.com/story/nomad-discount-code/)
- - [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)<!-- TECH:END -->
-
-### 😂 Memes of the hour
-
-<!-- MEMES:START -->
- - 😝 [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](http://9gag.com/gag/az5bW7q)
- - 😝 [What would it be?](http://9gag.com/gag/aoWz7MA)
- - 💣 [Time to bring this gem back](http://9gag.com/gag/a9zdgg6)
- - 😝 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)
- - 👉 [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](http://9gag.com/gag/az5bW7q)<!-- MEMES:END -->
-
----
-
----
+</details>

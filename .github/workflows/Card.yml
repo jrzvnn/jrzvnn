@@ -1,21 +1,27 @@
-name: DevCard
+name: Update daily.dev card
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "3,33 * * * *"
+  push:
+    branches: [main]
+    paths: [.github/workflows/Card.yml]
 
 permissions:
   contents: write
 
-on:
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-  schedule:
-    - cron: "0 0 * * *"
+concurrency:
+  group: profile-devcard
+  cancel-in-progress: false
 
 jobs:
   devcard:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: devcard
-        uses: dailydotdev/action-devcard@2.0.2
+      - name: Generate daily.dev card
+        uses: dailydotdev/action-devcard@892dbef7cb9419b045744afa1120dfbf3014c857 # 2.0.2
         with:
+          commit_message: "chore(profile): refresh daily.dev card"
           devcard_id: ${{ secrets.DEVCARD_ID }}

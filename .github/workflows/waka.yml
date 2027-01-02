@@ -1,20 +1,28 @@
-name: Update stats
+name: Update WakaTime stats
 
 on:
   workflow_dispatch:
   schedule:
-    # Runs at 12am UTC
-    - cron: '0 0 * * *'
+    - cron: "27,57 * * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
 
 jobs:
-  update-readme:
-    name: Update this repo's README
+  stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: anmol098/waka-readme-stats@master
+      - uses: anmol098/waka-readme-stats@f3a05a90cddf436185171f5c2d91af3478fc10c3 # master
         with:
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          COMMIT_MESSAGE: "docs(readme): update WakaTime statistics"
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          SHOW_UPDATED_DATE: "False"
           SHOW_SHORT_INFO: "True"
           SHOW_LINES_OF_CODE: "True"
           SHOW_PROFILE_VIEWS: "True"

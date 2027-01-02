@@ -22,7 +22,7 @@ npx jrzvnn
 
 - Site Reliability Engineer · DevOps Lead at **Samsung R&D** 📱🧬
 - 🎓 **Computer Science Degree** · AI & Machine Learning major
-- 📚 **Master of Technology Management** candidate at the University of the Philippines Diliman ❤️💚🌻
+- 📚 **Master of Technology Management** candidate at the University of the Philippines ❤️💚🌻
 - 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
 - 🐛 My favorite plot twist? The bug was in the monitoring.
 

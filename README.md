@@ -59,6 +59,8 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 <details>
 <summary>A debugging reminder</summary>
 
+<br>
+
 <table align="center"><tr><td align="left">
 
 ```diff
@@ -89,10 +91,6 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 </details>
 
 </div>
-
-<p align="center">
-  <img src="./screenshot.gif" width="600" alt="Chrome dinosaur jumping over cacti in the offline game">
-</p>
 
 ## 📰 Latest tech news
 

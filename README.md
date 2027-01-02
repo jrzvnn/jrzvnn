@@ -10,12 +10,6 @@
   <a href="mailto:jrzvnn@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
-<p align="center"><strong>🪪 Open my business card in your terminal</strong></p>
-
-```sh
-npx jrzvnn
-```
-
 <p align="center"><em>I keep the models running and the pagers quiet.</em> <img src="assets/cat-typing.gif" width="36" alt="Cat typing on a keyboard"></p>
 
 ## Behind the Pager
@@ -24,7 +18,7 @@ npx jrzvnn
 - 🎓 **Computer Science Degree** · AI & Machine Learning major
 - 📚 **Master of Technology Management** candidate at the University of the Philippines ❤️💚🌻
 - 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
-- 💤 I sleep like a baby. I wake up every two hours and blame DNS.
+- 🪪 Run `npx jrzvnn` to open my business card in your terminal.
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 

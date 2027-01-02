@@ -5,7 +5,7 @@ from pathlib import Path
 
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
-STEP_MS = 65  # About four frames per square at 60 Hz.
+STEP_MS = 140  # About eight frames per square at 60 Hz.
 DARK = ("#effff8", "#a1ffcf", "#62f6ac", "#39e991", "#22cf85", "#14ad82", "#108672")
 LIGHT = ("#033735", "#06564c", "#087464", "#08917a", "#11aa8c", "#32bd97", "#60d6a8")
 

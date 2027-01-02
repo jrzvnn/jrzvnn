@@ -30,9 +30,7 @@
 
 ## About
 
-- SRE at Samsung Research R&D Philippines: cloud infrastructure, observability, AIOps.
-- Lead DevOps Engineer for an on-prem AI platform running LLM inference.
-- Focused on AI infrastructure and MLOps.
+- 💻 Site Reliability Engineer and DevOps Lead at Samsung Research<br>🎓 **AI & Machine Learning** major · Computer Science degree<br>📚 Master of Technology Management candidate at the University of the Philippines Diliman<br>🌱 Tech enthusiast learning AI infrastructure, system design, and solutions architecture
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 

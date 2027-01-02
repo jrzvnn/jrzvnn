@@ -21,7 +21,7 @@ npx jrzvnn
 ## About
 
 - **Site Reliability Engineer** and **DevOps Lead** at Samsung Research 📱
-- 🎓 **AI & Machine Learning** major · Computer Science degree
+- 🎓 **AI & Machine Learning** major · Computer Science degree 🧬
 - 📚 **Master of Technology Management** candidate at the University of the Philippines Diliman ❤️💚🌻
 - 🌱 Tech enthusiast learning **AI infrastructure**, **system design**, and **solutions architecture**
 

@@ -7,11 +7,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.facebook.com/Horisyo/"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&amp;logo=Facebook&amp;logoColor=white" alt="Facebook"></a>
   <a href="https://www.instagram.com/jrzvnn_/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&amp;logo=Instagram&amp;logoColor=white" alt="Instagram"></a>
-  <a href="https://x.com/jrzvnn_"><img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X"></a>
+  <a href="https://x.com/jrzvnn_"><img src="https://img.shields.io/badge/Twitter-000000.svg?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="Twitter" title="Twitter"></a>
   <a href="https://open.spotify.com/user/217td4qrc6mzqjodfalmzjpdi?si=b93099b9078c4ccb"><img src="https://img.shields.io/badge/Spotify-%231ED760.svg?style=for-the-badge&amp;logo=Spotify&amp;logoColor=white" alt="Spotify"></a>
-  <a href="https://www.linkedin.com/in/jrz-vnn/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&amp;logo=LinkedIn&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jrz-vnn/"><img src="assets/linkedin.svg" alt="LinkedIn"></a>
   <a href="mailto:jrzvnn@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 

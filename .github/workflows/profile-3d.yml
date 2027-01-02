@@ -3,7 +3,7 @@ name: Generate 3D contribution charts
 on:
   workflow_dispatch:
   schedule:
-    - cron: "15,45 * * * *"
+    - cron: "15 0 * * *"
 
 permissions:
   contents: write

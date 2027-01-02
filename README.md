@@ -14,22 +14,20 @@
   <a href="mailto:jrzvnn@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jrz-vnn/">https://www.linkedin.com/in/jrz-vnn/</a><br>
-  <a href="mailto:jrzvnn@gmail.com">jrzvnn@gmail.com</a><br>
-  <a href="https://x.com/jrzvnn_">https://x.com/jrzvnn_</a><br>
-  <a href="https://app.daily.dev/jorizvillanueva">https://app.daily.dev/jorizvillanueva</a>
-</p>
+<p align="center"><strong>🪪 Open my business card in your terminal</strong></p>
 
-<p align="center">
-  <code>npx jrzvnn</code> — my business card in your terminal
-</p>
+```sh
+npx jrzvnn
+```
 
 <p align="center"><em>I keep the models running and the pagers quiet.</em> <img src="assets/cat-typing.gif" width="36" alt="Cat typing on a keyboard"></p>
 
 ## About
 
-- 💻 Site Reliability Engineer and DevOps Lead at Samsung Research<br>🎓 **AI & Machine Learning** major · Computer Science degree<br>📚 Master of Technology Management candidate at the University of the Philippines Diliman<br>🌱 Tech enthusiast learning AI infrastructure, system design, and solutions architecture
+- 💻 Site Reliability Engineer and DevOps Lead at Samsung Research
+- 🎓 **AI & Machine Learning** major · Computer Science degree
+- 📚 Master of Technology Management candidate at the University of the Philippines Diliman
+- 🌱 Tech enthusiast learning AI infrastructure, system design, and solutions architecture
 
 Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Striped construction barrier with flashing lights">
 

@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/jrz-vnn/">https://www.linkedin.com/in/jrz-vnn/</a><br>
   <a href="mailto:jrzvnn@gmail.com">jrzvnn@gmail.com</a><br>
-  <a href="https://x.com/jrzvnn_">https://x.com/jrzvnn_</a><br>
+  <a href="https://x.com/jrzvnn_">𝕏 https://x.com/jrzvnn_</a><br>
   <a href="https://app.daily.dev/jorizvillanueva">https://app.daily.dev/jorizvillanueva</a>
 </p>
 

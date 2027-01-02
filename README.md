@@ -98,6 +98,14 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 
 More tech discussions on Reddit · [r/technology](https://www.reddit.com/r/technology/) · [r/technews](https://www.reddit.com/r/technews/)
 
+## 🧠 AI Radar
+
+<!-- AI:START -->
+- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+<!-- AI:END -->
+
 ## 😂 Latest memes
 
 <!-- MEMES:START -->

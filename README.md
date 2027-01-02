@@ -51,7 +51,7 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 </p>
 
 <p align="center">
-  <a href="https://app.daily.dev/jorizvillanueva"><img src="./devcard.svg" width="500" alt="daily.dev developer card for Joriz Villanueva"></a>
+  <a href="https://app.daily.dev/jorizvillanueva"><img src="./devcard.svg" width="450" alt="daily.dev developer card for Joriz Villanueva"></a>
 </p>
 
 <details>

@@ -5,7 +5,7 @@ from pathlib import Path
 
 SVG = "http://www.w3.org/2000/svg"
 ET.register_namespace("", SVG)
-LOOP_MS = 16_000
+STEP_MS = 65  # About four frames per square at 60 Hz.
 DARK = ("#effff8", "#a1ffcf", "#62f6ac", "#39e991", "#22cf85", "#14ad82", "#108672")
 LIGHT = ("#033735", "#06564c", "#087464", "#08917a", "#11aa8c", "#32bd97", "#60d6a8")
 
@@ -21,12 +21,12 @@ def style(path, dark):
         raise ValueError(f"Unexpected snake SVG structure in {path}")
 
     # The pinned generator advances one grid square per 100 ms before rescaling.
-    step_ms = LOOP_MS * 100 / int(duration[1])
+    loop_ms = round(int(duration[1]) * STEP_MS / 100)
     for node in segments:
         root.remove(node)
 
     sheet.text += f"""
-.c,.s{{animation-duration:{LOOP_MS}ms}}
+.c,.s{{animation-duration:{loop_ms}ms}}
 .u{{display:none}}
 @media (prefers-reduced-motion:reduce){{
   .c{{animation:none!important}}
@@ -43,7 +43,7 @@ def style(path, dark):
             "class": f"s s{i}", "x": "2", "y": "2",
             "width": "12", "height": "12", "rx": "3",
         })
-        delay = i * step_ms - LOOP_MS
+        delay = i * STEP_MS - loop_ms
         sheet.text += (f".s.s{i}{{fill:{colors[i]};animation-name:s0;"
                        f"animation-delay:{delay:.3f}ms}}\n")
 

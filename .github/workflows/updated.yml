@@ -1,4 +1,4 @@
-name: Refresh tech news
+name: Refresh README feeds
 
 on:
   workflow_dispatch:
@@ -17,7 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - id: checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       - name: Refresh tech headlines
         uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
         with:
@@ -33,3 +34,15 @@ jobs:
             https://appleinsider.com/rss/news/,
             https://techcrunch.com/feed/,
             https://www.theverge.com/rss/full.xml
+
+      - name: Refresh meme links
+        if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
+        with:
+          comment_tag_name: MEMES
+          commit_message: "docs(readme): refresh meme links"
+          remove_duplicates: "true"
+          enable_keepalive: "false"
+          max_post_count: 5
+          feed_list: >-
+            https://9gagrss.com/feed/

@@ -68,3 +68,40 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 - [Nomad Goods Promo Codes: Get 25% Off in January 2027](https://www.wired.com/story/nomad-discount-code/)
 - [Hoka Coupon Codes: 30% Off in January 2027](https://www.wired.com/story/hoka-coupon-code/)
 <!-- TECH:END -->
+
+## 😂 Latest memes
+
+<!-- MEMES:START -->
+- [Americans : Oh Finally The Gass ⛽️ Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](https://9gag.com/gag/az5bW7q)
+- [What would it be?](https://9gag.com/gag/aoWz7MA)
+- [Time to bring this gem back](https://9gag.com/gag/a9zdgg6)
+- [Cat&#39;s in the cradle &amp; the silver spoon...](https://9gag.com/gag/aqRmEvL)
+<!-- MEMES:END -->
+
+<details>
+<summary>A debugging reminder</summary>
+
+```diff
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+@@       o o                                           @@
+@@       | |                                           @@
+@@      _L_L_                                          @@
+@@   ❮\/__-__\/❯ Programming isn't about what you know @@
+@@   ❮(|~o.o~|)❯  It's about what you can figure out   @@
+@@   ❮/ \`-'/ \❯                                       @@
+@@     _/`U'\_                                         @@
+@@    ( .   . )     .----------------------------.     @@
+@@   / /     \ \    | while( ! (succeed=try()) ) |     @@
+@@   \ |  ,  | /    '----------------------------'     @@
+@@    \|=====|/                                        @@
+@@     |_.^._|                                         @@
+@@     | |"| |                                         @@
+@@     ( ) ( )   Testing leads to failure              @@
+@@     |_| |_|   and failure leads to understanding    @@
+@@ _.-' _j L_ '-._                                     @@
+@@(___.'     '.___)                                    @@
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+
+```
+
+</details>

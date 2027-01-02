@@ -37,12 +37,13 @@ jobs:
 
       - name: Refresh meme links
         if: ${{ !cancelled() && steps.checkout.outcome == 'success' }}
-        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # master
-        with:
-          comment_tag_name: MEMES
-          commit_message: "docs(readme): refresh meme links"
-          remove_duplicates: "true"
-          enable_keepalive: "false"
-          max_post_count: 5
-          feed_list: >-
-            https://9gagrss.com/feed/
+        run: |
+          python3 .github/scripts/update_memes.py
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(readme): refresh meme links" -- README.md
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF"

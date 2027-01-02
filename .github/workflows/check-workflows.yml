@@ -1,0 +1,51 @@
+name: Check workflow security
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/**"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out proposed workflows
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check action pins and explicit workflow permissions
+        run: |
+          if ! /usr/bin/python3 -I -c 'import yaml'; then
+            sudo apt-get update
+            sudo apt-get install -y python3-yaml
+          fi
+          /usr/bin/python3 -I - <<'PY'
+          import re
+          from pathlib import Path
+          import yaml
+
+          errors = []
+          for path in Path(".github/workflows").iterdir():
+              if path.suffix not in {".yml", ".yaml"}:
+                  continue
+              workflow = yaml.safe_load(path.read_text())
+              if not isinstance(workflow.get("permissions"), dict):
+                  errors.append(f"{path} needs explicit granular permissions")
+              for job in workflow["jobs"].values():
+                  for step in [job, *job.get("steps", [])]:
+                      ref = step.get("uses", "")
+                      if not ref or ref.startswith("./"):
+                          continue
+                      if ref.startswith("docker://"):
+                          pinned = re.fullmatch(r"docker://.+@sha256:[a-f0-9]{64}", ref)
+                      else:
+                          pinned = re.fullmatch(r"[^@]+@[a-f0-9]{40}", ref)
+                      if not pinned:
+                          errors.append(f"{path} contains an unpinned dependency")
+          if errors:
+              raise SystemExit("\n".join(errors))
+          PY

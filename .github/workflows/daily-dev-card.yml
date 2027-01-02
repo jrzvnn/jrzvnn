@@ -8,8 +8,7 @@ on:
     branches: [main]
     paths: [.github/workflows/daily-dev-card.yml]
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: profile-devcard
@@ -17,6 +16,9 @@ concurrency:
 
 jobs:
   devcard:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:

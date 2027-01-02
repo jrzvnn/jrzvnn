@@ -54,6 +54,8 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
   <a href="https://app.daily.dev/jorizvillanueva"><img src="./devcard.svg" width="450" alt="daily.dev developer card for Joriz Villanueva"></a>
 </p>
 
+<div align="center">
+
 <details>
 <summary>A debugging reminder</summary>
 
@@ -81,6 +83,8 @@ Portfolio: coming soon. <img src="assets/construction.gif" width="36" alt="Strip
 ```
 
 </details>
+
+</div>
 
 <p align="center">
   <img src="./screenshot.gif" width="600" alt="Chrome dinosaur jumping over cacti in the offline game">

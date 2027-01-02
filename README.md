@@ -170,11 +170,11 @@ R                        1 repo              ░░░░░░░░░░░�
 ### 😂 Memes of the hour
 
 <!-- MEMES:START -->
+ - 😝 [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](http://9gag.com/gag/az5bW7q)
  - 😝 [What would it be?](http://9gag.com/gag/aoWz7MA)
+ - 💣 [Time to bring this gem back](http://9gag.com/gag/a9zdgg6)
  - 😝 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)
- - 💣 [What would it be?](http://9gag.com/gag/aoWz7MA)
- - 😝 [Cat&#39;s in the cradle &amp; the silver spoon...](http://9gag.com/gag/aqRmEvL)
- - 👉 [What would it be?](http://9gag.com/gag/aoWz7MA)<!-- MEMES:END -->
+ - 👉 [Americans : Oh Finally The Gass \u26fd\ufe0f Prices Are Coming Down .. Gadi Eisenkot : Hold My Beer](http://9gag.com/gag/az5bW7q)<!-- MEMES:END -->
 
 ---
 
